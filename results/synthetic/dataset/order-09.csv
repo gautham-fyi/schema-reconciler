@@ -1,0 +1,31 @@
+notes,booked,betrag,OrderState,gift_flag,units,bill_to,pais_envio,pedido
+VIP,29.04.2024,1273.63,voided,N,2,C-43461,France,976779
+check address,27.07.2023,922.26,delivered,Y,9,C-21673,United States,289535
+see ticket 88,25.02.2021,1265.53,awaiting payment,null,N/A,C-99758,Japan,357417
+VIP,23.07.2019,1876.95,voided,Y,2,C-13282,India,245651
+see ticket 88,08.05.2023,2121.42,awaiting payment,Y,7,N/A,India,555086
+check address,17.01.2023,2192.80,awaiting payment,Y,4,C-31303,,998641
+check address,11.05.2022,1907.22,awaiting payment,Y,10,C-31737,Brazil,961002
+call back,19.11.2022,1745.76,awaiting payment,Y,8,C-73509,Brazil,716103
+,22.02.2021,631.82,delivered,N,7,C-25268,Spain,795875
+call back,05.03.2022,2053.23,money back,N,11,C-26423,India,170982
+see ticket 88,04.09.2023,1330.79,delivered,Y,5,C-40099,Brazil,348568
+VIP,13.06.2022,1034.99,voided,N,9,C-73512,Germany,506593
+migrated,N/A,2008.28,voided,Y,7,C-81184,United States,910597
+call back,08.08.2021,779.38,money back,Y,9,C-61946,France,904505
+migrated,18.01.2024,1481.56,money back,Y,3,C-76883,null,428821
+VIP,29.05.2021,,awaiting payment,N,8,C-37198,Mexico,683080
+migrated,28.05.2023,1924.07,money back,N,7,C-57363,UK,658714
+VIP,31.08.2021,1661.03,money back,Y,4,C-78710,,213174
+check address,22.04.2021,1365.31,N/A,N,6,C-73432,India,678844
+dup?,29.05.2022,1280.44,voided,Y,1,C-51353,Mexico,477896
+,01.06.2022,1322.13,money back,N,6,C-75703,Spain,501564
+VIP,30.09.2023,281.82,awaiting payment,Y,5,C-20305,UK,125496
+check address,31.01.2021,792.86,money back,Y,8,C-20644,Mexico,866539
+migrated,19.11.2020,175.40,delivered,N/A,12,C-69698,France,577826
+check address,15.10.2022,1534.46,N/A,N,7,C-17759,Germany,879365
+see ticket 88,14.02.2022,1833.16,awaiting payment,N,4,C-18888,Spain,342734
+see ticket 88,17.07.2019,1263.72,voided,Y,12,C-23668,Mexico,154193
+,09.03.2021,1241.70,voided,Y,8,C-62201,Germany,415895
+call back,03.12.2022,1346.19,awaiting payment,null,9,C-54274,Canada,621831
+see ticket 88,17.12.2019,18.67,money back,N,9,C-93145,United States,455800

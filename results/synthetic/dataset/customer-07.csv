@@ -1,0 +1,31 @@
+joined,total_spent,customer_id,nombre,telefono,flag_s,gdpr_flag,legacy_code,etl_loaded_at,email
+08/25/2023,"3.396,71 €",68418,Farah Okafor,+44 20 8336 5806,Active,0,B7,2023-07-28T00:00:00,zoe.muller26@corp.example
+05/26/2023,"3.324,13 €",87364,Quinn Okafor,+44 20 4617 3197,eval,1,B7,2023-09-12T00:00:00,yusuf.tanaka3@example.com
+04/08/2020,"2.536,57 €",82733,Tara Silva,+44 20 5079 6709,Active,1,Z9,2023-07-21T00:00:00,carla.rossi27@shop.example
+08/07/2019,"4.253,30 €",88075,Kai Garcia,+44 20 5323 7263,Cancelled,0,A1,2024-01-14T00:00:00,alice.dubois83@corp.example
+10/18/2023,"4.386,85 €",14229,Quinn Tanaka,+44 20 3666 8256,eval,0,A1,2023-11-05T00:00:00,rosa.rossi81@mail.example
+03/03/2020,"988,92 €",15191,Mateo Kowalski,+44 20 8694 8754,Paying,1,K2,2023-09-19T00:00:00,sven.haddad41@corp.example
+07/03/2023,"4.997,69 €",80498,Alice Garcia,+44 20 8380 6340,Active,1,B7,2023-06-17T00:00:00,jo.garcia6@mail.example
+,"4.429,41 €",71287,Alice Silva,+44 20 4555 1215,Cancelled,0,Q3,2023-03-08T00:00:00,wen.rossi54@example.com
+10/05/2022,"3.642,24 €",24489,Uma Dubois,+44 20 7502 1342,N/A,null,K2,2024-04-10T00:00:00,wen.patel99@example.com
+11/18/2020,"4.364,66 €",73402,Carla Silva,+44 20 4362 9912,Paying,1,Q3,2023-02-16T00:00:00,kai.garcia20@corp.example
+07/22/2020,"8.307,76 €",39421,Rosa Novak,+44 20 5368 1028,Paying,0,A1,2023-07-23T00:00:00,null
+07/03/2022,"8.188,62 €",48554,Tara Novak,+44 20 9892 4912,Cancelled,1,Q3,2023-01-16T00:00:00,carla.kowalski44@corp.example
+01/21/2019,"3.832,46 €",92503,,+44 20 2816 9716,eval,N/A,K2,2024-07-01T00:00:00,priya.kowalski17@example.com
+09/28/2023,"546,43 €",54577,null,+44 20 3079 1579,Active,1,Q3,2024-02-27T00:00:00,quinn.novak33@shop.example
+01/25/2020,"1.717,11 €",53389,Viktor Silva,+44 20 6350 6520,eval,1,Z9,2024-07-28T00:00:00,gus.rossi33@example.com
+05/29/2019,"2.394,81 €",79558,Tara Müller,+44 20 2652 9802,Cancelled,0,K2,2023-10-06T00:00:00,
+01/28/2024,"3.995,26 €",84508,Omar Kim,+44 20 6699 3639,eval,1,K2,2023-01-30T00:00:00,zoe.larsen93@shop.example
+07/03/2019,"2.151,72 €",40184,Viktor Smith,+44 20 7434 1874,Paying,0,Z9,2023-03-13T00:00:00,farah.tanaka56@mail.example
+11/20/2019,"3.046,93 €",38555,Rosa Larsen,+44 20 8791 9821,Active,0,Z9,2023-01-05T00:00:00,N/A
+05/22/2023,"515,61 €",82954,Gus Smith,+44 20 6170 9500,Cancelled,1,Q3,2023-06-27T00:00:00,
+09/12/2022,"4.583,83 €",37391,Farah Dubois,+44 20 9958 2468,eval,0,Z9,2023-03-29T00:00:00,alice.smith12@shop.example
+09/17/2022,"4.355,70 €",46924,Quinn Tanaka,+44 20 4172 4572,Active,1,B7,2023-09-12T00:00:00,zoe.smith27@example.com
+null,"1.942,80 €",85698,Omar Nguyen,+44 20 9733 1223,Paying,0,Q3,2023-01-05T00:00:00,kai.rossi80@shop.example
+09/30/2020,"5.500,28 €",80394,Dev Larsen,+44 20 4667 8067,Active,0,A1,2023-06-27T00:00:00,null
+09/16/2022,null,13996,Uma Larsen,+44 20 3218 3888,Cancelled,1,B7,2023-08-24T00:00:00,alice.nguyen27@corp.example
+06/22/2020,"8.355,73 €",39227,Gus Haddad,+44 20 6486 3726,Cancelled,0,Q3,2023-06-28T00:00:00,mateo.kowalski14@example.com
+01/05/2020,"3.385,98 €",32680,Nia Garcia,+44 20 9638 5658,Cancelled,1,Z9,2023-09-29T00:00:00,sven.kowalski17@mail.example
+04/04/2019,"539,11 €",13718,null,+44 20 6001 5071,Active,0,A1,2023-08-31T00:00:00,omar.patel74@shop.example
+10/22/2019,"3.886,69 €",76148,Rosa Silva,+44 20 4633 1453,Cancelled,0,Z9,2023-01-20T00:00:00,
+09/12/2021,"503,73 €",45134,Lena Haddad,+44 20 9077 4427,Paying,1,K2,2023-01-25T00:00:00,priya.okafor52@mail.example

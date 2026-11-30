@@ -1,0 +1,31 @@
+category,gewicht,title,soh,row_hash,marca,precio,go_live_dt,tmp_col,sellable,_rev,item code
+Clothing,10.99,USB-C Cable,436,b734aa18fd1cb59936aebf86f81afb7f,Soylent,194.91,06/06/2022,check address,no,18,EZ-4529
+Electronics,3.74,Cotton T-Shirt,31,28c0807caf48b7892ae86260d59d8b23,Wayne,25.60,05/25/2023,dup?,yes,23,BY-2984
+Clothing,3.33,Shampoo,363,53e1cc815a1ee1ace4b5bea70fd773ed,Stark,351.78,02/16/2019,migrated,no,36,BZ-5163
+grocery,1.61,Organic Oats,687,6b275d20ede73441edb2156546ed37c9,Stark,48.82,N/A,dup?,yes,33,HX-2044
+Kitchen & Dining,1.54,Cotton T-Shirt,109,17f80b5faa1cf8664c2e2c14a2fc23b3,Northwind,319.85,09/09/2022,migrated,no,39,FX-4020
+Clothing,8.44,Ceramic Mug,750,6d67ba98ffc6c018437d1d2c9be9d4ab,Northwind,237.19,08/17/2020,check address,no,8,HX-2503
+Clothing,4.75,Board Game,226,4524a3e53b99af8eb0ab6c85845b54cd,Globex,220.98,01/03/2019,check address,no,30,EZ-1408
+null,2.36,Desk Lamp,365,3ce200ff43ff491ad731e7acfb1b6d6c,Acme,387.20,02/06/2019,check address,yes,1,GZ-5647
+Kitchen & Dining,3.58,Board Game,286,6062473f8e0628bfb74b0976a4c0ee91,Soylent,46.55,08/24/2022,VIP,no,38,AY-5536
+Kitchen & Dining,3.15,Olive Oil,671,193dc8c8c42af5e50ef4d486f49f78c6,Initech,171.49,12/25/2019,check address,yes,21,CX-7681
+Clothing,4.59,Wool Scarf,368,5301aed7c90c5cd108efb5d6fd618bb7,Acme,167.55,,,no,29,GX-6311
+Electronics,6.71,Organic Oats,121,742c5c912343666e1231335fa0c5f180,Vandelay,12.68,09/02/2022,,yes,29,EY-1661
+grocery,11.62,Denim Jacket,166,8c9662415c5c4d690dab0834297241b0,Acme,64.44,09/18/2022,call back,yes,26,AZ-7502
+Consumer Electronics,6.33,Green Tea,157,b016c0bd2e377aa31a236b215a1d013e,Initech,371.86,03/10/2023,dup?,null,18,HY-4545
+Electronics,11.70,Puzzle Cube,234,8f5e1165e5544f5b9e2235e6a50a14ad,Globex,388.46,11/29/2023,check address,no,32,BX-7546
+Kitchen & Dining,9.26,Olive Oil,346,a6eea2bfc295ff448826c7c18c04f233,Northwind,367.63,12/04/2023,check address,no,18,AZ-8336
+Electronics,6.78,N/A,778,69a95772618991545eb713845f67960d,Hooli,364.81,09/22/2023,migrated,yes,33,FY-5615
+Electronics,6.32,Ceramic Mug,246,4e9d865e272c4e6bd25dd71ea4373465,Wayne,363.87,N/A,see ticket 88,no,8,CZ-7551
+Kitchen & Dining,1.80,Throw Pillow,682,faa82cbcb139eb02d7c7ba1cb79222db,Globex,,01/30/2022,dup?,no,16,EY-1335
+Electronics,6.54,Toy Robot,516,a1ae5364ee827fd4901b5e91578a99d4,Soylent,,01/03/2024,VIP,no,30,AZ-6005
+Clothing,3.76,Olive Oil,273,3714f698b788952acffc5322cf089d3b,Umbrella,383.65,01/07/2022,check address,no,1,HX-3590
+Electronics,0.07,Ceramic Mug,726,3f3bd44090ef7e9bf215bdab74bbd331,Northwind,193.01,03/19/2020,migrated,no,26,DZ-5149
+Consumer Electronics,4.61,Shampoo,741,f59a60b2fea7d0960a177229a12efd88,Hooli,49.41,03/08/2021,migrated,yes,3,DY-9940
+snacks,0.80,Face Serum,601,af14dd234270517ff8e623a6a4665825,Globex,65.03,12/28/2021,check address,no,11,GX-6201
+snacks,5.88,Desk Lamp,554,472f9fed98dcad4e3ce7ddf3d8e59dcc,Stark,99.46,06/19/2024,migrated,no,7,BY-6496
+snacks,5.75,Cotton T-Shirt,437,596d46029c108be426ae9053730b6ad7,Acme,159.68,01/02/2020,,yes,23,EX-4838
+Electronics,null,Puzzle Cube,N/A,1119fe55642bb91bf519eed87a78c434,Soylent,219.87,09/28/2022,migrated,yes,9,GY-9062
+Electronics,10.97,Organic Oats,865,f4e9b6dadac38d0f1ad7e821886d2275,Globex,203.65,09/25/2022,see ticket 88,no,24,DX-2571
+Clothing,5.44,Olive Oil,497,a4447842ef7f620bf450708ce4567163,Vandelay,200.32,04/17/2019,dup?,no,28,AY-4884
+Kitchen & Dining,3.98,Wool Scarf,360,42496621030b284a7b73410bab80d0f6,Stark,10.86,05/24/2020,see ticket 88,yes,17,HY-5522

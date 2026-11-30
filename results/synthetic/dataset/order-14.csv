@@ -1,0 +1,31 @@
+quantity,status,batch_id,currency,score_v2,ship_ctry,bill_to,amt_incl_tax,Order Number,is_gift,row_hash
+11,N/A,29,pound sterling,0.3510,Canada,null,"2.339,99 €",186028,N,480a3b2893dc2015e9f9d759efe017c1
+2,dispatched,19,INR,0.1089,Brazil,C-31533,"385,87 €",194403,N,e6d49bb7be685dfc2d0e91a8a07cff60
+11,money back,15,INR,0.1328,India,C-82666,"1.854,38 €",476573,N,518b40699a87d11ce133ad971005955e
+12,money back,35,null,0.1961,Spain,C-60188,"1.583,55 €",395980,Y,661d2ee814d43636896077c5c866463c
+3,money back,38,pound sterling,0.7934,Germany,C-54248,"1.377,73 €",979802,N,5dcff8727dddd2c54ab7bd5eee5a723f
+11,reembolsado,27,Euro,0.7097,Brazil,C-27723,"307,33 €",679695,Y,1dbb318ef94dbf705361d9ee046d6eed
+8,pending,35,N/A,0.6995,Japan,C-27138,N/A,856700,Y,2d5dd4c3d3882c3ca84ba08568921b62
+,dispatched,3,pound sterling,0.7744,UK,,"2.263,00 €",174017,N,f0f73fd3089ed5339356270dfaa952d6
+2,money back,2,null,0.2014,France,C-71949,"1.786,55 €",977093,N,57dc255b7daf826271d8a75546129bad
+12,awaiting payment,33,pound sterling,0.9688,Canada,C-18644,"2.325,63 €",689912,N,250b1e36b62cb439e513f2a24c6fe271
+3,reembolsado,3,USD,0.5313,N/A,C-89997,"1.949,42 €",547306,N/A,fed911287a6ed6d2afdeced05ce48338
+9,money back,15,,0.2652,United States,C-35493,"169,70 €",623169,Y,24fda7d3c719f9a49a4d59986931c263
+1,pending,27,USD,0.8050,Spain,C-26710,"1.004,23 €",419502,N,04424b7462ce2aed6d54daa08ab5d58c
+11,money back,15,EUR,0.2481,UK,C-78667,"2.113,66 €",410012,Y,246c6f827094228b617fc3a5df1e09b7
+6,money back,34,pound sterling,0.0173,UK,C-84104,"1.803,40 €",182471,Y,9fc0c36a215d21e8fda22490fe13748c
+5,reembolsado,32,USD,0.7599,null,C-68771,"1.227,79 €",705157,N,03815453b254573a9b196fe517e77761
+2,reembolsado,20,USD,0.1283,Spain,C-58150,"1.139,69 €",522889,null,d6e1d6230cfab82a010cd658e3788d7a
+12,reembolsado,7,pound sterling,0.9911,UK,C-85024,"985,35 €",266020,N,fdac1dedba8974c59753534d5780846e
+1,awaiting payment,18,EUR,0.8409,Japan,null,null,992521,N,af89ddec8dff55d2e49e0e76b891dc9d
+10,money back,13,USD,0.3351,United States,null,"889,32 €",506921,N/A,5187f186df1930dc57eaddd0afc4bc24
+11,dispatched,6,USD,0.9664,Japan,C-56076,"1.179,78 €",874666,N,ff0d3bf060e108f224554278942c0f23
+4,pending,6,INR,0.5914,Mexico,C-82479,"1.479,28 €",321769,Y,e86782065570f432ea783e563504e8cd
+5,pending,2,USD,0.5441,Germany,C-58669,"389,14 €",844530,Y,c1089ccadb8f15f7115fcbd5d13f1323
+12,awaiting payment,2,Euro,0.2839,UK,N/A,"427,49 €",911692,Y,739d637e3c26babde4472ecd5cbfb5e9
+11,dispatched,12,USD,0.9008,Japan,C-81911,"1.579,19 €",416641,Y,9a3b40360df15f17e264a29cfa78e1a1
+4,money back,1,INR,0.6130,N/A,C-16955,"1.437,06 €",614764,N,bfc72ba668498bbbeb1650c5636cc115
+7,null,29,USD,0.2897,Canada,C-63229,"1.227,49 €",279303,Y,801925750a3f250d2767e570b2b7445e
+1,money back,22,Euro,0.3117,United States,C-55853,"1.303,36 €",893103,N,5c5d847d09c8323a978adcedae45a4fe
+6,money back,18,INR,0.2988,null,C-25622,"888,81 €",907814,Y,d130f9e8712e58d7f2b7403b34ddb276
+5,awaiting payment,8,EUR,0.3284,United States,C-50799,"2.494,00 €",189762,Y,bb11c383314abf3cbc5d8061c3f87d96

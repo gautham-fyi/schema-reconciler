@@ -1,0 +1,73 @@
+entity: order
+description: A purchase placed by a customer.
+fields:
+- name: order_id
+  type: string
+  required: true
+  description: Unique identifier of the order.
+  aliases:
+  - order number
+- name: customer_ref
+  type: string
+  description: Identifier of the customer who placed the order.
+  aliases:
+  - customer id
+- name: order_date
+  type: date
+  description: Date the order was placed.
+  aliases:
+  - ordered at
+  - purchase date
+- name: total_amount
+  type: number
+  description: Order total including tax.
+  aliases:
+  - total
+  - order total
+- name: currency
+  type: enum
+  description: ISO currency of the order total.
+  values:
+  - USD
+  - EUR
+  - GBP
+  - INR
+  value_aliases:
+    USD:
+    - $
+    EUR:
+    - €
+    GBP:
+    - £
+- name: order_status
+  type: enum
+  description: Fulfilment state of the order.
+  aliases:
+  - status
+  values:
+  - pending
+  - paid
+  - shipped
+  - delivered
+  - cancelled
+  - refunded
+  value_aliases:
+    cancelled:
+    - canceled
+- name: shipping_country
+  type: string
+  description: Destination country of the shipment.
+  aliases:
+  - country
+  - ship to country
+- name: item_count
+  type: integer
+  description: Number of items in the order.
+  aliases:
+  - items
+  - quantity
+- name: is_gift
+  type: boolean
+  description: Whether the order is marked as a gift.
+  aliases:
+  - gift

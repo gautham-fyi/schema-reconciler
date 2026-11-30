@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Secrets
+.env
+
+# Local runs (published results live in results/)
+bench_out/
+out/
+plans/
+.reconciler_lock/
+
+# Downloaded datasets (fetch with scripts/fetch_t2dv2.sh)
+data/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

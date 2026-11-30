@@ -1,0 +1,65 @@
+entity: customer
+description: A person or business that has an account with us.
+fields:
+- name: customer_id
+  type: string
+  required: true
+  description: Stable identifier of the customer in the source system.
+  aliases:
+  - cust id
+  - client id
+  - customer number
+- name: email
+  type: email
+  description: Primary contact email address.
+  aliases:
+  - email address
+- name: full_name
+  type: string
+  description: Customer's full display name.
+  aliases:
+  - name
+  - customer name
+- name: phone
+  type: phone
+  description: Primary phone number.
+  aliases:
+  - phone number
+  - telephone
+  params:
+    default_country_code: '1'
+- name: signup_date
+  type: date
+  description: Date the customer first registered.
+  aliases:
+  - joined
+  - created at
+- name: lifetime_value
+  type: number
+  description: Total revenue from this customer in the source currency.
+  aliases:
+  - ltv
+  - total spent
+- name: status
+  type: enum
+  description: Lifecycle status of the account.
+  aliases:
+  - account status
+  values:
+  - active
+  - trial
+  - churned
+  value_aliases:
+    active:
+    - live
+    trial:
+    - trialing
+    churned:
+    - cancelled
+    - canceled
+- name: marketing_opt_in
+  type: boolean
+  description: Whether the customer agreed to receive marketing messages.
+  aliases:
+  - newsletter
+  - subscribed

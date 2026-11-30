@@ -1,0 +1,31 @@
+total_spent,cust_id,contact_person,email,contact_2,stage,_rev,SignupDate,newsletter
+"2.911,75 €",82435,Sven Novak,mateo.kowalski69@mail.example,+1-683-424-9364,gekündigt,20,2022/08/07,
+"1.865,93 €",79356,Jo Okafor,N/A,+1-308-687-2809,gekündigt,34,2023/01/30,TRUE
+"3.814,91 €",19223,Jo Larsen,priya.rossi4@example.com,+1-377-764-9246,Trial,27,2019/03/05,FALSE
+"8.086,48 €",86750,Quinn Dubois,farah.silva49@corp.example,+1-552-465-2424,churned,12,2019/01/14,TRUE
+"8.407,96 €",72828,Carla Müller,farah.smith29@example.com,+1-829-614-6377,churned,23,2021/02/12,TRUE
+"7.225,98 €",97284,Viktor Silva,farah.muller31@shop.example,+1-591-828-2291,live,18,2022/08/01,FALSE
+null,57637,Quinn Kim,tara.nguyen46@example.com,+1-659-416-6611,churned,8,2022/11/30,FALSE
+"3.462,36 €",73227,Mateo Tanaka,farah.dubois43@corp.example,+1-844-341-7681,prueba,13,N/A,N/A
+"2.348,98 €",74518,Wen Tanaka,ivan.patel89@mail.example,+1-650-574-7949,live,10,2022/01/19,FALSE
+"4.655,70 €",96980,Uma Nguyen,N/A,+1-752-878-9903,gekündigt,14,2022/10/15,FALSE
+"46,39 €",88597,Alice Larsen,yusuf.kowalski99@example.com,+1-537-885-7002,churned,11,2024/04/25,TRUE
+"8.304,44 €",40742,Ivan Kim,jo.kim65@mail.example,+1-939-672-8938,Trial,29,2023/07/22,TRUE
+"2.073,76 €",50010,Uma Müller,kai.kim45@shop.example,+1-825-647-7627,prueba,16,2023/06/08,FALSE
+"1.111,59 €",57058,Bob Kowalski,quinn.kowalski72@shop.example,+1-776-657-2904,ex-customer,38,2019/05/04,TRUE
+"5.140,07 €",74801,Zoe Rossi,quinn.haddad65@shop.example,+1-212-681-7488,churned,5,2023/09/09,FALSE
+"1.102,52 €",95338,Nia Smith,dev.kowalski36@corp.example,+1-501-780-3740,churned,22,2019/05/12,FALSE
+"7.416,56 €",40308,Mateo Okafor,quinn.rossi89@mail.example,+1-280-737-9423,live,7,2020/12/19,FALSE
+"3.888,69 €",82628,Bob Silva,gus.muller25@example.com,+1-738-710-8815,Trial,23,2020/12/03,FALSE
+"4.612,93 €",49885,Priya Kowalski,dev.haddad38@corp.example,+1-885-830-7907,churned,5,2020/11/19,FALSE
+"7.954,92 €",48861,Alice Müller,quinn.okafor96@shop.example,+1-419-431-1135,live,6,2024/02/03,TRUE
+"3.722,15 €",33407,Dev Larsen,priya.silva66@mail.example,+1-936-782-9831,live,10,2022/04/24,FALSE
+"8.455,69 €",94572,Kai Tanaka,lena.nguyen45@mail.example,+1-591-569-7538,prueba,31,2019/01/06,TRUE
+,64515,Viktor Kim,lena.kowalski85@corp.example,+1-676-551-5019,prueba,21,2023/11/26,TRUE
+"3.485,64 €",65887,Tara Okafor,hana.okafor31@shop.example,+1-448-267-6585,ex-customer,12,2023/06/24,FALSE
+"1.129,04 €",32597,Hana Okafor,sven.tanaka10@mail.example,null,ex-customer,31,2019/10/31,N/A
+"4.024,82 €",66671,Viktor Kowalski,zoe.silva25@mail.example,+1-778-646-8531,,34,2019/06/29,TRUE
+"6.412,25 €",26624,Sven Silva,priya.dubois15@example.com,+1-208-334-9796,prueba,21,2019/09/12,FALSE
+"715,31 €",43557,Zoe Silva,hana.patel94@example.com,+1-951-841-9713,ex-customer,6,2021/10/20,FALSE
+"8.791,62 €",72988,Omar Rossi,quinn.nguyen52@shop.example,+1-488-528-7186,live,4,2021/06/22,TRUE
+"2.170,65 €",83611,Gus Kowalski,ivan.novak24@corp.example,+1-468-552-2797,live,4,2022/09/20,TRUE

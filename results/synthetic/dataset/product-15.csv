@@ -1,0 +1,31 @@
+legacy_code,IsListed,precio,manufacturer,intro_date,level,title,mass,tmp_col,_rev,article_id
+B7,1,$75.52,Acme,05.05.2020,881,,3.74,call back,31,GY-8757
+Q3,1,null,Vandelay,02.05.2020,54,Face Serum,8.82,,19,EZ-3308
+Z9,0,null,Acme,15.10.2022,602,Face Serum,0.32,,23,HZ-3346
+A1,1,$191.26,Stark,07.02.2024,809,Board Game,10.76,see ticket 88,40,DZ-8637
+Q3,1,$100.27,Umbrella,06.05.2022,736,Cotton T-Shirt,7.74,VIP,35,CZ-2109
+K2,1,$298.89,Stark,31.12.2023,73,Wool Scarf,,VIP,8,BY-8443
+B7,1,$70.01,null,09.02.2023,454,Headphones,6.64,call back,1,AZ-1605
+B7,,$115.64,Initech,26.12.2023,309,Headphones,5.63,check address,36,DX-7481
+Q3,1,$197.10,Acme,,169,Organic Oats,N/A,,6,HZ-8232
+K2,0,$327.86,Soylent,18.07.2022,763,Face Serum,9.73,VIP,22,AX-1677
+K2,1,$366.07,Wayne,07.03.2020,null,Ceramic Mug,6.11,call back,11,CY-9181
+K2,1,$248.23,Soylent,25.11.2019,N/A,Green Tea,11.73,see ticket 88,25,BY-9545
+K2,1,$160.18,Initech,15.08.2020,457,USB-C Cable,6.39,dup?,17,GZ-5321
+K2,0,$58.76,Northwind,07.02.2020,22,Denim Jacket,11.24,migrated,2,DZ-3826
+A1,N/A,$332.44,Stark,14.02.2022,813,Denim Jacket,5.67,check address,21,CZ-7729
+Z9,0,$214.40,,21.01.2019,11,N/A,4.33,see ticket 88,39,CX-7342
+Z9,1,$90.32,Umbrella,,,Organic Oats,4.18,check address,39,DX-1616
+Q3,0,$78.75,Soylent,22.08.2023,171,,0.13,migrated,17,AY-9098
+Z9,0,$166.44,Umbrella,10.11.2022,539,Toy Robot,2.36,see ticket 88,31,GY-2365
+A1,0,null,Stark,29.01.2024,200,Denim Jacket,4.90,dup?,7,DZ-3235
+Z9,0,$169.68,Northwind,07.08.2022,104,Olive Oil,9.65,migrated,8,AY-4202
+K2,0,$354.04,Soylent,25.10.2019,843,Organic Oats,9.95,,37,GY-4593
+K2,1,$70.43,Initech,09.08.2023,218,Denim Jacket,9.32,check address,8,BY-4298
+Q3,0,$271.73,Vandelay,13.08.2022,126,Wireless Mouse,6.32,see ticket 88,14,EX-5182
+A1,0,$199.47,Umbrella,27.09.2022,486,Cotton T-Shirt,8.25,see ticket 88,21,BY-1409
+K2,1,N/A,Vandelay,16.04.2020,769,Desk Lamp,0.60,check address,9,GX-2073
+A1,1,$175.14,Umbrella,21.09.2023,87,,1.57,check address,4,GX-6304
+A1,1,$21.79,Northwind,14.07.2022,495,Green Tea,5.69,see ticket 88,22,DZ-7861
+Q3,1,$140.01,Initech,14.01.2020,106,Face Serum,7.62,call back,5,HY-3198
+Q3,1,$280.09,Acme,29.04.2024,808,Toy Robot,1.71,,40,GZ-1799

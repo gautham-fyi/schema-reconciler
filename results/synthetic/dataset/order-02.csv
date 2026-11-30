@@ -1,0 +1,31 @@
+order_status,row_hash,txn_id,currency,sum,purchase date,cantidad,GiftWrap
+Refunded,c664f6a6d9a29dc4210ef5ba2af84c76,ID727240,EUR,$235.81,2020/12/24,3,true
+Refunded,76a50129eb1e522f6c172719283535cf,ID747591,usd,"$1,991.37",2019/05/24,11,true
+dispatched,7ee5fa2eed9dcb40036178cc25bd3eeb,ID205913,EUR,"$2,272.31",2024/02/11,2,false
+Refunded,d0be827ba8c51a575e18b1930d71868e,ID159811,N/A,"$1,064.99",2024/06/13,4,true
+???,bd3cdf6a98bc01a5cf2abcc688bf3bf1,ID425096,GBP,"$1,375.89",2022/08/02,9,false
+awaiting payment,7f6525233a0f3d58dda66854ecd8c265,ID210754,dollars,"$1,929.31",2022/11/18,N/A,false
+dispatched,44b58f1191dc15ddd05c0276fe4e3d9c,ID217238,₹,$52.88,2019/02/22,3,false
+awaiting payment,0df190054023974b765fc93ecf17cf5a,ID650757,₹,"$2,216.83",2019/03/17,6,N/A
+???,ba60b295b8732ec867001437ff4a3041,ID617541,usd,"$1,958.09",2019/01/29,12,false
+in transit,57aa1b6f37a55864b6c2672678a38c3c,ID236920,usd,$485.79,2019/10/11,6,false
+null,55d7fccf8f68d1a17d6b9978e0f3f2a5,ID653407,null,$614.91,2021/03/28,9,false
+SHIPPED,2cc15ccce246d28650b1e83afd4bde1d,ID397676,₹,"$1,464.49",2019/08/05,9,false
+Paid,e12f9856b8d1d4d81e09582abfae5724,ID431227,dollars,"$1,648.38",,11,true
+Paid,3626d1dfd47d5c1d1a376f422afa90e3,ID229564,rupees,$694.38,2020/12/13,6,true
+in transit,8a61a71c1901003fe6836994b6fa8f36,ID805478,rupees,$750.30,2024/04/03,9,true
+Paid,5ba0e9d919fb26dd16c7f10e11b9b018,ID566464,rupees,null,2021/08/22,8,true
+Paid,b6d3f09ac3a527e8577e36a5380a3d7c,ID172925,EUR,$630.21,,2,true
+,603d180fb1e0a4c55a17cfa8c47582da,ID959600,₹,"$1,259.07",2021/07/08,,true
+???,e9ca88c7f026ff843fa2ceae5e616c17,ID812108,rupees,$560.38,2020/10/29,7,true
+awaiting payment,2d70f4b93a4592cb7bfa630226cd49c7,ID871652,dollars,"$2,220.42",2019/01/18,8,false
+in transit,9bde94d342b9471fc6adbedc70e4b95a,ID371257,EUR,"$1,846.78",2023/07/16,5,true
+Refunded,8316f3e0d5a7c38f256ddba6bc68ff0c,ID372992,dollars,$831.75,2019/11/30,12,null
+dispatched,b6ecaaef52ce78f38d2df6a9be5a221f,ID970275,rupees,"$1,894.65",2019/01/22,12,
+Refunded,6a10f8fa50a4c4df5adec87394854dae,ID131037,dollars,$389.25,2022/11/22,5,false
+SHIPPED,2b18247387f0a189d0391e4a8c857cf3,ID659445,,"$2,302.23",2022/01/20,7,false
+???,53a9e793d8581ec3f53cdcbd27133c9e,ID346673,GBP,$728.70,2023/08/23,2,true
+in transit,e1499835c713daf7ddd34553cffff1f9,ID141214,rupees,"$2,088.73",2021/03/08,6,false
+???,deaa665f3bdb71d4d206f23c176fbcda,ID129730,null,N/A,2021/11/25,4,false
+null,f857b86dcebb28a064930f95bfd35252,ID606716,rupees,"$2,071.69",2019/06/04,8,false
+in transit,03feefdceeda22fa83a763e59e16f2af,ID221006,GBP,"$1,128.38",2019/04/02,11,true

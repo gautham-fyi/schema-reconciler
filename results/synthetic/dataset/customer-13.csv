@@ -1,0 +1,31 @@
+email,Customer ID,PhoneNo,estado,lifetime_value,updated_by,joined,marketing_opt_in,is_deleted,_rev,Customer Name
+tara.haddad95@mail.example,X87650,339.325.9209,ex-customer,"2.003,84 €",svc_sync,2019/12/02,FALSE,TRUE,22,Yusuf Kim
+hana.patel89@shop.example,X99045,664.774.2922,null,"2.438,38 €",etl_bot,2021/12/26,FALSE,TRUE,40,Sven Nguyen
+quinn.patel56@mail.example,X32871,205.527.4018,ex-customer,"4.382,44 €",svc_sync,2023/09/05,TRUE,TRUE,29,Nia Kowalski
+gus.nguyen45@corp.example,X10680,833.754.4108,ACTIVE,"8.827,59 €",svc_sync,2020/09/23,TRUE,FALSE,17,null
+carla.garcia40@example.com,X13577,843.816.7192,Cancelled,"1.040,18 €",etl_bot,2020/09/03,TRUE,FALSE,20,Carla Garcia
+priya.okafor96@shop.example,X88499,743.270.1264,churned,"1.893,46 €",jsmith,2019/08/04,FALSE,FALSE,11,Dev Garcia
+uma.kowalski86@shop.example,X57776,400.787.5871,churned,"7.162,11 €",jsmith,2021/09/29,TRUE,FALSE,25,Jo Silva
+alice.kim10@example.com,X51940,277.987.2892,churned,"676,37 €",admin,2021/09/18,TRUE,TRUE,24,Dev Patel
+quinn.kim25@example.com,X12428,N/A,ex-customer,"3.729,03 €",etl_bot,2019/06/03,TRUE,TRUE,15,Bob Dubois
+quinn.haddad17@mail.example,X17898,318.405.7249,Cancelled,null,etl_bot,2019/05/25,TRUE,FALSE,6,Wen Garcia
+zoe.dubois45@shop.example,X66557,484.402.5261,Lapsed,"6.414,37 €",svc_sync,2023/12/11,null,TRUE,30,N/A
+,X44533,614.787.2900,ACTIVE,"7.138,24 €",jsmith,2019/12/18,TRUE,TRUE,38,Tara Smith
+rosa.kowalski34@mail.example,X41083,889.626.4828,Cancelled,"1.055,36 €",admin,2021/06/18,TRUE,TRUE,7,Gus Smith
+zoe.kowalski1@mail.example,X41673,459.590.7732,Lapsed,"8.008,84 €",admin,2021/06/28,TRUE,FALSE,8,Yusuf Okafor
+kai.larsen65@example.com,X87065,302.634.9687,Lapsed,"3.213,05 €",etl_bot,2024/06/10,TRUE,TRUE,14,Tara Silva
+bob.haddad39@example.com,X23876,388.366.3228,N/A,"7.327,72 €",svc_sync,2020/12/13,TRUE,FALSE,34,Hana Novak
+tara.larsen14@example.com,X69134,484.353.3327,Cancelled,"4.245,07 €",etl_bot,null,TRUE,TRUE,17,Sven Kim
+zoe.kim68@shop.example,X37439,737.998.4436,churned,"8.022,18 €",jsmith,2021/10/21,TRUE,FALSE,3,Mateo Nguyen
+yusuf.patel46@example.com,X19835,705.747.3775,churned,"4.301,61 €",svc_sync,2020/07/21,TRUE,TRUE,20,Ivan Rossi
+uma.larsen80@shop.example,X93812,411.447.4028,Lapsed,"2.320,27 €",etl_bot,2021/12/21,,FALSE,37,Erin Haddad
+erin.novak5@mail.example,X40086,350.600.2261,churned,"1.356,06 €",etl_bot,,FALSE,TRUE,32,Kai Haddad
+viktor.larsen81@shop.example,X24111,680.558.6231,churned,"4.468,21 €",etl_bot,2021/03/06,FALSE,TRUE,32,Omar Kowalski
+kai.novak35@shop.example,X40174,871.877.2437,Lapsed,"448,28 €",svc_sync,2022/06/21,FALSE,TRUE,36,Farah Patel
+alice.muller44@corp.example,X39223,424.265.9679,ex-customer,"1.476,22 €",svc_sync,2019/10/01,FALSE,TRUE,27,Ivan Silva
+alice.garcia99@example.com,X22950,218.227.2539,Lapsed,"7.871,67 €",etl_bot,2021/07/28,FALSE,TRUE,31,Omar Smith
+omar.dubois1@shop.example,X67566,788.779.2316,Lapsed,"5.164,39 €",admin,2019/02/07,TRUE,FALSE,2,Jo Nguyen
+dev.tanaka93@shop.example,X86638,307.991.7060,Cancelled,"7.768,32 €",etl_bot,2022/07/06,TRUE,FALSE,34,Rosa Nguyen
+carla.tanaka16@corp.example,X24822,446.803.7898,ACTIVE,"1.357,61 €",jsmith,2022/02/19,TRUE,FALSE,23,Priya Müller
+alice.kim12@mail.example,X52510,742.548.7130,ex-customer,"4.322,69 €",etl_bot,2019/06/26,FALSE,TRUE,19,Sven Haddad
+mateo.dubois29@example.com,X66999,947.605.7933,,"4.217,30 €",etl_bot,2024/06/09,TRUE,FALSE,3,Uma Novak

@@ -1,0 +1,31 @@
+updated_by,prod_code,v1,hersteller,mass,legacy_code,existencias,enabled,source_system,release date,name
+etl_bot,DX-9971,386.82,Northwind,2.65,Z9,61,TRUE,legacy_crm,11 Jul 2022,Denim Jacket
+etl_bot,CZ-4530,86.05,Northwind,0.51,Z9,254,TRUE,shopify,07 Jul 2019,Denim Jacket
+svc_sync,CZ-6023,86.68,Wayne,7.94,Z9,433,FALSE,legacy_crm,19 Aug 2022,Wireless Mouse
+svc_sync,HZ-9609,54.26,Acme,5.49,A1,793,FALSE,sap,null,N/A
+etl_bot,FY-8491,266.47,Acme,5.54,B7,875,TRUE,sap,09 Jul 2023,Throw Pillow
+svc_sync,FX-6455,166.53,Northwind,5.58,B7,64,TRUE,legacy_crm,02 Apr 2021,Cotton T-Shirt
+etl_bot,FY-2971,217.32,null,10.14,K2,539,FALSE,csv_import,18 May 2023,Board Game
+jsmith,BY-9937,272.99,Soylent,2.27,B7,600,TRUE,sap,14 Oct 2019,Lip Balm
+etl_bot,HZ-9555,64.94,Globex,10.17,B7,338,TRUE,sap,12 Jun 2023,Cotton T-Shirt
+etl_bot,DZ-6223,255.87,Initech,6.04,Q3,766,FALSE,csv_import,29 Mar 2021,Desk Lamp
+admin,EZ-9531,45.06,Vandelay,4.43,Z9,261,TRUE,legacy_crm,06 Sep 2019,Puzzle Cube
+jsmith,GY-8622,277.90,Initech,N/A,Q3,197,TRUE,csv_import,20 Feb 2023,Headphones
+jsmith,FY-3771,344.13,Soylent,9.43,A1,358,FALSE,legacy_crm,05 Feb 2022,Cotton T-Shirt
+svc_sync,HX-9385,67.98,Acme,6.54,B7,158,FALSE,sap,13 Dec 2023,Wool Scarf
+svc_sync,DZ-9683,235.71,Acme,4.85,K2,610,FALSE,sap,14 Apr 2020,Shampoo
+jsmith,AX-5017,56.43,,2.96,K2,732,FALSE,csv_import,17 Feb 2022,Cotton T-Shirt
+jsmith,AZ-2216,290.21,N/A,5.58,K2,354,TRUE,shopify,11 Aug 2021,Board Game
+admin,CZ-3398,N/A,Initech,7.06,K2,323,TRUE,csv_import,16 Feb 2020,Organic Oats
+svc_sync,BX-9850,75.60,Wayne,4.75,Z9,676,N/A,sap,11 Jul 2019,
+admin,GY-6427,136.55,Acme,4.81,K2,763,FALSE,csv_import,19 Nov 2020,Denim Jacket
+jsmith,GX-5337,282.65,Globex,6.22,Z9,112,FALSE,shopify,02 Sep 2023,USB-C Cable
+svc_sync,AX-7714,325.88,Northwind,5.83,Q3,93,FALSE,csv_import,10 Sep 2020,Shampoo
+admin,FX-6135,116.33,Umbrella,8.50,Q3,823,,csv_import,16 Jan 2023,Puzzle Cube
+svc_sync,BX-1657,272.25,Globex,3.46,A1,64,FALSE,sap,19 May 2022,N/A
+jsmith,DY-4064,N/A,Globex,null,K2,743,TRUE,csv_import,16 Sep 2020,Organic Oats
+svc_sync,AX-3584,257.09,Umbrella,3.13,A1,199,FALSE,sap,19 Nov 2022,Lip Balm
+admin,DY-1541,205.89,Stark,0.92,K2,497,FALSE,csv_import,22 Apr 2023,Toy Robot
+jsmith,BX-9248,84.33,Northwind,9.41,A1,554,null,legacy_crm,08 Apr 2023,Desk Lamp
+jsmith,FX-3233,62.80,Umbrella,4.41,Q3,78,FALSE,shopify,03 Jan 2019,Headphones
+jsmith,AZ-9940,5.65,Umbrella,1.32,Q3,242,TRUE,sap,18 Mar 2022,Ceramic Mug

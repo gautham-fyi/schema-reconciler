@@ -1,0 +1,31 @@
+onboarded,newsletter,CustID,nom_complet,updated_by,internal_comment,Email Address,estado,lifetime_value,tmp_col
+18.09.2022,true,84115,Hana Dubois,etl_bot,check address,tara.patel75@shop.example,Active,"3,531.28",migrated
+09.04.2022,,26226,Mateo Larsen,etl_bot,dup?,carla.dubois12@corp.example,activo,"2,843.82",dup?
+28.07.2023,true,39260,Hana Nguyen,etl_bot,migrated,priya.larsen86@example.com,ex-customer,"6,040.40",see ticket 88
+26.01.2024,true,92657,Quinn Patel,admin,,bob.larsen90@corp.example,Trial,"3,855.05",call back
+24.11.2021,false,92238,null,jsmith,dup?,uma.novak88@shop.example,activo,"1,914.21",
+11.05.2021,false,86414,Alice Smith,etl_bot,check address,jo.larsen50@corp.example,churned,"2,725.02",migrated
+21.08.2023,true,18108,Ivan Patel,svc_sync,check address,alice.patel46@mail.example,ex-customer,"1,101.15",migrated
+,false,85642,Ivan Nguyen,svc_sync,check address,tara.garcia64@example.com,Trial,"6,992.39",VIP
+04.12.2023,false,86748,Wen Novak,etl_bot,see ticket 88,gus.tanaka37@mail.example,ex-customer,"8,455.54",call back
+24.10.2021,false,61993,Lena Patel,etl_bot,call back,yusuf.nguyen51@shop.example,Active,"5,791.12",
+25.09.2019,false,16499,Yusuf Rossi,admin,,priya.garcia22@shop.example,Trial,"3,295.65",VIP
+25.12.2021,true,38977,Lena Garcia,svc_sync,VIP,mateo.silva36@mail.example,ex-customer,"2,277.97",dup?
+07.11.2019,true,16105,Hana Garcia,jsmith,dup?,nia.dubois71@corp.example,ex-customer,"1,235.29",dup?
+08.12.2021,false,82963,Hana Patel,etl_bot,call back,wen.kim46@shop.example,Active,"4,209.62",migrated
+11.11.2021,true,27455,null,svc_sync,check address,hana.okafor11@mail.example,churned,"6,720.14",migrated
+08.02.2019,false,47959,Gus Patel,etl_bot,call back,erin.nguyen85@mail.example,Active,847.13,migrated
+23.11.2023,true,64937,Tara Kowalski,etl_bot,dup?,alice.patel76@mail.example,activo,"7,964.40",dup?
+20.06.2021,true,28907,Tara Dubois,etl_bot,check address,ivan.muller1@mail.example,ex-customer,"1,465.16",
+10.05.2023,false,80868,Alice Patel,svc_sync,call back,nia.silva48@corp.example,Active,"6,010.50",
+11.01.2020,false,25439,Uma Rossi,jsmith,see ticket 88,erin.larsen66@example.com,Free Trial,"2,013.41",VIP
+31.05.2022,true,84830,Uma Garcia,etl_bot,,omar.kowalski88@shop.example,,"6,356.91",call back
+09.01.2019,false,50433,Viktor Garcia,jsmith,check address,mateo.kim51@example.com,null,"8,946.65",check address
+09.05.2023,false,83434,Mateo Tanaka,admin,dup?,priya.haddad52@example.com,ex-customer,"3,634.29",call back
+25.06.2023,true,99391,Wen Tanaka,admin,check address,gus.garcia27@shop.example,Active,"3,791.49",check address
+03.11.2019,true,33688,Gus Patel,admin,VIP,farah.garcia44@example.com,Active,"3,209.53",dup?
+19.12.2019,true,23507,Farah Kim,svc_sync,VIP,dev.smith73@mail.example,Trial,829.75,migrated
+17.10.2019,true,86231,Uma Rossi,svc_sync,call back,rosa.garcia47@example.com,Active,"3,293.57",call back
+27.08.2021,null,84868,Carla Tanaka,svc_sync,,carla.dubois27@shop.example,Trial,,migrated
+21.06.2022,true,93743,Yusuf Kim,etl_bot,call back,erin.haddad33@corp.example,Trial,"4,128.04",VIP
+25.01.2023,true,34624,Omar Kim,svc_sync,VIP,tara.rossi61@example.com,Trial,"6,328.36",migrated

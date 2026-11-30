@@ -1,0 +1,31 @@
+item_count,betrag,currency,updated_by,notes,ord_stat,txn_id,client_ref,order_date,land
+12,null,,jsmith,see ticket 88,Refunded,C-133254,C-24257,06/17/2021,France
+12,$288.12,INR,admin,,on hold,C-977239,C-10781,10/31/2019,United States
+11,"$1,430.21",usd,svc_sync,see ticket 88,received by customer,C-477043,C-67886,10/24/2022,Spain
+3,$657.93,null,svc_sync,dup?,on hold,C-679114,C-91742,03/10/2023,Canada
+null,"$1,250.92",dollars,jsmith,dup?,delivered,C-368106,C-90671,10/17/2021,Mexico
+3,$218.13,€,admin,check address,on hold,C-632819,C-10272,05/25/2019,France
+7,$718.57,INR,etl_bot,dup?,on hold,C-735419,C-76732,01/07/2020,Mexico
+5,"$1,294.60",dollars,jsmith,check address,received by customer,C-624596,C-23048,06/02/2021,France
+5,"$2,035.41",Rs.,admin,check address,received by customer,C-240763,C-61060,01/03/2019,Germany
+4,null,EUR,etl_bot,VIP,out for delivery,C-398374,C-79345,06/11/2021,Mexico
+11,"$2,437.87",€,jsmith,check address,received by customer,C-739860,null,04/14/2023,Mexico
+5,"$1,557.02",pound sterling,admin,VIP,on hold,C-316127,C-36136,11/12/2020,United States
+10,"$2,025.23",,admin,dup?,voided,C-983387,C-29046,02/20/2024,UK
+1,$978.81,€,etl_bot,check address,on hold,C-450418,C-41862,08/19/2019,India
+3,$306.74,EUR,jsmith,check address,on hold,C-287233,C-51240,01/03/2023,India
+12,$772.66,Rs.,svc_sync,check address,N/A,C-532123,C-40200,03/21/2024,United States
+1,"$1,692.42",pound sterling,svc_sync,dup?,Refunded,C-746970,C-88049,12/26/2021,Brazil
+11,"$1,408.99",pound sterling,jsmith,VIP,Refunded,C-734011,C-66372,06/21/2023,Mexico
+3,$286.82,pound sterling,jsmith,migrated,out for delivery,C-664243,C-56007,09/14/2023,Germany
+12,$546.08,null,admin,VIP,out for delivery,C-977994,C-15444,07/01/2021,Canada
+5,"$1,717.63",INR,jsmith,see ticket 88,null,C-322782,C-50005,11/09/2020,Spain
+12,"$2,351.83",usd,etl_bot,dup?,out for delivery,C-259534,C-29429,09/23/2021,Germany
+3,null,€,jsmith,migrated,delivered,C-998283,C-58075,07/28/2020,Brazil
+1,null,Rs.,etl_bot,VIP,out for delivery,C-539882,C-64048,12/25/2023,UK
+10,"$2,240.07",EUR,svc_sync,dup?,on hold,C-244107,C-91203,05/28/2023,Mexico
+12,"$1,852.16",usd,etl_bot,call back,voided,C-918329,C-16035,02/22/2024,France
+6,"$1,685.23",Rs.,jsmith,check address,delivered,C-721018,C-57243,12/17/2023,India
+7,"$1,358.75",INR,admin,see ticket 88,out for delivery,C-177129,C-92335,04/09/2021,Spain
+7,"$2,043.76",EUR,svc_sync,migrated,Refunded,C-965524,C-53956,02/17/2022,Spain
+3,$817.09,,svc_sync,check address,received by customer,C-458782,C-10614,12/17/2021,Spain

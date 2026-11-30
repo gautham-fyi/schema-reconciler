@@ -1,0 +1,31 @@
+name,tmp_col,item code,v1,make,is_active,erscheinungsdatum,dim_1,bestand,familia
+Ceramic Mug,migrated,CY-8322,"396,80 €",Stark,true,03/19/2021,"2,96",738,Clothing
+Denim Jacket,migrated,BY-9304,"90,75 €",Acme,false,06/09/2024,,878,grocery
+Shampoo,migrated,FZ-5276,"132,35 €",Initech,true,08/12/2023,"0,99",295,HOME
+Board Game,check address,EZ-5943,"222,57 €",Globex,true,04/02/2024,"8,67",373,cosmetics
+Toy Robot,see ticket 88,CZ-7567,"356,05 €",,false,09/20/2020,"5,91",507,Clothing
+Desk Lamp,call back,BY-5299,"334,51 €",Northwind,true,07/27/2023,"3,51",385,gadgets
+Puzzle Cube,see ticket 88,EY-5157,"332,34 €",Globex,true,04/10/2022,"1,40",264,gadgets
+Wool Scarf,,DY-2385,"28,26 €",Umbrella,true,08/06/2020,"10,39",433,misc
+Wireless Mouse,VIP,AY-4015,"194,97 €",Stark,true,11/04/2022,"10,29",365,gadgets
+Ceramic Mug,migrated,CZ-8355,"204,21 €",Hooli,true,01/09/2019,"2,94",616,cosmetics
+Ceramic Mug,migrated,AY-8479,"293,67 €",Hooli,false,12/08/2022,"3,13",261,cosmetics
+Board Game,call back,GY-9523,"67,86 €",Acme,false,01/25/2023,"4,78",548,misc
+Lip Balm,call back,AX-8230,"167,91 €",Hooli,false,09/09/2022,"1,51",304,HOME
+Ceramic Mug,migrated,AZ-5368,"278,23 €",Globex,true,12/11/2022,"6,92",752,HOME
+Wool Scarf,migrated,HZ-4541,"4,41 €",Vandelay,false,12/16/2023,"8,83",559,misc
+Face Serum,check address,DY-3779,"180,96 €",Northwind,true,06/01/2020,"6,32",483,misc
+Headphones,VIP,BX-3272,"181,39 €",Northwind,true,02/06/2024,"4,13",480,misc
+Denim Jacket,migrated,AY-8900,"364,43 €",Globex,true,10/16/2023,"3,52",662,Clothing
+Lip Balm,,FZ-3343,"397,14 €",Acme,,04/24/2023,"4,59",352,grocery
+Desk Lamp,migrated,CX-8245,"298,73 €",Soylent,true,02/26/2023,"3,71",107,HOME
+Wool Scarf,migrated,DZ-1668,"241,37 €",Hooli,true,09/10/2023,"9,51",163,Clothing
+Face Serum,see ticket 88,AY-8945,"351,98 €",Globex,true,11/28/2019,"5,36",298,gadgets
+Green Tea,,BZ-8821,"283,72 €",Initech,false,07/23/2020,"3,34",478,gadgets
+Face Serum,see ticket 88,HY-4752,"34,08 €",Umbrella,false,01/06/2022,"0,11",540,grocery
+Organic Oats,dup?,GY-5139,"205,54 €",Vandelay,true,03/17/2021,"7,21",265,Clothing
+Lip Balm,see ticket 88,DX-1054,"21,37 €",Globex,true,11/15/2021,"6,00",798,cosmetics
+Cotton T-Shirt,check address,HY-3264,"73,76 €",Umbrella,false,11/25/2020,"7,07",77,Clothing
+Desk Lamp,check address,DZ-5468,"304,49 €",Vandelay,false,06/02/2019,"6,42",721,HOME
+Shampoo,migrated,GY-2019,"370,82 €",Acme,true,09/18/2023,"2,55",884,HOME
+Olive Oil,see ticket 88,GX-2543,"46,23 €",Vandelay,true,04/30/2019,"7,63",449,gadgets

@@ -1,0 +1,31 @@
+contact_mail,score_v2,phone,etl_loaded_at,promo_consent,acct #,amt,is_deleted,phase,fullName,SignupDate
+omar.haddad12@corp.example,0.9076,242.363.8312,2023-03-20T00:00:00,N/A,C-69702,290.15,FALSE,live,Jo Müller,10/03/2022
+mateo.muller58@example.com,0.5873,500.976.4812,2023-10-09T00:00:00,TRUE,C-85721,"7,097.52",FALSE,ex-customer,Hana Dubois,01/01/2022
+omar.haddad62@mail.example,0.9715,796.526.3522,2024-02-06T00:00:00,FALSE,C-10122,"1,332.58",FALSE,Free Trial,Mateo Tanaka,28/03/2019
+zoe.silva20@example.com,0.7771,516.464.6314,2024-01-07T00:00:00,TRUE,C-72058,"4,602.59",FALSE,Paying,Nia Dubois,03/11/2021
+viktor.okafor47@shop.example,0.3601,761.419.3488,2024-02-10T00:00:00,N/A,C-94846,N/A,FALSE,live,Rosa Müller,08/06/2020
+quinn.haddad31@corp.example,0.6935,881.436.7414,2024-06-26T00:00:00,FALSE,C-71683,"7,178.93",FALSE,prueba,Jo Nguyen,21/01/2021
+quinn.rossi49@corp.example,0.2723,233.535.7225,2023-10-23T00:00:00,TRUE,C-76863,"6,931.59",TRUE,live,Erin Smith,N/A
+alice.silva26@example.com,0.8912,,2023-05-05T00:00:00,FALSE,C-54873,"1,833.65",TRUE,Paying,Gus Silva,09/02/2020
+sven.muller8@mail.example,0.4747,428.870.9941,2023-09-23T00:00:00,FALSE,C-87633,"8,324.09",FALSE,Free Trial,null,03/08/2020
+null,0.6207,910.295.4246,2024-04-05T00:00:00,FALSE,C-81588,"6,174.33",FALSE,prueba,Omar Haddad,06/04/2021
+kai.muller31@corp.example,0.9280,675.352.4013,2023-01-13T00:00:00,FALSE,C-59793,"6,377.38",TRUE,prueba,Priya Larsen,11/02/2022
+omar.garcia68@shop.example,0.4031,640.541.7576,2023-02-12T00:00:00,null,C-40727,601.99,TRUE,Paying,Sven Okafor,21/02/2020
+carla.nguyen17@shop.example,0.6816,317.239.6764,2024-06-28T00:00:00,FALSE,C-92511,25.63,FALSE,Paying,Lena Kowalski,18/09/2019
+jo.novak48@example.com,0.3618,325.873.4448,2024-08-03T00:00:00,FALSE,C-59654,"7,926.26",TRUE,Paying,Kai Nguyen,04/02/2024
+wen.patel49@corp.example,0.3196,871.736.9623,2023-11-09T00:00:00,TRUE,C-56557,339.56,FALSE,Free Trial,Omar Kowalski,06/05/2020
+bob.larsen97@corp.example,0.7933,274.497.9026,2023-12-29T00:00:00,FALSE,C-18404,"4,729.98",TRUE,live,Wen Silva,28/01/2023
+nia.kim83@corp.example,0.4726,556.218.9135,2024-01-04T00:00:00,FALSE,C-61579,"2,970.02",TRUE,Paying,Viktor Smith,20/11/2023
+lena.nguyen50@mail.example,0.1125,295.405.8942,2023-09-29T00:00:00,FALSE,C-78977,621.34,TRUE,unbekannt,Yusuf Rossi,31/12/2021
+null,0.9258,486.510.9859,2023-09-07T00:00:00,TRUE,C-44918,"5,431.51",FALSE,live,Alice Silva,24/10/2021
+carla.haddad27@corp.example,0.6227,974.290.4298,2023-03-13T00:00:00,TRUE,C-90322,563.77,FALSE,Free Trial,Carla Kim,05/05/2020
+carla.garcia97@shop.example,0.5013,343.681.5442,2024-07-15T00:00:00,TRUE,C-96455,"7,799.74",TRUE,unbekannt,Sven Dubois,29/12/2023
+mateo.kim68@shop.example,0.4083,986.983.4722,2023-04-09T00:00:00,FALSE,C-98762,452.92,FALSE,prueba,Kai Smith,14/07/2019
+null,0.1598,792.507.1530,2024-02-27T00:00:00,FALSE,C-52223,"3,290.51",TRUE,live,Ivan Nguyen,31/01/2019
+dev.novak73@shop.example,0.8924,794.813.2649,2023-04-24T00:00:00,FALSE,C-19436,"3,702.18",TRUE,Paying,Omar Müller,05/08/2019
+omar.larsen56@shop.example,0.0439,201.552.4184,2023-11-11T00:00:00,TRUE,C-92431,"5,858.51",TRUE,Paying,Gus Larsen,15/04/2024
+priya.okafor9@shop.example,0.2789,355.872.5915,2023-06-19T00:00:00,FALSE,C-81180,"8,742.17",TRUE,Free Trial,Gus Tanaka,20/04/2019
+mateo.patel18@example.com,0.5357,251.376.6458,2023-06-30T00:00:00,TRUE,C-97063,"5,245.00",TRUE,,Sven Novak,27/09/2021
+viktor.nguyen95@mail.example,0.6614,558.660.8881,2023-05-01T00:00:00,FALSE,C-39263,"7,230.10",FALSE,live,Omar Kim,10/06/2023
+mateo.silva6@corp.example,0.8481,453.537.6964,2024-02-18T00:00:00,FALSE,C-90283,"4,433.04",TRUE,live,Yusuf Patel,09/06/2023
+rosa.rossi99@shop.example,0.4117,383.312.5886,2024-02-08T00:00:00,TRUE,C-44724,"6,948.69",FALSE,prueba,Gus Kowalski,07/12/2022

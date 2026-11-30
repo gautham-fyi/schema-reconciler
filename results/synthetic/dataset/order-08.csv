@@ -1,0 +1,31 @@
+currency,d1,gift,pais_envio,source_system,doc_ref,tmp_col,zustand,item_count,kunde
+,20/01/2019,FALSE,Germany,csv_import,600270,dup?,reembolsado,9,C-32722
+dollars,02/06/2022,FALSE,Japan,legacy_crm,706390,call back,reembolsado,1,C-34073
+EUR,09/05/2024,TRUE,,csv_import,641905,check address,entregado,9,C-40913
+EUR,07/11/2020,FALSE,Brazil,legacy_crm,536062,check address,entregado,6,C-98236
+$,26/04/2021,TRUE,India,shopify,436772,call back,null,11,C-58288
+dollars,14/03/2021,FALSE,UK,legacy_crm,793999,check address,in transit,12,C-30378
+EUR,23/06/2023,TRUE,France,sap,777497,see ticket 88,delivered,2,C-31695
+dollars,29/05/2019,TRUE,Germany,shopify,684615,VIP,in transit,11,C-27606
+dollars,01/03/2020,FALSE,United States,legacy_crm,713072,migrated,entregado,3,C-32808
+$,09/12/2021,FALSE,UK,csv_import,657654,check address,money back,8,C-55629
+$,,FALSE,Canada,legacy_crm,365661,check address,money back,5,C-81600
+EUR,23/10/2020,FALSE,United States,legacy_crm,210814,dup?,storniert,10,C-85636
+$,21/03/2023,FALSE,India,sap,919681,dup?,in transit,12,C-44141
+usd,10/06/2023,N/A,Spain,legacy_crm,127629,migrated,reembolsado,9,C-75094
+EUR,14/01/2023,FALSE,Spain,legacy_crm,781801,VIP,storniert,12,
+pound sterling,07/01/2022,FALSE,Mexico,sap,950194,check address,entregado,null,C-61578
+EUR,24/11/2022,FALSE,Japan,legacy_crm,102157,call back,money back,7,C-68329
+pound sterling,18/09/2019,TRUE,Spain,legacy_crm,215675,dup?,reembolsado,3,C-49901
+N/A,01/07/2019,TRUE,Mexico,legacy_crm,643934,check address,money back,,C-66616
+,04/03/2024,TRUE,,shopify,738724,migrated,entregado,1,C-79673
+pound sterling,17/02/2024,,Brazil,csv_import,392827,,in transit,5,C-60089
+EUR,13/07/2019,FALSE,France,sap,303156,,money back,9,C-80449
+US Dollar,23/04/2019,null,Brazil,legacy_crm,877380,check address,pending,2,C-40308
+pound sterling,14/06/2022,FALSE,India,shopify,206141,dup?,reembolsado,7,C-48311
+US Dollar,07/08/2023,FALSE,Spain,shopify,440684,,reembolsado,1,C-45595
+$,26/11/2022,FALSE,Spain,legacy_crm,645160,,storniert,12,C-86955
+usd,03/03/2022,TRUE,Canada,csv_import,151095,check address,delivered,5,C-70950
+pound sterling,03/02/2023,TRUE,Canada,sap,805036,check address,in transit,4,C-16178
+dollars,null,FALSE,Germany,csv_import,266658,check address,in transit,11,C-48811
+pound sterling,25/02/2019,TRUE,Brazil,legacy_crm,374188,call back,storniert,6,C-37822

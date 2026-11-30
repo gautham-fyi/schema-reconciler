@@ -1,0 +1,31 @@
+tmp_col,full_name,optin,account status,LTV,telefono,Customer ID,created_at
+VIP,null,null,current,582.60,3012725920,54338,01/12/2024
+call back,Hana Patel,yes,current,304.77,7377964140,62200,08/29/2021
+migrated,Kai Tanaka,yes,ACTIVE,"4,973.35",5974674663,25734,03/04/2019
+dup?,Omar Kim,no,trialing,"2,931.83",8152011171,35656,07/17/2022
+see ticket 88,Erin Silva,no,churned,"8,822.30",7505088547,11536,04/21/2021
+migrated,Gus Nguyen,yes,activo,"7,951.27",4855234970,47988,null
+,Carla Okafor,no,current,"8,890.41",6867384846,43189,07/21/2023
+call back,Kai Silva,yes,churned,"2,384.02",7604521479,58787,07/04/2022
+call back,Carla Rossi,yes,ACTIVE,756.74,6219216036,18516,04/20/2023
+see ticket 88,Hana Rossi,no,Active,867.80,null,61498,
+,Ivan Tanaka,no,churned,"4,486.28",7108907881,61139,03/25/2019
+check address,Sven Nguyen,yes,trialing,"6,387.94",2834634732,87224,02/08/2021
+migrated,Alice Larsen,no,ACTIVE,"4,022.67",8836347065,20013,03/13/2019
+see ticket 88,Nia Kim,yes,trialing,"2,107.77",4327041558,57278,08/08/2021
+VIP,Nia Larsen,yes,activo,"3,751.57",9125467890,66105,05/09/2019
+call back,Quinn Nguyen,yes,,N/A,5718987493,46065,07/04/2023
+see ticket 88,Mateo Müller,N/A,activo,"6,066.98",4022065785,16326,02/28/2024
+call back,Kai Tanaka,yes,trialing,null,9567162104,46783,05/07/2019
+,Bob Patel,no,activo,"7,622.88",4107074283,23331,06/10/2020
+migrated,Ivan Novak,yes,trialing,"5,979.83",5199844177,16765,null
+migrated,Lena Okafor,yes,activo,"1,090.48",4366764628,96766,03/11/2023
+see ticket 88,Viktor Silva,yes,current,"7,567.84",4719785832,47437,05/09/2019
+call back,,no,null,"2,644.04",3118389122,93225,01/15/2024
+VIP,Gus Garcia,yes,ACTIVE,"5,101.96",8243914658,29518,05/25/2022
+VIP,Ivan Kowalski,no,current,"3,356.74",6966271924,42679,11/25/2020
+check address,Hana Kim,no,Active,"6,642.61",8093497446,44829,01/13/2021
+dup?,Mateo Haddad,yes,trialing,"1,792.71",2554181387,67178,07/11/2020
+see ticket 88,Omar Kim,yes,current,"2,226.86",8103457805,76972,11/17/2020
+see ticket 88,Jo Dubois,yes,ACTIVE,"2,208.06",2539261985,51366,05/15/2024
+VIP,Alice Okafor,yes,activo,"1,379.90",3886028366,34883,05/07/2024

@@ -1,0 +1,31 @@
+UnitPrice,row_hash,category,maker_x,item code,go_live_dt,peso,text_1
+$265.97,1a5b8a4915b2393d27123ac9bbd13863,fashion,Wayne,BY-9847,13 Apr 2022,7.45,Shampoo
+$352.89,81577cf985a3e7e5b15202dc0d196666,cosmetics,Stark,CX-2880,15 Apr 2023,9.75,Puzzle Cube
+$394.25,5b34a2d8bd20201d06044ae3ba9d43c3,Electronics,Umbrella,CY-9140,21 Apr 2021,1.40,Face Serum
+$352.97,76a50b9fa71e33e0fdd68869960e50b9,cosmetics,Wayne,AX-9809,02 Sep 2023,9.28,Puzzle Cube
+N/A,f9b7f23adb61053bee530e42a4e81703,Consumer Electronics,Hooli,DX-4342,10 Jan 2019,2.50,Desk Lamp
+null,3808406959ee7b8d07e3036e54bff8e2,Consumer Electronics,Soylent,AZ-6032,06 Mar 2021,11.31,Throw Pillow
+$289.51,0b6bba2956f163c8e37e367376f6388e,Kitchen & Dining,Northwind,FZ-2863,18 Jul 2022,9.61,Ceramic Mug
+$376.99,5fd299447226497b2848a5d4f8d1e0fd,null,Northwind,DX-8459,11 Oct 2021,0.22,Cotton T-Shirt
+$340.46,5ff848a77972397ec3953f899e3e0882,gadgets,Wayne,BX-7781,19 Jul 2022,,Throw Pillow
+,9558ca265c6b39ba20383eb9c02ac295,cosmetics,Wayne,GX-9712,02 Jan 2021,11.00,Wool Scarf
+$98.12,7c96302bd81a6c7077b964da5d76f6d2,Consumer Electronics,Soylent,GX-1844,28 Nov 2020,6.89,Denim Jacket
+$194.56,b5e586730504ccc60f95b4f45cef3012,fashion,null,EY-7284,25 May 2022,5.07,Desk Lamp
+$237.37,250c2398d94b6f1c6b5eb71e87218572,Electronics,Umbrella,HY-5384,28 Oct 2023,7.54,Ceramic Mug
+$270.77,70807755747f90bfccc7e10da219752d,Kitchen & Dining,Stark,FZ-2087,19 May 2022,1.13,Headphones
+$240.68,13f48a1c712e9b13a20d57214da616f0,gadgets,Acme,HZ-4756,19 Mar 2019,,Organic Oats
+$268.42,91b6853b180ba8704a617fc89cc27528,fashion,Initech,FX-1145,null,5.23,Headphones
+$82.00,dad39d2bf1bf79f694aaacbf14454dad,Kitchen & Dining,Northwind,HY-7090,29 Jul 2022,12.00,Cotton T-Shirt
+$189.35,9cae9bd81787b2f0556d808a88d00885,Consumer Electronics,Acme,DY-7516,24 Nov 2022,0.10,Board Game
+$187.85,07fc411765cb4907b1838e31f6784cc9,fashion,Stark,GY-9935,09 Mar 2022,7.60,Lip Balm
+$40.56,ac3d7ed8ccd2002f45f172a09cdf044a,N/A,Northwind,BY-5521,01 Jun 2024,5.03,Shampoo
+null,d42ede194e27ba8a04f93271c74698e3,HOME,Acme,FX-1618,13 Mar 2023,4.78,Lip Balm
+$258.98,606e91249a9ef22e8ab579731d2f414a,Electronics,Soylent,FX-8127,11 Jun 2023,6.36,Board Game
+$183.48,d61e8a63b301b0916c65dbdfeb2d1bb7,fashion,Wayne,FY-9630,28 Jul 2022,9.14,Desk Lamp
+N/A,6f745899b6b72f3d47a8bfec99ccbd3f,Kitchen & Dining,Initech,HX-5619,10 Nov 2023,2.25,Wireless Mouse
+$373.79,54d1e29e92eda876a419b0dac5654c31,Kitchen & Dining,Globex,AZ-9519,27 Dec 2023,7.92,Ceramic Mug
+$353.51,e344ec2c773d3f2b7b2f46adb2e514ad,gadgets,Wayne,HY-8970,N/A,6.93,Headphones
+$222.62,ec0af02dddbfaff4d2f2da42dfb381f0,null,Globex,FX-8817,30 Nov 2023,1.14,Desk Lamp
+$246.31,69adbc8bfc146e8682f64255ff22952b,HOME,Vandelay,AZ-5175,30 Jan 2023,6.20,Headphones
+$317.20,dfdf4e9a5fdd11b92b0d98b4abcfaf15,fashion,Hooli,CY-3702,09 Apr 2024,7.05,Board Game
+$391.17,b9073fba592d587c06ced97b2cdd6045,Electronics,Hooli,FZ-8185,26 Jun 2020,5.97,USB-C Cable

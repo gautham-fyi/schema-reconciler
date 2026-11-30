@@ -1,0 +1,31 @@
+order_status,dest_country,txn_id,is_gift,etl_loaded_at,comprador,quantity,ord_dt,updated_by,internal_comment,currency
+pending,India,C-898060,no,2023-02-13T00:00:00,C-36817,,2023-11-04,admin,migrated,£ (GBP)
+pending,United States,C-520665,no,2023-06-13T00:00:00,C-68002,8,2020-05-04,jsmith,migrated,rupees
+SHIPPED,Spain,C-905680,no,2024-01-06T00:00:00,C-35398,6,2020-08-03,etl_bot,,US Dollar
+delivered,Canada,C-785823,no,2024-01-12T00:00:00,C-47519,3,2019-04-10,jsmith,VIP,
+Paid,Mexico,C-764368,no,2023-10-25T00:00:00,C-73320,9,2024-05-29,svc_sync,VIP,£ (GBP)
+entregado,UK,C-232029,no,2023-09-24T00:00:00,C-61288,2,2019-12-19,admin,,US Dollar
+SHIPPED,Canada,C-747459,si,2023-03-27T00:00:00,C-75876,12,2019-10-03,jsmith,VIP,rupees
+pending,France,C-272041,no,2023-07-23T00:00:00,C-85599,1,null,svc_sync,migrated,EUR
+SHIPPED,Brazil,C-163455,no,2023-07-04T00:00:00,C-54847,11,2022-02-18,svc_sync,VIP,$
+Paid,Spain,C-749069,,2023-09-14T00:00:00,C-41785,12,2020-07-01,jsmith,VIP,£ (GBP)
+pending,United States,C-132167,si,2024-04-28T00:00:00,C-31124,11,N/A,etl_bot,VIP,US Dollar
+SHIPPED,N/A,C-839052,no,2023-08-28T00:00:00,C-60354,11,2020-05-31,jsmith,check address,US Dollar
+delivered,Brazil,C-119386,no,2023-02-13T00:00:00,C-96158,9,2020-07-25,admin,call back,US Dollar
+Paid,France,C-427183,no,2024-03-27T00:00:00,C-81431,9,2020-12-22,admin,VIP,$
+SHIPPED,Mexico,C-742285,no,2023-09-12T00:00:00,C-28756,2,2023-06-25,admin,check address,$
+Paid,Japan,C-777871,no,2023-07-01T00:00:00,C-49316,4,2022-09-15,admin,migrated,$
+Paid,France,C-136423,si,2023-08-20T00:00:00,C-33610,2,null,svc_sync,VIP,£ (GBP)
+entregado,Brazil,C-882364,si,2023-06-24T00:00:00,C-96975,9,2019-12-01,jsmith,VIP,US Dollar
+entregado,Germany,C-936180,N/A,2023-08-31T00:00:00,C-93872,8,2022-08-11,svc_sync,check address,EUR
+pending,N/A,C-765429,no,2023-02-04T00:00:00,C-52814,7,2021-10-10,etl_bot,dup?,£ (GBP)
+pending,India,C-215174,no,2024-04-21T00:00:00,C-23736,5,2022-05-23,admin,check address,rupees
+SHIPPED,Germany,C-141892,,2023-10-06T00:00:00,C-17803,3,null,admin,check address,$
+reembolsado,United States,C-125151,no,2024-03-10T00:00:00,C-93104,7,2019-10-14,etl_bot,VIP,$
+pending,Mexico,C-194775,no,2023-04-02T00:00:00,C-82423,9,2023-10-19,svc_sync,VIP,rupees
+entregado,India,C-851670,no,2024-03-06T00:00:00,C-35202,7,,svc_sync,dup?,rupees
+reembolsado,France,C-677572,si,2023-10-15T00:00:00,C-77953,8,2021-12-26,jsmith,call back,US Dollar
+pending,UK,C-988143,si,2023-08-18T00:00:00,C-53095,1,2024-03-04,svc_sync,dup?,N/A
+delivered,United States,C-505281,si,2023-02-19T00:00:00,null,2,2022-03-10,jsmith,call back,EUR
+SHIPPED,Japan,C-143036,si,2024-01-31T00:00:00,,12,2021-12-23,admin,check address,rupees
+delivered,Mexico,C-320845,no,2023-01-23T00:00:00,C-15513,10,2022-05-07,jsmith,call back,£ (GBP)

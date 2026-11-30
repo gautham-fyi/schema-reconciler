@@ -1,0 +1,31 @@
+GiftWrap,grand_total,buyerId,ord_dt,row_hash,ItemCnt,status,ccy,txn_id,ship to country
+N/A,"1.416,64 €",C-37138,16/08/2022,12bccd24b5ded73cff86f5df3187ef70,3,out for delivery,,ID309324,France
+no,"1.300,65 €",C-92747,22/01/2023,784a1dd099d75d8e50bc8afd236ce679,7,payment received,pound sterling,ID392701,India
+no,"317,56 €",C-22515,11/06/2019,9dac98b8ed2915a61ea1ab41679498f5,2,awaiting payment,US Dollar,ID317800,Japan
+si,"1.269,87 €",C-93421,30/01/2023,ac48ad8e5b0c7f2642b7fa57c450e950,10,payment received,Rs.,ID504723,Japan
+si,"2.324,84 €",C-86085,27/04/2023,d87caa598b6c97ba01e769491f70a50b,7,Refunded,rupees,ID619807,India
+no,"1.202,10 €",C-85945,05/10/2019,e47f6acc08e00d19cdebe99da2bf22ff,3,SHIPPED,₹,ID177285,Japan
+si,"1.114,52 €",C-89199,02/07/2023,bb36397a24f3a9615d81d0ce7b48d669,6,payment received,rupees,ID773693,Spain
+si,"838,03 €",C-40356,11/06/2019,ac5ce23ebf3291fa3fefc92c52c1cb37,,payment received,Rs.,ID790408,United States
+si,"1.562,49 €",C-19950,10/04/2023,6ccfa1fd1a05e967e44ae3aeebf75aba,4,out for delivery,US Dollar,ID608583,France
+si,"2.402,35 €",C-16160,null,33b357dd8357ce66e7300cce590fb8db,N/A,awaiting payment,pound sterling,ID226866,Canada
+no,null,C-93009,25/07/2019,86e4018ce4bb19d4a9be2e3df10c3c4b,10,out for delivery,Rs.,ID606388,Spain
+si,"867,61 €",C-11083,15/01/2023,30aa239028287e017ef94553cb80989a,8,SHIPPED,N/A,ID336851,Canada
+si,"1.735,49 €",null,11/05/2019,8f4fa5e4ad088a25d767c5c3c15a30ce,10,payment received,₹,ID211523,United States
+si,"1.345,32 €",C-39162,15/04/2023,919f4cf569a903195e0517fe0a2c1393,2,Refunded,pound sterling,ID225128,France
+,"1.518,83 €",C-52206,03/09/2022,9fd4623e2fdb281bf795fb3b82687774,12,N/A,pound sterling,ID744480,India
+si,"1.011,91 €",C-79474,25/01/2021,ac7df21c6890439aad085501286b349a,12,payment received,₹,ID726748,Japan
+si,"244,20 €",C-74456,17/05/2024,a42fd62655bb7b5fc3db88720104905b,12,awaiting payment,US Dollar,ID872571,Japan
+N/A,"1.904,15 €",null,05/08/2021,2de1e1a34548afba285615f683f53281,12,Refunded,rupees,ID196513,Mexico
+si,"778,57 €",C-90529,21/01/2023,fa34f326e48bffbcced1415185508fb5,2,out for delivery,Rs.,ID592585,United States
+si,"168,46 €",C-46433,08/04/2022,49b6ef4a6278c3a105433f10777df342,9,awaiting payment,rupees,ID898048,Brazil
+no,"920,28 €",C-84416,06/02/2019,16766fcfe275244f4d060903ae0b36fc,8,Refunded,US Dollar,ID505024,France
+si,"544,47 €",C-40963,28/10/2023,f37135d5d3dc23e9a7a329d41ef32cc4,12,entregado,Rs.,ID840326,Japan
+no,N/A,C-85837,25/09/2022,1b9d2eceea1b77589974f652e87c74bd,9,awaiting payment,rupees,ID365211,Germany
+no,"60,88 €",C-30711,11/06/2022,84058daae57079c8d4d972ef30733f49,N/A,dispatched,,ID975780,Brazil
+no,"2.084,46 €",C-11013,04/08/2019,3646461859d90bf9adddbdfb55851cb2,10,entregado,US Dollar,ID614022,Germany
+si,"1.471,72 €",C-87983,06/05/2024,ee4d3e81ca5b35d084aa683149374fae,N/A,entregado,US Dollar,ID475317,Germany
+N/A,"261,65 €",,19/02/2020,0b41c73825cf046649e2be10a20151ac,8,out for delivery,pound sterling,ID359770,United States
+no,"1.834,07 €",C-48991,30/09/2019,18591497946d4b67b600473e4d9b82d5,6,entregado,rupees,ID252462,Canada
+si,"1.016,95 €",C-39257,31/03/2021,3eaf36cb9bc8ff35b4d6ad4ed4981a4a,9,SHIPPED,₹,ID512833,Mexico
+no,null,C-69327,04/09/2019,3aab1e3e4f04216ce975dadbaa5a586a,11,out for delivery,pound sterling,ID588982,Mexico

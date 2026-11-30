@@ -1,0 +1,31 @@
+existencias,internal_comment,bezeichnung,list_px,enabled,mfr,item code,category,etl_loaded_at,source_system,intro_date
+582,migrated,Cotton T-Shirt,178.92,false,Soylent,EY-9479,Kitchen & Dining,2024-06-24T00:00:00,shopify,22/12/2022
+410,check address,Cotton T-Shirt,83.96,true,,HZ-1185,Kitchen & Dining,2023-03-06T00:00:00,csv_import,31/10/2023
+159,,Ceramic Mug,344.52,false,Vandelay,FY-5550,Kitchen & Dining,2024-02-22T00:00:00,legacy_crm,02/07/2020
+213,check address,Lip Balm,287.76,true,Soylent,CX-5842,gadgets,2024-05-23T00:00:00,sap,09/08/2019
+,VIP,null,157.60,true,Initech,BX-6367,juguetes,2023-01-12T00:00:00,shopify,10/09/2021
+761,check address,Cotton T-Shirt,229.79,,Acme,FX-5339,Kitchen & Dining,2023-04-08T00:00:00,shopify,25/07/2023
+392,check address,null,340.22,false,Soylent,EX-7746,Kitchen & Dining,2023-05-14T00:00:00,shopify,11/06/2021
+704,VIP,Board Game,255.00,true,Globex,BY-6010,Kitchen & Dining,2023-05-04T00:00:00,legacy_crm,06/05/2021
+98,check address,null,53.64,true,Soylent,FY-2915,gadgets,2023-02-15T00:00:00,csv_import,14/06/2021
+725,see ticket 88,Throw Pillow,4.49,true,Wayne,EY-4561,gadgets,2023-11-16T00:00:00,legacy_crm,12/06/2022
+140,check address,Wireless Mouse,19.70,false,Acme,EX-7053,Electronics,2023-11-26T00:00:00,legacy_crm,08/06/2020
+194,,Olive Oil,116.72,true,Initech,EZ-4189,Electronics,2024-02-02T00:00:00,sap,09/06/2023
+314,call back,Face Serum,378.46,false,Northwind,AY-5367,juguetes,2023-01-14T00:00:00,csv_import,05/03/2019
+191,check address,Shampoo,228.27,true,Globex,BY-4472,Kitchen & Dining,2024-07-12T00:00:00,csv_import,07/09/2019
+7,see ticket 88,Wool Scarf,72.47,true,Northwind,GZ-8859,gadgets,2024-02-14T00:00:00,sap,17/12/2021
+532,,Organic Oats,229.85,true,Soylent,BZ-4599,gadgets,2023-11-03T00:00:00,sap,22/01/2022
+418,dup?,null,245.70,false,Wayne,EX-1415,Electronics,2023-08-23T00:00:00,csv_import,03/08/2019
+73,,Face Serum,null,,Hooli,GZ-6404,Electronics,2024-05-19T00:00:00,shopify,22/11/2020
+66,call back,Headphones,298.78,true,Northwind,AX-1312,gadgets,2023-10-02T00:00:00,csv_import,01/12/2022
+532,check address,Throw Pillow,273.29,true,Hooli,DZ-2779,Kitchen & Dining,2024-07-03T00:00:00,sap,N/A
+758,,Throw Pillow,111.63,false,Stark,EZ-4485,gadgets,2023-05-12T00:00:00,sap,24/12/2019
+602,call back,Denim Jacket,95.02,true,Globex,GZ-8627,Kitchen & Dining,2024-01-27T00:00:00,shopify,22/07/2022
+797,,Toy Robot,57.23,false,Northwind,BX-2080,gadgets,2023-05-11T00:00:00,legacy_crm,16/08/2019
+860,migrated,Desk Lamp,109.46,true,Initech,HX-5063,gadgets,2024-06-20T00:00:00,sap,22/01/2024
+51,see ticket 88,Denim Jacket,130.26,true,Vandelay,DZ-5856,Electronics,2024-07-20T00:00:00,csv_import,N/A
+858,see ticket 88,Wireless Mouse,167.41,false,,FZ-3371,Electronics,2024-06-18T00:00:00,shopify,25/07/2022
+321,migrated,Ceramic Mug,70.89,false,Vandelay,FY-8574,gadgets,2024-07-14T00:00:00,sap,24/11/2020
+372,see ticket 88,Face Serum,265.96,true,Acme,CY-6255,N/A,2023-10-06T00:00:00,csv_import,06/08/2021
+640,check address,Organic Oats,323.00,true,Initech,DY-4679,juguetes,2023-04-25T00:00:00,sap,05/02/2023
+514,call back,N/A,218.09,true,,BX-3366,Electronics,2023-05-28T00:00:00,sap,30/10/2020

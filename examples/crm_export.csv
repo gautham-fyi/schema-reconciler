@@ -1,0 +1,7 @@
+Cust #,E-Mail Address,Name,Tel.,Joined,LTV ($),Acct Status,Newsletter?,notes_internal
+C-1001,  Alice@Example.COM ,Alice Smith,(555) 123-4567,03/14/2023,"$1,204.50",Active,Yes,VIP
+C-1002,bob@example.com,Bob Jones,555.987.6543,12/01/2022,$89.00,trial,no,
+C-1003,carol@@example,Carol White,+44 20 7946 0958,2023-07-04,"(15.00)",Paying,Y,refund issued
+C-1004,dan@example.org,Dan Brown,N/A,25/12/2022,0,Cancelled,N,date typed by hand
+C-1005,erin@example.net,Erin Green,555-222-3333 ext 9,Jan 5 2024,"2,500",Evaluation,1,
+,frank@example.com,Frank Black,5551112222,2024-02-29,-,Gone,0,missing id

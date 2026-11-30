@@ -1,0 +1,31 @@
+category,updated_by,dim_1,UnitPrice,ProductTitle,sku,_rev,marca,tmp_col
+grocery,jsmith,5.77,329.57,Face Serum,GZ-9404,14,Initech,VIP
+grocery,etl_bot,0.10,381.80,Olive Oil,CX-2008,28,Stark,call back
+Food,admin,7.88,125.31,Wool Scarf,FY-6776,33,Wayne,migrated
+grocery,admin,3.50,53.61,Cotton T-Shirt,HZ-7936,20,Initech,see ticket 88
+apparel,etl_bot,10.27,27.12,USB-C Cable,CX-8516,9,Hooli,dup?
+Food,svc_sync,N/A,41.28,Cotton T-Shirt,EZ-4135,8,Stark,migrated
+N/A,svc_sync,10.11,69.26,Face Serum,GY-2956,8,Stark,call back
+null,svc_sync,6.97,89.96,Face Serum,GX-7263,14,Umbrella,dup?
+gadgets,svc_sync,N/A,148.99,Green Tea,EZ-9765,39,Acme,call back
+fashion,admin,9.69,368.98,Olive Oil,AX-1616,24,Globex,see ticket 88
+fashion,etl_bot,10.88,41.56,Lip Balm,DX-8362,1,Initech,migrated
+fashion,admin,7.24,18.78,Green Tea,HX-4052,21,Stark,check address
+fashion,admin,1.11,214.01,Desk Lamp,DZ-3552,6,Vandelay,see ticket 88
+furniture,jsmith,11.22,302.61,USB-C Cable,HX-8584,32,Soylent,migrated
+HOME,svc_sync,3.21,149.00,Toy Robot,HY-9146,5,Soylent,call back
+,etl_bot,6.51,195.87,Toy Robot,FX-6501,5,Hooli,VIP
+furniture,etl_bot,6.34,367.65,,DX-1462,35,Initech,VIP
+gadgets,admin,0.48,51.66,Organic Oats,CY-1182,38,N/A,VIP
+furniture,jsmith,11.77,138.24,Headphones,CX-2060,11,Acme,
+Food,jsmith,1.24,74.04,Toy Robot,HZ-6220,18,Hooli,check address
+gadgets,admin,10.60,251.79,Puzzle Cube,EY-7471,23,Soylent,VIP
+fashion,jsmith,null,296.83,Lip Balm,AY-1395,29,Vandelay,migrated
+gadgets,svc_sync,7.92,256.13,Toy Robot,BY-1999,18,Acme,see ticket 88
+gadgets,svc_sync,10.11,344.11,USB-C Cable,CY-8526,22,Hooli,migrated
+HOME,svc_sync,7.28,18.76,Wireless Mouse,AZ-5588,38,Hooli,VIP
+grocery,svc_sync,0.90,357.91,Throw Pillow,BY-1434,26,Vandelay,dup?
+apparel,admin,5.06,226.53,Throw Pillow,AX-9433,25,Northwind,VIP
+furniture,etl_bot,6.69,374.84,Denim Jacket,BZ-5725,34,Umbrella,call back
+Food,svc_sync,7.19,4.48,Desk Lamp,AZ-2436,6,Vandelay,check address
+HOME,jsmith,9.36,28.15,Organic Oats,FZ-6678,27,Stark,dup?

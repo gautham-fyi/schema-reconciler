@@ -1,0 +1,31 @@
+fulfilment_state,Order Number,n,legacy_code,buyerId,grand_total,internal_comment,booked
+money back,C-673147,2,Q3,C-91262,"$1,955.16",migrated,11 Feb 2022
+voided,C-307215,7,B7,C-46041,"$1,853.95",VIP,13 Oct 2020
+dispatched,C-590127,11,K2,C-28410,"$1,082.04",call back,13 Mar 2022
+voided,C-893251,1,Q3,C-14648,"$2,436.29",check address,27 Apr 2019
+money back,C-968511,8,Z9,C-95242,"$1,000.26",,15 May 2019
+reembolsado,C-408401,8,A1,C-50255,"$2,255.43",see ticket 88,22 Apr 2020
+in transit,C-612346,7,B7,C-77937,$746.62,VIP,14 Oct 2023
+reembolsado,C-797115,5,Q3,C-44032,"$2,122.80",call back,19 Nov 2023
+voided,C-383190,11,A1,C-66483,$840.92,see ticket 88,07 Dec 2021
+money back,C-787267,9,A1,C-12797,"$1,842.54",VIP,28 Jan 2022
+dispatched,C-517612,4,Q3,C-93215,"$1,765.07",call back,21 Jul 2019
+delivered,C-117980,10,Z9,C-75888,$58.70,call back,04 May 2023
+reembolsado,C-744129,4,B7,,"$1,454.84",dup?,
+reembolsado,C-340436,11,K2,C-31211,"$1,236.91",see ticket 88,25 Mar 2021
+money back,C-445095,9,B7,C-45119,$422.91,call back,23 Jan 2020
+in transit,C-628405,7,B7,C-26347,"$1,748.52",migrated,21 Mar 2023
+money back,C-365152,2,B7,C-83217,null,see ticket 88,N/A
+money back,C-555136,11,K2,C-93281,"$1,188.18",VIP,11 Dec 2020
+voided,C-776907,4,Z9,C-97336,"$2,458.55",dup?,N/A
+N/A,C-120273,9,Q3,C-93041,"$1,768.21",VIP,
+money back,C-762698,12,K2,C-69446,"$1,709.85",see ticket 88,24 Mar 2023
+voided,C-975846,null,B7,C-49941,$152.73,check address,21 Jan 2021
+dispatched,C-324083,5,A1,C-56865,$436.03,migrated,N/A
+in transit,C-845555,3,Q3,C-71827,$179.75,VIP,29 Jan 2023
+reembolsado,C-215181,8,B7,C-59389,,,12 Aug 2020
+dispatched,C-178737,N/A,A1,C-86410,"$2,114.45",dup?,10 Mar 2019
+money back,C-456452,12,K2,C-43338,"$1,819.96",call back,06 Jun 2024
+voided,C-157846,8,A1,C-87744,$269.58,see ticket 88,25 Mar 2023
+delivered,C-319968,3,Z9,C-26428,$157.73,call back,10 Jul 2022
+voided,C-678687,4,B7,C-81568,"$1,925.09",migrated,25 Mar 2020

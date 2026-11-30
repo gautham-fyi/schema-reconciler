@@ -1,0 +1,31 @@
+total_spent,SignupDate,phone,estado,CustomerNumber,Email Address,notes,promo_consent
+3070.44,2023/07/16,234.891.4972,null,74008,alice.smith79@shop.example,see ticket 88,null
+1229.99,2020/04/25,460.562.4164,ACTIVE,34878,erin.muller10@example.com,,1
+1693.59,2020/12/16,910.657.1348,ACTIVE,81181,quinn.larsen54@corp.example,dup?,0
+4832.45,2019/11/05,795.650.2860,live,52180,,dup?,1
+7878.98,2019/10/05,221.699.2809,ACTIVE,11088,,call back,0
+5759.03,2020/02/25,275.464.4035,live,57093,null,dup?,N/A
+8305.99,2019/01/15,353.767.5751,,21923,sven.nguyen61@example.com,migrated,0
+1910.04,2023/12/26,903.885.7239,ACTIVE,94476,rosa.rossi67@shop.example,call back,1
+2940.75,2023/11/19,347.802.5100,Active,47483,nia.silva81@mail.example,migrated,0
+6743.92,2022/10/07,751.906.5402,live,92279,mateo.novak80@example.com,check address,1
+5840.40,2021/07/17,654.214.1405,live,90393,bob.larsen87@corp.example,,1
+3647.86,2021/04/09,550.354.8981,live,95538,tara.haddad39@shop.example,dup?,
+6110.67,2021/07/01,713.695.1518,ACTIVE,42953,lena.patel85@mail.example,,1
+3039.97,2021/03/22,236.276.3986,prueba,95599,jo.dubois44@example.com,dup?,1
+517.03,2022/03/10,835.860.7431,Active,42242,gus.nguyen87@shop.example,migrated,0
+3728.45,2023/05/01,687.362.8349,live,20242,wen.garcia19@corp.example,check address,1
+409.18,2020/09/11,602.434.9470,trialing,28173,rosa.novak54@corp.example,see ticket 88,0
+5636.80,,277.569.6394,trialing,13626,quinn.nguyen73@shop.example,migrated,1
+3010.68,2019/12/12,740.421.6099,live,13315,mateo.muller15@mail.example,migrated,1
+4449.24,2022/04/16,334.803.1715,Active,61809,farah.kowalski26@example.com,dup?,0
+5380.62,,416.373.6914,trialing,29023,hana.dubois33@example.com,check address,0
+2313.16,2019/10/22,944.678.6429,trialing,48838,N/A,check address,1
+4170.40,2020/09/09,790.679.7355,live,58219,wen.patel30@shop.example,dup?,0
+122.40,2023/01/14,562.521.1098,Active,34344,hana.silva74@example.com,,0
+8327.60,2020/09/23,543.793.8920,prueba,93637,yusuf.silva76@example.com,check address,0
+5077.25,2020/05/31,541.432.1336,prueba,78869,nia.haddad10@shop.example,check address,0
+8887.72,2023/01/28,454.670.1743,prueba,99401,erin.dubois65@example.com,VIP,1
+N/A,2022/03/17,846.349.3353,prueba,32080,null,check address,1
+5525.71,2022/02/03,479.593.5478,trialing,23392,omar.dubois88@shop.example,see ticket 88,1
+6517.21,2022/09/11,265.712.5293,Active,50678,rosa.okafor25@shop.example,check address,null

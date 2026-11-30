@@ -1,0 +1,31 @@
+ord_id,is_present,cust_no,currency,row_hash,_rev,placed_on,dest_country,status,units
+C-435148,false,C-96595,USD,9bd500003e9f72cbbc360f1105b241c9,3,21 Sep 2023,Spain,storniert,3
+C-764658,true,C-77976,INR,bb01d4b8404fcb49572f91a045d9aae0,9,19 Oct 2022,India,entregado,5
+C-613825,false,C-87302,INR,79f64eb983d5c41ebd08b7d0d15e8c5d,21,08 Aug 2020,Canada,payment received,5
+C-982980,false,C-85377,XXX,18ab35cf4410d3f98b9f5a752d9fd4cb,13,20 Sep 2020,Japan,out for delivery,11
+C-164187,false,C-34822,GBP,d186418342de26910adc0a897839649a,17,28 Oct 2021,India,entregado,7
+C-382517,false,C-49937,XXX,bb36d3fcbfc8f24747d5b113adfba938,30,30 Mar 2022,Mexico,storniert,10
+C-275462,true,C-19867,₹,c4c3e2d34d2fc35c674f14c4c4c2f66b,9,22 Mar 2023,Spain,null,6
+C-219789,true,C-45225,₹,10ccd588274b2e9ede7788a40c27c616,7,01 Jan 2022,Mexico,payment received,9
+C-810811,false,C-10897,INR,72a38816df129e81268e51a56f8a785a,14,13 Mar 2022,Germany,storniert,11
+C-654100,N/A,C-43020,₹,024676c18903244d1872731f529a9ccb,7,14 Feb 2022,Germany,storniert,7
+C-739804,false,C-13483,INR,166908e9ff6b91fa6a2542ff402d1a13,39,12 Oct 2023,,entregado,3
+C-977013,true,C-59274,XXX,d4b51fc2645bb87aed333030cdb00274,20,08 Jun 2022,Spain,null,11
+C-461054,true,C-81744,GBP,9dca723d434ffda406cebe01f3f48560,36,09 Jun 2020,Brazil,out for delivery,8
+C-259076,false,C-59335,XXX,1569e0f2404549b1b9c6ccf838941271,19,19 Jun 2024,Japan,storniert,9
+C-284205,true,C-61137,INR,376287035cdb786b06c0a24636c2f659,28,27 Oct 2019,Mexico,payment received,4
+C-968576,false,C-77863,N/A,1e75f25b4d188c14c3534514000bda2a,34,16 Jun 2019,Mexico,payment received,11
+C-304287,true,C-72087,null,b76519d14db3da1c269582151d0d027b,14,23 Jul 2021,Canada,storniert,5
+C-518936,true,C-84114,INR,88a82628b8fd3bd97639f99be244a18a,32,05 Jun 2021,United States,entregado,8
+C-662963,false,null,rupees,1ed167d020241a7d1b289afe95cde303,21,24 Jun 2020,Germany,payment received,12
+C-991718,true,C-75008,USD,846ca1577dc5920e62f9fb64cde5c922,27,26 Jul 2023,UK,out for delivery,10
+C-731027,false,C-40690,₹,d421ba0718c3f0f169d867bb4fc9d3c3,29,02 May 2022,Japan,entregado,3
+C-941959,false,C-75894,XXX,b9253d33822d0974ba44fba5664ad894,8,21 Mar 2019,UK,out for delivery,7
+C-623166,true,C-42231,GBP,564b8a84a89b5265a8a4f6a8599606dc,6,24 Feb 2020,,storniert,2
+C-710957,false,C-12555,USD,3901343c293d14fc974b6cd9994399b1,36,12 May 2023,United States,out for delivery,12
+C-700607,N/A,C-80702,rupees,62d679ec0798988de85f5e783d740243,29,23 Aug 2023,Brazil,entregado,7
+C-855547,true,C-84155,USD,bbd6e2f96e1179379cba8ea846f1e410,18,31 Dec 2020,Spain,entregado,8
+C-924303,false,C-10577,USD,2258f4accfa0ab75b896509fc122024f,18,20 Feb 2022,,storniert,
+C-394928,true,N/A,XXX,490f2201ee0c4c870b296f1ead1f769b,10,31 Dec 2019,Japan,out for delivery,10
+C-703616,true,null,INR,508b24a11fa53766876845fd95d76881,29,22 Mar 2022,Mexico,null,
+C-138501,true,C-51710,INR,c041f8a8b092cbf74527f3a00179254a,6,08 Apr 2023,Brazil,payment received,12

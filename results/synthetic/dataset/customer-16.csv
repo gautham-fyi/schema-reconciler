@@ -1,0 +1,31 @@
+clv,first_seen,display_name,gdpr_flag,tmp_col,PhoneNo,email,CustID
+42.19,07 Oct 2021,Hana Tanaka,1,migrated,5604427690,alice.garcia56@corp.example,X48144
+7619.10,18 Nov 2023,Bob Kim,0,migrated,8103791157,priya.okafor19@shop.example,X36918
+8568.20,10 Jan 2021,Tara Novak,1,see ticket 88,8383637752,null,X86948
+8989.47,18 Feb 2024,Zoe Novak,0,see ticket 88,7873348868,nia.larsen83@mail.example,X70169
+7262.10,08 Jun 2019,Uma Larsen,0,dup?,4195184197,priya.novak20@example.com,X51583
+1037.87,25 Apr 2024,Kai Müller,0,check address,4573091611,jo.okafor22@mail.example,X13773
+4631.72,09 Feb 2022,Tara Haddad,1,migrated,3095105387,wen.smith98@example.com,X19071
+8940.12,04 Dec 2023,Gus Rossi,0,see ticket 88,5247413817,yusuf.novak38@example.com,X42312
+5606.62,,Priya Novak,,,6634952043,dev.larsen39@corp.example,X54206
+8321.68,30 May 2019,Uma Larsen,N/A,check address,5812776186,null,X95139
+8585.91,29 Aug 2019,Dev Müller,0,migrated,5628859764,wen.novak38@corp.example,X29421
+1262.40,05 May 2022,Hana Smith,0,migrated,3534981717,sven.rossi29@shop.example,X32820
+7530.17,22 Jul 2019,N/A,0,call back,6347939160,lena.tanaka29@mail.example,X39857
+6093.19,24 May 2024,Alice Silva,1,,9413073193,wen.kim76@shop.example,X73577
+8640.60,05 Nov 2022,Carla Haddad,1,dup?,2495276497,priya.muller93@mail.example,X27841
+8849.57,10 May 2024,,0,check address,2674803553,priya.nguyen13@shop.example,X45482
+N/A,20 Aug 2021,Zoe Kowalski,1,migrated,9073003628,ivan.kim93@corp.example,X84024
+4982.71,N/A,Viktor Kim,1,VIP,6126191912,N/A,X52260
+1044.25,10 Jun 2023,Priya Kim,0,dup?,2895601566,yusuf.silva50@mail.example,X51841
+2976.21,23 Jul 2021,Mateo Patel,1,call back,9718528427,alice.rossi68@corp.example,X77879
+7694.16,22 Apr 2021,Yusuf Dubois,1,VIP,7985239370,lena.tanaka1@mail.example,X28475
+298.43,28 Jul 2019,Hana Rossi,0,migrated,7178719136,bob.muller59@corp.example,X46262
+4404.02,23 Nov 2023,Nia Müller,1,check address,6075087648,alice.larsen47@example.com,X91624
+1194.12,04 Jun 2022,,1,VIP,7768959766,viktor.tanaka87@corp.example,X97782
+454.39,20 Oct 2020,Kai Okafor,,,5535526508,priya.tanaka12@mail.example,X20960
+895.43,26 Feb 2020,Nia Nguyen,0,check address,6436114441,sven.tanaka89@shop.example,X64707
+2298.11,03 Jan 2022,Viktor Smith,0,,2845634077,zoe.silva21@shop.example,X96071
+null,28 Oct 2023,Farah Garcia,0,call back,8646884614,priya.rossi61@shop.example,X73414
+8448.06,16 Apr 2022,Rosa Silva,0,dup?,4903124990,viktor.larsen95@shop.example,X80464
+1523.84,30 Jun 2019,N/A,1,migrated,3188378969,kai.novak27@shop.example,X50692

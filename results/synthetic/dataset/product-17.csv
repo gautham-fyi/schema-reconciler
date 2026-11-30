@@ -1,0 +1,31 @@
+item_desc,price,category,released,mass,notes,vendor,active,ref_1,inventory
+Board Game,36.97,grocery,2023/10/17,8.22,,Acme,N,CX-1546,507
+Cotton T-Shirt,276.19,grocery,2020/01/03,7.07,,Umbrella,Y,BY-9330,885
+Board Game,373.23,grocery,2023/06/15,7.95,check address,Hooli,N,EX-8119,671
+Lip Balm,112.84,grocery,2019/10/30,9.00,see ticket 88,Globex,Y,BX-7955,551
+Wool Scarf,363.90,Kitchen & Dining,2019/11/21,0.18,call back,Vandelay,Y,DX-5453,842
+Throw Pillow,265.78,Kitchen & Dining,2023/02/03,6.69,VIP,Globex,N,HX-3805,401
+Denim Jacket,310.24,grocery,2022/10/08,5.28,check address,Globex,N,DY-3934,265
+Throw Pillow,111.99,Clothing,2022/12/16,3.64,,Soylent,Y,FX-8559,194
+Green Tea,147.64,Kitchen & Dining,2020/09/08,2.16,,Vandelay,Y,GY-4283,381
+USB-C Cable,136.39,Spielzeug,2024/04/23,3.70,check address,Globex,N,HZ-3436,494
+USB-C Cable,N/A,Spielzeug,2021/01/17,4.94,check address,Northwind,N,EY-8838,715
+Throw Pillow,342.26,apparel,2023/08/22,2.78,migrated,Wayne,N,DX-4005,527
+Cotton T-Shirt,200.65,toys,2019/04/19,4.05,,Northwind,Y,BY-1706,353
+Olive Oil,192.05,grocery,2019/08/15,11.58,see ticket 88,Acme,Y,AY-6045,325
+Cotton T-Shirt,7.44,Spielzeug,2020/02/15,7.05,dup?,Hooli,N,EZ-7176,
+,168.64,Kitchen & Dining,2023/11/04,11.72,,Acme,N,HZ-6210,14
+Throw Pillow,301.09,toys,2019/03/16,6.91,VIP,N/A,N,DZ-2101,641
+Puzzle Cube,186.24,Kitchen & Dining,,,call back,Northwind,N/A,EX-1138,809
+Shampoo,57.82,Kitchen & Dining,2020/01/16,2.61,migrated,Northwind,Y,AX-9685,245
+Organic Oats,381.11,Clothing,2023/03/07,0.63,VIP,Stark,Y,CY-6115,697
+,119.31,apparel,2024/01/06,10.92,,Globex,N,BX-5258,
+Olive Oil,60.06,apparel,2021/11/06,0.10,call back,Northwind,Y,HY-6763,522
+Board Game,394.36,grocery,2021/02/20,9.13,,Initech,N,GY-1978,98
+Toy Robot,14.84,Kitchen & Dining,2020/06/18,9.68,call back,null,N,AZ-4488,null
+Toy Robot,335.69,grocery,2021/09/20,4.23,VIP,Vandelay,Y,GX-9322,17
+Ceramic Mug,83.41,toys,2022/07/08,3.19,see ticket 88,Initech,Y,EY-3510,700
+Toy Robot,null,toys,2021/07/06,4.31,dup?,Initech,Y,BX-1647,158
+Organic Oats,151.66,grocery,2019/05/12,5.14,,N/A,N,GY-7933,478
+Wireless Mouse,183.61,Clothing,2024/06/04,2.65,call back,Globex,N,BY-7264,608
+Puzzle Cube,332.90,apparel,2021/09/10,7.06,VIP,Hooli,Y,HZ-4699,504

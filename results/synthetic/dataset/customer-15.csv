@@ -1,0 +1,31 @@
+msisdn,email,fecha_alta,_rev,cust_id,source_system,name,flag_s,revenue_total,legacy_code
+8793493194,tara.smith77@shop.example,04/10/2024,15,C-51345,sap,null,Paying,4735.06,A1
+3487943172,hana.haddad79@corp.example,05/24/2022,10,C-81045,legacy_crm,Carla Müller,Free Trial,5072.41,Q3
+N/A,dev.dubois52@example.com,07/06/2021,6,C-85459,shopify,Erin Garcia,Active,1777.52,A1
+9229965173,priya.smith16@corp.example,09/21/2023,37,C-16846,legacy_crm,Farah Haddad,unbekannt,7103.05,Q3
+6989865985,N/A,10/19/2023,19,C-90886,shopify,Erin Garcia,trialing,4369.00,K2
+8556102462,,02/28/2019,29,C-80247,csv_import,Mateo Novak,Active,6858.67,A1
+5059931909,zoe.haddad38@shop.example,03/13/2019,31,C-60743,sap,Jo Garcia,Free Trial,8296.71,Q3
+2138406193,hana.kim62@mail.example,01/22/2020,8,C-77071,shopify,Alice Silva,live,5611.85,K2
+7462755619,mateo.dubois81@mail.example,05/19/2023,1,C-88963,legacy_crm,Jo Tanaka,live,6255.41,K2
+6289402358,bob.rossi80@mail.example,08/25/2022,36,C-44035,csv_import,null,Active,4939.62,Z9
+2787212914,sven.novak64@corp.example,08/20/2022,8,C-48367,legacy_crm,Bob Smith,N/A,1179.30,K2
+8509739928,ivan.nguyen67@mail.example,10/31/2020,17,C-50625,csv_import,Dev Silva,Free Trial,4132.04,B7
+5507394422,omar.smith51@mail.example,05/10/2023,29,C-96097,shopify,Yusuf Okafor,live,562.06,B7
+3483814597,gus.silva66@example.com,10/16/2020,17,C-65247,csv_import,N/A,Active,N/A,Q3
+6283466745,omar.kowalski66@shop.example,11/02/2019,22,C-51373,legacy_crm,Zoe Nguyen,,8825.20,A1
+7713857251,N/A,01/21/2019,23,C-95447,shopify,Mateo Müller,unbekannt,3422.17,B7
+6379531002,viktor.kim16@corp.example,06/20/2019,40,C-25731,sap,Wen Nguyen,trialing,1216.24,A1
+2806281997,nia.rossi37@corp.example,01/25/2019,36,C-33856,sap,Wen Larsen,trialing,3915.59,Z9
+2233183165,gus.patel38@shop.example,12/07/2021,28,C-87203,sap,Dev Okafor,Active,540.01,Z9
+3913175910,hana.larsen40@corp.example,N/A,17,C-76355,csv_import,Erin Larsen,Free Trial,5463.41,Q3
+,rosa.larsen65@corp.example,05/26/2022,29,C-24062,csv_import,Zoe Smith,Paying,2054.83,Q3
+7374451499,farah.tanaka81@corp.example,12/09/2021,28,C-47792,sap,Sven Patel,Active,1957.29,A1
+7323134139,mateo.silva15@corp.example,11/08/2022,15,C-88392,legacy_crm,Yusuf Müller,Free Trial,5732.30,K2
+8923987631,wen.okafor61@shop.example,05/06/2021,23,C-58374,legacy_crm,Farah Tanaka,unbekannt,8328.38,B7
+2412948841,omar.rossi47@shop.example,01/02/2020,22,C-56710,sap,Rosa Larsen,live,122.49,A1
+9315811785,zoe.larsen54@shop.example,03/08/2022,4,C-98204,legacy_crm,Viktor Smith,Free Trial,6435.24,Z9
+8173842284,quinn.tanaka47@mail.example,12/15/2020,25,C-18202,shopify,Gus Müller,Active,5238.33,K2
+2768031439,lena.okafor1@example.com,06/07/2024,20,C-23892,legacy_crm,Bob Patel,live,4382.42,K2
+6023144940,gus.rossi44@mail.example,03/19/2020,14,C-72703,legacy_crm,Uma Rossi,Active,3792.27,A1
+7527276864,viktor.patel64@mail.example,06/02/2020,13,C-45229,csv_import,,unbekannt,100.07,Z9

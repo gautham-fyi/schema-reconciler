@@ -1,0 +1,31 @@
+is_deleted,lifetime_value,Customer ID,E-Mail,etl_loaded_at,cust_nm,legacy_code,status,rufnummer,cohort_day
+si,"8,828.17",C-87353,ivan.silva8@corp.example,2023-10-24T00:00:00,Wen Rossi,K2,Free Trial,887.653.6238,2020/06/04
+no,"1,418.63",C-51721,lena.kim5@shop.example,2023-07-11T00:00:00,Quinn Rossi,B7,trialing,780.329.6964,2023/06/13
+si,"2,763.08",C-83274,tara.silva86@corp.example,2024-08-11T00:00:00,Wen Okafor,K2,Free Trial,705.659.3689,2023/08/29
+no,"2,272.22",C-87100,null,2024-03-23T00:00:00,Dev Silva,K2,null,260.868.2744,2019/10/10
+si,"7,312.30",C-67932,dev.larsen95@mail.example,2023-01-22T00:00:00,Quinn Patel,A1,trialing,null,2022/02/04
+si,"7,211.60",C-94423,priya.garcia48@mail.example,2023-10-16T00:00:00,Dev Rossi,B7,churned,806.905.9391,2022/02/05
+si,539.18,C-84167,ivan.kowalski63@example.com,2024-04-12T00:00:00,N/A,Z9,churned,945.351.5383,2022/05/16
+no,"5,152.91",C-79885,wen.okafor44@shop.example,2024-08-22T00:00:00,Rosa Nguyen,Q3,Free Trial,271.381.9531,2022/02/27
+si,"8,078.58",C-35760,omar.muller54@mail.example,2023-11-30T00:00:00,Hana Kowalski,Q3,closed,223.216.4764,2022/07/06
+si,"1,776.87",C-50784,N/A,2023-11-03T00:00:00,Mateo Rossi,Z9,live,650.289.8437,2024/01/12
+no,"1,852.44",C-77992,wen.okafor46@corp.example,2024-07-17T00:00:00,Kai Novak,K2,live,745.444.3989,2019/09/14
+no,"2,300.90",C-36760,bob.kowalski87@mail.example,2023-10-09T00:00:00,Tara Silva,B7,current,407.521.6551,2022/12/06
+no,"7,501.66",C-73303,kai.smith23@example.com,2024-06-05T00:00:00,Sven Müller,Z9,closed,817.226.3157,2023/05/11
+si,"2,366.02",C-54222,nia.kim25@mail.example,2023-03-29T00:00:00,Jo Tanaka,A1,trialing,544.581.2082,2019/12/15
+si,"1,641.51",C-26563,zoe.tanaka48@example.com,2023-04-07T00:00:00,Carla Novak,K2,current,273.223.2979,2020/08/21
+si,1.64,C-58981,dev.kowalski35@shop.example,2024-06-12T00:00:00,Wen Rossi,A1,trialing,251.363.5793,2022/10/08
+no,"8,261.30",C-56495,quinn.kim77@corp.example,2024-05-22T00:00:00,Dev Rossi,K2,Free Trial,887.485.5926,2023/11/02
+no,"2,008.59",C-76911,alice.kim50@mail.example,2023-12-15T00:00:00,Viktor Silva,Q3,trialing,952.289.4357,
+si,,C-83282,mateo.tanaka2@corp.example,2023-08-23T00:00:00,Uma Rossi,Z9,closed,650.817.5602,2023/05/30
+no,"7,905.10",C-87076,dev.tanaka42@corp.example,2024-01-13T00:00:00,Erin Rossi,K2,trialing,766.205.1965,2024/06/11
+no,"3,722.06",C-39169,erin.haddad5@mail.example,2023-04-28T00:00:00,Viktor Dubois,A1,gekündigt,949.493.4729,2022/10/20
+si,"6,789.21",C-91202,gus.smith75@mail.example,2023-11-21T00:00:00,Dev Rossi,A1,closed,515.293.8930,2021/06/10
+no,"7,770.22",C-46361,jo.garcia26@mail.example,2024-06-04T00:00:00,Farah Kim,A1,closed,827.815.3351,2023/07/28
+si,"1,029.99",C-96445,hana.patel76@corp.example,2024-05-30T00:00:00,Alice Kowalski,Q3,gekündigt,591.916.9893,2021/08/14
+si,"6,747.15",C-75914,dev.smith74@corp.example,2023-10-26T00:00:00,Lena Nguyen,A1,live,675.585.8470,2021/06/13
+si,"4,070.21",C-26867,quinn.haddad78@example.com,2023-11-12T00:00:00,Mateo Smith,K2,Free Trial,401.425.5606,2023/09/05
+si,"4,412.74",C-76045,quinn.patel16@mail.example,2024-01-18T00:00:00,Farah Haddad,B7,gekündigt,477.962.9363,2022/10/11
+si,207.65,C-12933,gus.patel40@shop.example,2023-09-11T00:00:00,Gus Haddad,K2,current,453.336.6007,2023/01/01
+si,null,C-64890,lena.smith30@example.com,2024-02-27T00:00:00,Rosa Patel,Z9,trialing,605.246.4671,2024/05/05
+si,"3,156.40",C-66326,N/A,2024-06-09T00:00:00,Lena Kim,Q3,trialing,297.422.8205,2021/06/13

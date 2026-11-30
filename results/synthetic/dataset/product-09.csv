@@ -1,0 +1,31 @@
+key,manufacturer,category,WeightKG,what,precio,soh,released,tmp_col,sellable
+EX-1554,Hooli,juguetes,"8,24",Puzzle Cube,"280,64 €",653,10/05/2022,check address,no
+AY-9363,Globex,juguetes,"9,20",Ceramic Mug,"227,28 €",123,22/04/2022,dup?,no
+EX-5284,Initech,Consumer Electronics,"1,33",Green Tea,N/A,348,20/01/2020,dup?,si
+FX-9875,Initech,juguetes,"1,43",Toy Robot,"191,87 €",244,21/06/2021,VIP,si
+FZ-3756,Initech,Consumer Electronics,"1,82",Wool Scarf,"295,58 €",270,05/06/2023,VIP,no
+EX-4840,Globex,Food,"0,23",Olive Oil,"75,65 €",734,07/11/2020,VIP,si
+HZ-1277,Vandelay,toys,null,Headphones,"216,45 €",,16/01/2022,see ticket 88,no
+AZ-9367,Vandelay,toys,"6,03",Puzzle Cube,"25,29 €",813,09/10/2021,migrated,no
+GX-7481,,N/A,"6,72",Throw Pillow,"358,29 €",537,05/02/2021,,no
+FZ-5073,Acme,Kitchen & Dining,"9,74",Green Tea,,55,N/A,call back,si
+CZ-5443,Globex,Consumer Electronics,"1,92",Denim Jacket,"378,10 €",807,22/02/2020,,no
+BX-1295,Umbrella,apparel,"2,20",Shampoo,"114,75 €",465,29/12/2021,check address,no
+HX-1850,Initech,Food,"11,63",,"108,66 €",131,16/02/2019,VIP,si
+FY-2089,Soylent,Food,,Throw Pillow,"14,71 €",482,25/10/2020,see ticket 88,si
+DX-9413,Initech,Food,"3,29",Shampoo,"225,16 €",435,30/12/2021,dup?,si
+GY-8409,Soylent,Consumer Electronics,"8,11",Shampoo,"273,91 €",232,16/12/2021,migrated,no
+HX-4157,Acme,Kitchen & Dining,"0,80",Throw Pillow,"68,73 €",689,29/05/2021,dup?,si
+GZ-5031,,toys,null,Cotton T-Shirt,"111,36 €",9,05/02/2021,migrated,si
+DX-2464,Vandelay,juguetes,"10,47",Throw Pillow,"88,41 €",712,11/02/2022,check address,no
+CX-8782,null,Kitchen & Dining,"4,29",Toy Robot,"157,99 €",274,12/05/2023,call back,no
+DZ-6338,Acme,Food,"3,37",Toy Robot,"365,50 €",558,08/01/2021,,no
+GZ-5210,Northwind,apparel,"2,17",Board Game,"71,26 €",789,,dup?,no
+AZ-3912,Soylent,Kitchen & Dining,"1,90",Puzzle Cube,"374,33 €",883,18/07/2023,,si
+HX-4306,Umbrella,Consumer Electronics,"0,94",Lip Balm,"42,58 €",207,04/06/2019,check address,N/A
+FX-4370,Vandelay,Consumer Electronics,"4,79",Cotton T-Shirt,"133,18 €",126,31/12/2021,see ticket 88,no
+CX-6949,Umbrella,toys,"8,26",Denim Jacket,"375,16 €",595,22/02/2021,migrated,no
+HZ-7149,Umbrella,Consumer Electronics,"3,74",Lip Balm,"273,78 €",670,19/08/2020,dup?,si
+BY-6799,Acme,Consumer Electronics,"10,50",Organic Oats,"359,63 €",null,07/07/2022,call back,si
+GZ-3494,Umbrella,toys,"10,97",Shampoo,"292,90 €",455,03/04/2021,call back,no
+BY-2757,Hooli,juguetes,"7,00",Wool Scarf,"164,93 €",67,null,,si

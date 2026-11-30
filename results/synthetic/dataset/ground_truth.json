@@ -1,0 +1,2730 @@
+{
+ "customer-00": {
+  "schema": "customer",
+  "truth": {
+   "onboarded": "signup_date",
+   "newsletter": "marketing_opt_in",
+   "CustID": "customer_id",
+   "nom_complet": "full_name",
+   "updated_by": "__unmapped__",
+   "internal_comment": "__unmapped__",
+   "Email Address": "email",
+   "estado": "status",
+   "lifetime_value": "lifetime_value",
+   "tmp_col": "__unmapped__"
+  },
+  "tier": {
+   "onboarded": "medium",
+   "newsletter": "easy",
+   "CustID": "medium",
+   "nom_complet": "hard",
+   "updated_by": "distractor",
+   "internal_comment": "distractor",
+   "Email Address": "easy",
+   "estado": "hard",
+   "lifetime_value": "easy",
+   "tmp_col": "distractor"
+  },
+  "labels": {
+   "estado": {
+    "Trial": "trial",
+    "ex-customer": "churned",
+    "Active": "active",
+    "Free Trial": "trial",
+    "activo": "active",
+    "churned": "churned"
+   }
+  },
+  "label_tier": {
+   "estado": {
+    "Trial": "easy",
+    "ex-customer": "hard",
+    "Active": "easy",
+    "Free Trial": "hard",
+    "activo": "hard",
+    "churned": "easy"
+   }
+  }
+ },
+ "customer-01": {
+  "schema": "customer",
+  "truth": {
+   "tmp_col": "__unmapped__",
+   "full_name": "full_name",
+   "optin": "marketing_opt_in",
+   "account status": "status",
+   "LTV": "lifetime_value",
+   "telefono": "phone",
+   "Customer ID": "customer_id",
+   "created_at": "signup_date"
+  },
+  "tier": {
+   "tmp_col": "distractor",
+   "full_name": "easy",
+   "optin": "medium",
+   "account status": "easy",
+   "LTV": "easy",
+   "telefono": "hard",
+   "Customer ID": "easy",
+   "created_at": "easy"
+  },
+  "labels": {
+   "account status": {
+    "trialing": "trial",
+    "ACTIVE": "active",
+    "churned": "churned",
+    "activo": "active",
+    "Active": "active",
+    "current": "active"
+   }
+  },
+  "label_tier": {
+   "account status": {
+    "trialing": "easy",
+    "ACTIVE": "easy",
+    "churned": "easy",
+    "activo": "hard",
+    "Active": "easy",
+    "current": "hard"
+   }
+  }
+ },
+ "customer-02": {
+  "schema": "customer",
+  "truth": {
+   "_rev": "__unmapped__",
+   "gdpr_flag": "marketing_opt_in",
+   "display_name": "full_name",
+   "account status": "status",
+   "updated_by": "__unmapped__",
+   "Customer ID": "customer_id",
+   "signup_date": "signup_date",
+   "phone": "phone",
+   "etl_loaded_at": "__unmapped__",
+   "lifetime_value": "lifetime_value"
+  },
+  "tier": {
+   "_rev": "distractor",
+   "gdpr_flag": "hard",
+   "display_name": "medium",
+   "account status": "easy",
+   "updated_by": "distractor",
+   "Customer ID": "easy",
+   "signup_date": "easy",
+   "phone": "easy",
+   "etl_loaded_at": "distractor",
+   "lifetime_value": "easy"
+  },
+  "labels": {
+   "account status": {
+    "prueba": "trial",
+    "gekündigt": "churned",
+    "Trial": "trial",
+    "ACTIVE": "active"
+   }
+  },
+  "label_tier": {
+   "account status": {
+    "prueba": "hard",
+    "gekündigt": "hard",
+    "Trial": "easy",
+    "ACTIVE": "easy"
+   }
+  }
+ },
+ "customer-03": {
+  "schema": "customer",
+  "truth": {
+   "cust_nm": "full_name",
+   "etl_loaded_at": "__unmapped__",
+   "SignupDate": "signup_date",
+   "clv": "lifetime_value",
+   "updated_by": "__unmapped__",
+   "batch_id": "__unmapped__",
+   "mobile": "phone",
+   "CustomerNumber": "customer_id"
+  },
+  "tier": {
+   "cust_nm": "medium",
+   "etl_loaded_at": "distractor",
+   "SignupDate": "medium",
+   "clv": "medium",
+   "updated_by": "distractor",
+   "batch_id": "distractor",
+   "mobile": "medium",
+   "CustomerNumber": "medium"
+  },
+  "labels": {},
+  "label_tier": {}
+ },
+ "customer-04": {
+  "schema": "customer",
+  "truth": {
+   "legacy_code": "__unmapped__",
+   "_rev": "__unmapped__",
+   "batch_id": "__unmapped__",
+   "contact_2": "phone",
+   "full_name": "full_name",
+   "party_key": "customer_id",
+   "estado": "status",
+   "gdpr_flag": "marketing_opt_in"
+  },
+  "tier": {
+   "legacy_code": "distractor",
+   "_rev": "distractor",
+   "batch_id": "distractor",
+   "contact_2": "hard",
+   "full_name": "easy",
+   "party_key": "hard",
+   "estado": "hard",
+   "gdpr_flag": "hard"
+  },
+  "labels": {
+   "estado": {
+    "Cancelled": "churned",
+    "unbekannt": null,
+    "eval": "trial",
+    "prueba": "trial"
+   }
+  },
+  "label_tier": {
+   "estado": {
+    "Cancelled": "easy",
+    "unbekannt": "hard",
+    "eval": "hard",
+    "prueba": "hard"
+   }
+  }
+ },
+ "customer-05": {
+  "schema": "customer",
+  "truth": {
+   "total_spent": "lifetime_value",
+   "SignupDate": "signup_date",
+   "phone": "phone",
+   "estado": "status",
+   "CustomerNumber": "customer_id",
+   "Email Address": "email",
+   "notes": "__unmapped__",
+   "promo_consent": "marketing_opt_in"
+  },
+  "tier": {
+   "total_spent": "easy",
+   "SignupDate": "medium",
+   "phone": "easy",
+   "estado": "hard",
+   "CustomerNumber": "medium",
+   "Email Address": "easy",
+   "notes": "distractor",
+   "promo_consent": "medium"
+  },
+  "labels": {
+   "estado": {
+    "prueba": "trial",
+    "live": "active",
+    "Active": "active",
+    "trialing": "trial",
+    "ACTIVE": "active"
+   }
+  },
+  "label_tier": {
+   "estado": {
+    "prueba": "hard",
+    "live": "easy",
+    "Active": "easy",
+    "trialing": "easy",
+    "ACTIVE": "easy"
+   }
+  }
+ },
+ "customer-06": {
+  "schema": "customer",
+  "truth": {
+   "contact_mail": "email",
+   "score_v2": "__unmapped__",
+   "phone": "phone",
+   "etl_loaded_at": "__unmapped__",
+   "promo_consent": "marketing_opt_in",
+   "acct #": "customer_id",
+   "amt": "lifetime_value",
+   "is_deleted": "__unmapped__",
+   "phase": "status",
+   "fullName": "full_name",
+   "SignupDate": "signup_date"
+  },
+  "tier": {
+   "contact_mail": "medium",
+   "score_v2": "distractor",
+   "phone": "easy",
+   "etl_loaded_at": "distractor",
+   "promo_consent": "medium",
+   "acct #": "medium",
+   "amt": "hard",
+   "is_deleted": "distractor",
+   "phase": "hard",
+   "fullName": "medium",
+   "SignupDate": "medium"
+  },
+  "labels": {
+   "phase": {
+    "prueba": "trial",
+    "unbekannt": null,
+    "live": "active",
+    "Paying": "active",
+    "Free Trial": "trial",
+    "ex-customer": "churned"
+   }
+  },
+  "label_tier": {
+   "phase": {
+    "prueba": "hard",
+    "unbekannt": "hard",
+    "live": "easy",
+    "Paying": "hard",
+    "Free Trial": "hard",
+    "ex-customer": "hard"
+   }
+  }
+ },
+ "customer-07": {
+  "schema": "customer",
+  "truth": {
+   "joined": "signup_date",
+   "total_spent": "lifetime_value",
+   "customer_id": "customer_id",
+   "nombre": "full_name",
+   "telefono": "phone",
+   "flag_s": "status",
+   "gdpr_flag": "marketing_opt_in",
+   "legacy_code": "__unmapped__",
+   "etl_loaded_at": "__unmapped__",
+   "email": "email"
+  },
+  "tier": {
+   "joined": "easy",
+   "total_spent": "easy",
+   "customer_id": "easy",
+   "nombre": "hard",
+   "telefono": "hard",
+   "flag_s": "hard",
+   "gdpr_flag": "hard",
+   "legacy_code": "distractor",
+   "etl_loaded_at": "distractor",
+   "email": "easy"
+  },
+  "labels": {
+   "flag_s": {
+    "eval": "trial",
+    "Cancelled": "churned",
+    "Paying": "active",
+    "Active": "active"
+   }
+  },
+  "label_tier": {
+   "flag_s": {
+    "eval": "hard",
+    "Cancelled": "easy",
+    "Paying": "hard",
+    "Active": "easy"
+   }
+  }
+ },
+ "customer-08": {
+  "schema": "customer",
+  "truth": {
+   "fecha_alta": "signup_date",
+   "dial": "phone",
+   "newsletter": "marketing_opt_in",
+   "revenue_total": "lifetime_value",
+   "cust_nm": "full_name",
+   "is_deleted": "__unmapped__",
+   "party_key": "customer_id"
+  },
+  "tier": {
+   "fecha_alta": "hard",
+   "dial": "hard",
+   "newsletter": "easy",
+   "revenue_total": "medium",
+   "cust_nm": "medium",
+   "is_deleted": "distractor",
+   "party_key": "hard"
+  },
+  "labels": {},
+  "label_tier": {}
+ },
+ "customer-09": {
+  "schema": "customer",
+  "truth": {
+   "phase": "status",
+   "_rev": "__unmapped__",
+   "tmp_col": "__unmapped__",
+   "numero_cliente": "customer_id",
+   "courriel": "email",
+   "etl_loaded_at": "__unmapped__",
+   "revenue_total": "lifetime_value",
+   "joined": "signup_date"
+  },
+  "tier": {
+   "phase": "hard",
+   "_rev": "distractor",
+   "tmp_col": "distractor",
+   "numero_cliente": "hard",
+   "courriel": "hard",
+   "etl_loaded_at": "distractor",
+   "revenue_total": "medium",
+   "joined": "easy"
+  },
+  "labels": {
+   "phase": {
+    "eval": "trial",
+    "unbekannt": null,
+    "activo": "active",
+    "trialing": "trial",
+    "live": "active"
+   }
+  },
+  "label_tier": {
+   "phase": {
+    "eval": "hard",
+    "unbekannt": "hard",
+    "activo": "hard",
+    "trialing": "easy",
+    "live": "easy"
+   }
+  }
+ },
+ "customer-10": {
+  "schema": "customer",
+  "truth": {
+   "is_deleted": "__unmapped__",
+   "lifetime_value": "lifetime_value",
+   "Customer ID": "customer_id",
+   "E-Mail": "email",
+   "etl_loaded_at": "__unmapped__",
+   "cust_nm": "full_name",
+   "legacy_code": "__unmapped__",
+   "status": "status",
+   "rufnummer": "phone",
+   "cohort_day": "signup_date"
+  },
+  "tier": {
+   "is_deleted": "distractor",
+   "lifetime_value": "easy",
+   "Customer ID": "easy",
+   "E-Mail": "medium",
+   "etl_loaded_at": "distractor",
+   "cust_nm": "medium",
+   "legacy_code": "distractor",
+   "status": "easy",
+   "rufnummer": "hard",
+   "cohort_day": "hard"
+  },
+  "labels": {
+   "status": {
+    "trialing": "trial",
+    "current": "active",
+    "closed": "churned",
+    "churned": "churned",
+    "live": "active",
+    "Free Trial": "trial",
+    "gekündigt": "churned"
+   }
+  },
+  "label_tier": {
+   "status": {
+    "trialing": "easy",
+    "current": "hard",
+    "closed": "hard",
+    "churned": "easy",
+    "live": "easy",
+    "Free Trial": "hard",
+    "gekündigt": "hard"
+   }
+  }
+ },
+ "customer-11": {
+  "schema": "customer",
+  "truth": {
+   "tel": "phone",
+   "promo_consent": "marketing_opt_in",
+   "LTV": "lifetime_value",
+   "cust_id": "customer_id",
+   "etl_loaded_at": "__unmapped__",
+   "created_at": "signup_date",
+   "estado": "status",
+   "Email Address": "email",
+   "row_hash": "__unmapped__",
+   "tmp_col": "__unmapped__"
+  },
+  "tier": {
+   "tel": "medium",
+   "promo_consent": "medium",
+   "LTV": "easy",
+   "cust_id": "easy",
+   "etl_loaded_at": "distractor",
+   "created_at": "easy",
+   "estado": "hard",
+   "Email Address": "easy",
+   "row_hash": "distractor",
+   "tmp_col": "distractor"
+  },
+  "labels": {
+   "estado": {
+    "prueba": "trial",
+    "churned": "churned",
+    "closed": "churned",
+    "eval": "trial",
+    "current": "active",
+    "Free Trial": "trial"
+   }
+  },
+  "label_tier": {
+   "estado": {
+    "prueba": "hard",
+    "churned": "easy",
+    "closed": "hard",
+    "eval": "hard",
+    "current": "hard",
+    "Free Trial": "hard"
+   }
+  }
+ },
+ "customer-12": {
+  "schema": "customer",
+  "truth": {
+   "TotalSpend": "lifetime_value",
+   "mkt": "marketing_opt_in",
+   "cust_id": "customer_id",
+   "email": "email",
+   "joined": "signup_date",
+   "nom_complet": "full_name",
+   "source_system": "__unmapped__",
+   "score_v2": "__unmapped__",
+   "account status": "status",
+   "notes": "__unmapped__"
+  },
+  "tier": {
+   "TotalSpend": "medium",
+   "mkt": "hard",
+   "cust_id": "easy",
+   "email": "easy",
+   "joined": "easy",
+   "nom_complet": "hard",
+   "source_system": "distractor",
+   "score_v2": "distractor",
+   "account status": "easy",
+   "notes": "distractor"
+  },
+  "labels": {
+   "account status": {
+    "Free Trial": "trial",
+    "ACTIVE": "active",
+    "trialing": "trial",
+    "activo": "active",
+    "eval": "trial",
+    "TBD": null
+   }
+  },
+  "label_tier": {
+   "account status": {
+    "Free Trial": "hard",
+    "ACTIVE": "easy",
+    "trialing": "easy",
+    "activo": "hard",
+    "eval": "hard",
+    "TBD": "hard"
+   }
+  }
+ },
+ "customer-13": {
+  "schema": "customer",
+  "truth": {
+   "email": "email",
+   "Customer ID": "customer_id",
+   "PhoneNo": "phone",
+   "estado": "status",
+   "lifetime_value": "lifetime_value",
+   "updated_by": "__unmapped__",
+   "joined": "signup_date",
+   "marketing_opt_in": "marketing_opt_in",
+   "is_deleted": "__unmapped__",
+   "_rev": "__unmapped__",
+   "Customer Name": "full_name"
+  },
+  "tier": {
+   "email": "easy",
+   "Customer ID": "easy",
+   "PhoneNo": "medium",
+   "estado": "hard",
+   "lifetime_value": "easy",
+   "updated_by": "distractor",
+   "joined": "easy",
+   "marketing_opt_in": "easy",
+   "is_deleted": "distractor",
+   "_rev": "distractor",
+   "Customer Name": "easy"
+  },
+  "labels": {
+   "estado": {
+    "Lapsed": "churned",
+    "churned": "churned",
+    "ex-customer": "churned",
+    "Cancelled": "churned",
+    "ACTIVE": "active"
+   }
+  },
+  "label_tier": {
+   "estado": {
+    "Lapsed": "hard",
+    "churned": "easy",
+    "ex-customer": "hard",
+    "Cancelled": "easy",
+    "ACTIVE": "easy"
+   }
+  }
+ },
+ "customer-14": {
+  "schema": "customer",
+  "truth": {
+   "lifetime_value": "lifetime_value",
+   "phone": "phone",
+   "cust_nm": "full_name",
+   "batch_id": "__unmapped__",
+   "date_1": "signup_date",
+   "is_deleted": "__unmapped__",
+   "acct_state": "status",
+   "cust_id": "customer_id",
+   "email": "email"
+  },
+  "tier": {
+   "lifetime_value": "easy",
+   "phone": "easy",
+   "cust_nm": "medium",
+   "batch_id": "distractor",
+   "date_1": "hard",
+   "is_deleted": "distractor",
+   "acct_state": "medium",
+   "cust_id": "easy",
+   "email": "easy"
+  },
+  "labels": {
+   "acct_state": {
+    "gekündigt": "churned",
+    "live": "active",
+    "Paying": "active",
+    "Cancelled": "churned",
+    "TBD": null
+   }
+  },
+  "label_tier": {
+   "acct_state": {
+    "gekündigt": "hard",
+    "live": "easy",
+    "Paying": "hard",
+    "Cancelled": "easy",
+    "TBD": "hard"
+   }
+  }
+ },
+ "customer-15": {
+  "schema": "customer",
+  "truth": {
+   "msisdn": "phone",
+   "email": "email",
+   "fecha_alta": "signup_date",
+   "_rev": "__unmapped__",
+   "cust_id": "customer_id",
+   "source_system": "__unmapped__",
+   "name": "full_name",
+   "flag_s": "status",
+   "revenue_total": "lifetime_value",
+   "legacy_code": "__unmapped__"
+  },
+  "tier": {
+   "msisdn": "medium",
+   "email": "easy",
+   "fecha_alta": "hard",
+   "_rev": "distractor",
+   "cust_id": "easy",
+   "source_system": "distractor",
+   "name": "easy",
+   "flag_s": "hard",
+   "revenue_total": "medium",
+   "legacy_code": "distractor"
+  },
+  "labels": {
+   "flag_s": {
+    "Free Trial": "trial",
+    "Active": "active",
+    "Paying": "active",
+    "live": "active",
+    "trialing": "trial",
+    "unbekannt": null
+   }
+  },
+  "label_tier": {
+   "flag_s": {
+    "Free Trial": "hard",
+    "Active": "easy",
+    "Paying": "hard",
+    "live": "easy",
+    "trialing": "easy",
+    "unbekannt": "hard"
+   }
+  }
+ },
+ "customer-16": {
+  "schema": "customer",
+  "truth": {
+   "clv": "lifetime_value",
+   "first_seen": "signup_date",
+   "display_name": "full_name",
+   "gdpr_flag": "marketing_opt_in",
+   "tmp_col": "__unmapped__",
+   "PhoneNo": "phone",
+   "email": "email",
+   "CustID": "customer_id"
+  },
+  "tier": {
+   "clv": "medium",
+   "first_seen": "hard",
+   "display_name": "medium",
+   "gdpr_flag": "hard",
+   "tmp_col": "distractor",
+   "PhoneNo": "medium",
+   "email": "easy",
+   "CustID": "medium"
+  },
+  "labels": {},
+  "label_tier": {}
+ },
+ "customer-17": {
+  "schema": "customer",
+  "truth": {
+   "row_hash": "__unmapped__",
+   "mail": "email",
+   "created_at": "signup_date",
+   "msisdn": "phone",
+   "CustomerNumber": "customer_id",
+   "spend": "lifetime_value",
+   "email_ok": "marketing_opt_in"
+  },
+  "tier": {
+   "row_hash": "distractor",
+   "mail": "medium",
+   "created_at": "easy",
+   "msisdn": "medium",
+   "CustomerNumber": "medium",
+   "spend": "medium",
+   "email_ok": "medium"
+  },
+  "labels": {},
+  "label_tier": {}
+ },
+ "customer-18": {
+  "schema": "customer",
+  "truth": {
+   "notes": "__unmapped__",
+   "cohort_day": "signup_date",
+   "legacy_code": "__unmapped__",
+   "phone": "phone",
+   "customer_id": "customer_id",
+   "status": "status",
+   "amt": "lifetime_value",
+   "updated_by": "__unmapped__"
+  },
+  "tier": {
+   "notes": "distractor",
+   "cohort_day": "hard",
+   "legacy_code": "distractor",
+   "phone": "easy",
+   "customer_id": "easy",
+   "status": "easy",
+   "amt": "hard",
+   "updated_by": "distractor"
+  },
+  "labels": {
+   "status": {
+    "unbekannt": null,
+    "closed": "churned",
+    "current": "active",
+    "Free Trial": "trial"
+   }
+  },
+  "label_tier": {
+   "status": {
+    "unbekannt": "hard",
+    "closed": "hard",
+    "current": "hard",
+    "Free Trial": "hard"
+   }
+  }
+ },
+ "customer-19": {
+  "schema": "customer",
+  "truth": {
+   "total_spent": "lifetime_value",
+   "cust_id": "customer_id",
+   "contact_person": "full_name",
+   "email": "email",
+   "contact_2": "phone",
+   "stage": "status",
+   "_rev": "__unmapped__",
+   "SignupDate": "signup_date",
+   "newsletter": "marketing_opt_in"
+  },
+  "tier": {
+   "total_spent": "easy",
+   "cust_id": "easy",
+   "contact_person": "medium",
+   "email": "easy",
+   "contact_2": "hard",
+   "stage": "medium",
+   "_rev": "distractor",
+   "SignupDate": "medium",
+   "newsletter": "easy"
+  },
+  "labels": {
+   "stage": {
+    "ex-customer": "churned",
+    "live": "active",
+    "prueba": "trial",
+    "Trial": "trial",
+    "gekündigt": "churned",
+    "churned": "churned"
+   }
+  },
+  "label_tier": {
+   "stage": {
+    "ex-customer": "hard",
+    "live": "easy",
+    "prueba": "hard",
+    "Trial": "easy",
+    "gekündigt": "hard",
+    "churned": "easy"
+   }
+  }
+ },
+ "order-00": {
+  "schema": "order",
+  "truth": {
+   "order_status": "order_status",
+   "dest_country": "shipping_country",
+   "txn_id": "order_id",
+   "is_gift": "is_gift",
+   "etl_loaded_at": "__unmapped__",
+   "comprador": "customer_ref",
+   "quantity": "item_count",
+   "ord_dt": "order_date",
+   "updated_by": "__unmapped__",
+   "internal_comment": "__unmapped__",
+   "currency": "currency"
+  },
+  "tier": {
+   "order_status": "easy",
+   "dest_country": "medium",
+   "txn_id": "medium",
+   "is_gift": "easy",
+   "etl_loaded_at": "distractor",
+   "comprador": "hard",
+   "quantity": "easy",
+   "ord_dt": "medium",
+   "updated_by": "distractor",
+   "internal_comment": "distractor",
+   "currency": "easy"
+  },
+  "labels": {
+   "currency": {
+    "£ (GBP)": "GBP",
+    "US Dollar": "USD",
+    "rupees": "INR",
+    "EUR": "EUR",
+    "$": "USD"
+   },
+   "order_status": {
+    "SHIPPED": "shipped",
+    "Paid": "paid",
+    "pending": "pending",
+    "reembolsado": "refunded",
+    "entregado": "delivered",
+    "delivered": "delivered"
+   }
+  },
+  "label_tier": {
+   "currency": {
+    "£ (GBP)": "hard",
+    "US Dollar": "hard",
+    "rupees": "hard",
+    "EUR": "easy",
+    "$": "easy"
+   },
+   "order_status": {
+    "SHIPPED": "easy",
+    "Paid": "easy",
+    "pending": "easy",
+    "reembolsado": "hard",
+    "entregado": "hard",
+    "delivered": "easy"
+   }
+  }
+ },
+ "order-01": {
+  "schema": "order",
+  "truth": {
+   "client_ref": "customer_ref",
+   "num_items": "item_count",
+   "status": "order_status",
+   "currency": "currency",
+   "sum": "total_amount",
+   "order_id": "order_id",
+   "legacy_code": "__unmapped__",
+   "etl_loaded_at": "__unmapped__",
+   "score_v2": "__unmapped__"
+  },
+  "tier": {
+   "client_ref": "medium",
+   "num_items": "medium",
+   "status": "easy",
+   "currency": "easy",
+   "sum": "hard",
+   "order_id": "easy",
+   "legacy_code": "distractor",
+   "etl_loaded_at": "distractor",
+   "score_v2": "distractor"
+  },
+  "labels": {
+   "currency": {
+    "₹": "INR",
+    "€": "EUR",
+    "Rs.": "INR",
+    "GBP": "GBP"
+   },
+   "status": {
+    "out for delivery": "shipped",
+    "delivered": "delivered",
+    "canceled": "cancelled",
+    "money back": "refunded"
+   }
+  },
+  "label_tier": {
+   "currency": {
+    "₹": "hard",
+    "€": "easy",
+    "Rs.": "hard",
+    "GBP": "easy"
+   },
+   "status": {
+    "out for delivery": "hard",
+    "delivered": "easy",
+    "canceled": "easy",
+    "money back": "hard"
+   }
+  }
+ },
+ "order-02": {
+  "schema": "order",
+  "truth": {
+   "order_status": "order_status",
+   "row_hash": "__unmapped__",
+   "txn_id": "order_id",
+   "currency": "currency",
+   "sum": "total_amount",
+   "purchase date": "order_date",
+   "cantidad": "item_count",
+   "GiftWrap": "is_gift"
+  },
+  "tier": {
+   "order_status": "easy",
+   "row_hash": "distractor",
+   "txn_id": "medium",
+   "currency": "easy",
+   "sum": "hard",
+   "purchase date": "easy",
+   "cantidad": "hard",
+   "GiftWrap": "medium"
+  },
+  "labels": {
+   "currency": {
+    "usd": "USD",
+    "rupees": "INR",
+    "dollars": "USD",
+    "EUR": "EUR",
+    "₹": "INR",
+    "GBP": "GBP"
+   },
+   "order_status": {
+    "Paid": "paid",
+    "Refunded": "refunded",
+    "awaiting payment": "pending",
+    "in transit": "shipped",
+    "dispatched": "shipped",
+    "???": null,
+    "SHIPPED": "shipped"
+   }
+  },
+  "label_tier": {
+   "currency": {
+    "usd": "easy",
+    "rupees": "hard",
+    "dollars": "hard",
+    "EUR": "easy",
+    "₹": "hard",
+    "GBP": "easy"
+   },
+   "order_status": {
+    "Paid": "easy",
+    "Refunded": "easy",
+    "awaiting payment": "hard",
+    "in transit": "hard",
+    "dispatched": "hard",
+    "???": "hard",
+    "SHIPPED": "easy"
+   }
+  }
+ },
+ "order-03": {
+  "schema": "order",
+  "truth": {
+   "fulfilment_state": "order_status",
+   "Order Number": "order_id",
+   "n": "item_count",
+   "legacy_code": "__unmapped__",
+   "buyerId": "customer_ref",
+   "grand_total": "total_amount",
+   "internal_comment": "__unmapped__",
+   "booked": "order_date"
+  },
+  "tier": {
+   "fulfilment_state": "medium",
+   "Order Number": "easy",
+   "n": "hard",
+   "legacy_code": "distractor",
+   "buyerId": "medium",
+   "grand_total": "medium",
+   "internal_comment": "distractor",
+   "booked": "hard"
+  },
+  "labels": {
+   "fulfilment_state": {
+    "dispatched": "shipped",
+    "reembolsado": "refunded",
+    "delivered": "delivered",
+    "voided": "cancelled",
+    "in transit": "shipped",
+    "money back": "refunded"
+   }
+  },
+  "label_tier": {
+   "fulfilment_state": {
+    "dispatched": "hard",
+    "reembolsado": "hard",
+    "delivered": "easy",
+    "voided": "hard",
+    "in transit": "hard",
+    "money back": "hard"
+   }
+  }
+ },
+ "order-04": {
+  "schema": "order",
+  "truth": {
+   "is_deleted": "__unmapped__",
+   "etl_loaded_at": "__unmapped__",
+   "gift": "is_gift",
+   "fecha": "order_date",
+   "curr": "currency",
+   "pedido": "order_id",
+   "comprador": "customer_ref",
+   "quantity": "item_count",
+   "zustand": "order_status",
+   "OrderValue": "total_amount"
+  },
+  "tier": {
+   "is_deleted": "distractor",
+   "etl_loaded_at": "distractor",
+   "gift": "easy",
+   "fecha": "hard",
+   "curr": "medium",
+   "pedido": "hard",
+   "comprador": "hard",
+   "quantity": "easy",
+   "zustand": "hard",
+   "OrderValue": "medium"
+  },
+  "labels": {
+   "curr": {
+    "£ (GBP)": "GBP",
+    "Euro": "EUR",
+    "US Dollar": "USD",
+    "XXX": null,
+    "USD": "USD",
+    "usd": "USD",
+    "€": "EUR"
+   },
+   "zustand": {
+    "storniert": "cancelled",
+    "canceled": "cancelled",
+    "dispatched": "shipped",
+    "Paid": "paid",
+    "money back": "refunded"
+   }
+  },
+  "label_tier": {
+   "curr": {
+    "£ (GBP)": "hard",
+    "Euro": "hard",
+    "US Dollar": "hard",
+    "XXX": "hard",
+    "USD": "easy",
+    "usd": "easy",
+    "€": "easy"
+   },
+   "zustand": {
+    "storniert": "hard",
+    "canceled": "easy",
+    "dispatched": "hard",
+    "Paid": "easy",
+    "money back": "hard"
+   }
+  }
+ },
+ "order-05": {
+  "schema": "order",
+  "truth": {
+   "cust_no": "customer_ref",
+   "shipping_country": "shipping_country",
+   "internal_comment": "__unmapped__",
+   "ordered at": "order_date",
+   "anzahl": "item_count",
+   "order_id": "order_id",
+   "OrderState": "order_status",
+   "betrag": "total_amount"
+  },
+  "tier": {
+   "cust_no": "medium",
+   "shipping_country": "easy",
+   "internal_comment": "distractor",
+   "ordered at": "easy",
+   "anzahl": "hard",
+   "order_id": "easy",
+   "OrderState": "medium",
+   "betrag": "hard"
+  },
+  "labels": {
+   "OrderState": {
+    "storniert": "cancelled",
+    "pending": "pending",
+    "received by customer": "delivered",
+    "in transit": "shipped",
+    "voided": "cancelled"
+   }
+  },
+  "label_tier": {
+   "OrderState": {
+    "storniert": "hard",
+    "pending": "easy",
+    "received by customer": "hard",
+    "in transit": "hard",
+    "voided": "hard"
+   }
+  }
+ },
+ "order-06": {
+  "schema": "order",
+  "truth": {
+   "ship to country": "shipping_country",
+   "order_id": "order_id",
+   "d1": "order_date",
+   "source_system": "__unmapped__",
+   "_rev": "__unmapped__",
+   "quantity": "item_count",
+   "stage": "order_status",
+   "curr": "currency",
+   "betrag": "total_amount"
+  },
+  "tier": {
+   "ship to country": "easy",
+   "order_id": "easy",
+   "d1": "hard",
+   "source_system": "distractor",
+   "_rev": "distractor",
+   "quantity": "easy",
+   "stage": "hard",
+   "curr": "medium",
+   "betrag": "hard"
+  },
+  "labels": {
+   "curr": {
+    "usd": "USD",
+    "dollars": "USD",
+    "USD": "USD",
+    "£ (GBP)": "GBP",
+    "€": "EUR",
+    "Rs.": "INR"
+   },
+   "stage": {
+    "received by customer": "delivered",
+    "voided": "cancelled",
+    "money back": "refunded",
+    "Refunded": "refunded",
+    "reembolsado": "refunded",
+    "payment received": "paid"
+   }
+  },
+  "label_tier": {
+   "curr": {
+    "usd": "easy",
+    "dollars": "hard",
+    "USD": "easy",
+    "£ (GBP)": "hard",
+    "€": "easy",
+    "Rs.": "hard"
+   },
+   "stage": {
+    "received by customer": "hard",
+    "voided": "hard",
+    "money back": "hard",
+    "Refunded": "easy",
+    "reembolsado": "hard",
+    "payment received": "hard"
+   }
+  }
+ },
+ "order-07": {
+  "schema": "order",
+  "truth": {
+   "order_id": "order_id",
+   "client_ref": "customer_ref",
+   "total_amount": "total_amount",
+   "is_gift": "is_gift",
+   "ItemCnt": "item_count",
+   "fecha": "order_date",
+   "ship to country": "shipping_country",
+   "internal_comment": "__unmapped__",
+   "notes": "__unmapped__"
+  },
+  "tier": {
+   "order_id": "easy",
+   "client_ref": "medium",
+   "total_amount": "easy",
+   "is_gift": "easy",
+   "ItemCnt": "medium",
+   "fecha": "hard",
+   "ship to country": "easy",
+   "internal_comment": "distractor",
+   "notes": "distractor"
+  },
+  "labels": {},
+  "label_tier": {}
+ },
+ "order-08": {
+  "schema": "order",
+  "truth": {
+   "currency": "currency",
+   "d1": "order_date",
+   "gift": "is_gift",
+   "pais_envio": "shipping_country",
+   "source_system": "__unmapped__",
+   "doc_ref": "order_id",
+   "tmp_col": "__unmapped__",
+   "zustand": "order_status",
+   "item_count": "item_count",
+   "kunde": "customer_ref"
+  },
+  "tier": {
+   "currency": "easy",
+   "d1": "hard",
+   "gift": "easy",
+   "pais_envio": "hard",
+   "source_system": "distractor",
+   "doc_ref": "hard",
+   "tmp_col": "distractor",
+   "zustand": "hard",
+   "item_count": "easy",
+   "kunde": "hard"
+  },
+  "labels": {
+   "currency": {
+    "EUR": "EUR",
+    "US Dollar": "USD",
+    "pound sterling": "GBP",
+    "usd": "USD",
+    "$": "USD",
+    "dollars": "USD"
+   },
+   "zustand": {
+    "pending": "pending",
+    "in transit": "shipped",
+    "entregado": "delivered",
+    "delivered": "delivered",
+    "money back": "refunded",
+    "reembolsado": "refunded",
+    "storniert": "cancelled"
+   }
+  },
+  "label_tier": {
+   "currency": {
+    "EUR": "easy",
+    "US Dollar": "hard",
+    "pound sterling": "hard",
+    "usd": "easy",
+    "$": "easy",
+    "dollars": "hard"
+   },
+   "zustand": {
+    "pending": "easy",
+    "in transit": "hard",
+    "entregado": "hard",
+    "delivered": "easy",
+    "money back": "hard",
+    "reembolsado": "hard",
+    "storniert": "hard"
+   }
+  }
+ },
+ "order-09": {
+  "schema": "order",
+  "truth": {
+   "notes": "__unmapped__",
+   "booked": "order_date",
+   "betrag": "total_amount",
+   "OrderState": "order_status",
+   "gift_flag": "is_gift",
+   "units": "item_count",
+   "bill_to": "customer_ref",
+   "pais_envio": "shipping_country",
+   "pedido": "order_id"
+  },
+  "tier": {
+   "notes": "distractor",
+   "booked": "hard",
+   "betrag": "hard",
+   "OrderState": "medium",
+   "gift_flag": "medium",
+   "units": "medium",
+   "bill_to": "hard",
+   "pais_envio": "hard",
+   "pedido": "hard"
+  },
+  "labels": {
+   "OrderState": {
+    "delivered": "delivered",
+    "awaiting payment": "pending",
+    "voided": "cancelled",
+    "money back": "refunded"
+   }
+  },
+  "label_tier": {
+   "OrderState": {
+    "delivered": "easy",
+    "awaiting payment": "hard",
+    "voided": "hard",
+    "money back": "hard"
+   }
+  }
+ },
+ "order-10": {
+  "schema": "order",
+  "truth": {
+   "region_1": "shipping_country",
+   "customer id": "customer_ref",
+   "row_hash": "__unmapped__",
+   "val": "total_amount",
+   "etl_loaded_at": "__unmapped__",
+   "waehrung": "currency",
+   "internal_comment": "__unmapped__",
+   "flag_g": "is_gift",
+   "txn_id": "order_id"
+  },
+  "tier": {
+   "region_1": "hard",
+   "customer id": "easy",
+   "row_hash": "distractor",
+   "val": "hard",
+   "etl_loaded_at": "distractor",
+   "waehrung": "hard",
+   "internal_comment": "distractor",
+   "flag_g": "hard",
+   "txn_id": "medium"
+  },
+  "labels": {
+   "waehrung": {
+    "INR": "INR",
+    "£ (GBP)": "GBP",
+    "Euro": "EUR",
+    "GBP": "GBP",
+    "€": "EUR",
+    "XXX": null,
+    "rupees": "INR"
+   }
+  },
+  "label_tier": {
+   "waehrung": {
+    "INR": "easy",
+    "£ (GBP)": "hard",
+    "Euro": "hard",
+    "GBP": "easy",
+    "€": "easy",
+    "XXX": "hard",
+    "rupees": "hard"
+   }
+  }
+ },
+ "order-11": {
+  "schema": "order",
+  "truth": {
+   "PO #": "order_id",
+   "is_present": "is_gift",
+   "updated_by": "__unmapped__",
+   "legacy_code": "__unmapped__",
+   "unit": "currency",
+   "client_ref": "customer_ref",
+   "sum": "total_amount",
+   "internal_comment": "__unmapped__"
+  },
+  "tier": {
+   "PO #": "medium",
+   "is_present": "medium",
+   "updated_by": "distractor",
+   "legacy_code": "distractor",
+   "unit": "hard",
+   "client_ref": "medium",
+   "sum": "hard",
+   "internal_comment": "distractor"
+  },
+  "labels": {
+   "unit": {
+    "INR": "INR",
+    "pound sterling": "GBP",
+    "€": "EUR",
+    "£ (GBP)": "GBP",
+    "EUR": "EUR"
+   }
+  },
+  "label_tier": {
+   "unit": {
+    "INR": "easy",
+    "pound sterling": "hard",
+    "€": "easy",
+    "£ (GBP)": "hard",
+    "EUR": "easy"
+   }
+  }
+ },
+ "order-12": {
+  "schema": "order",
+  "truth": {
+   "purchase date": "order_date",
+   "CurrencyCode": "currency",
+   "order total": "total_amount",
+   "source_system": "__unmapped__",
+   "_rev": "__unmapped__",
+   "order_id": "order_id",
+   "n": "item_count",
+   "order_status": "order_status",
+   "etl_loaded_at": "__unmapped__",
+   "party": "customer_ref",
+   "DeliveryCountry": "shipping_country",
+   "flag_g": "is_gift"
+  },
+  "tier": {
+   "purchase date": "easy",
+   "CurrencyCode": "medium",
+   "order total": "easy",
+   "source_system": "distractor",
+   "_rev": "distractor",
+   "order_id": "easy",
+   "n": "hard",
+   "order_status": "easy",
+   "etl_loaded_at": "distractor",
+   "party": "hard",
+   "DeliveryCountry": "medium",
+   "flag_g": "hard"
+  },
+  "labels": {
+   "CurrencyCode": {
+    "USD": "USD",
+    "€": "EUR",
+    "US Dollar": "USD",
+    "dollars": "USD",
+    "£ (GBP)": "GBP",
+    "₹": "INR",
+    "$": "USD"
+   },
+   "order_status": {
+    "???": null,
+    "Paid": "paid",
+    "payment received": "paid",
+    "reembolsado": "refunded"
+   }
+  },
+  "label_tier": {
+   "CurrencyCode": {
+    "USD": "easy",
+    "€": "easy",
+    "US Dollar": "hard",
+    "dollars": "hard",
+    "£ (GBP)": "hard",
+    "₹": "hard",
+    "$": "easy"
+   },
+   "order_status": {
+    "???": "hard",
+    "Paid": "easy",
+    "payment received": "hard",
+    "reembolsado": "hard"
+   }
+  }
+ },
+ "order-13": {
+  "schema": "order",
+  "truth": {
+   "item_count": "item_count",
+   "betrag": "total_amount",
+   "currency": "currency",
+   "updated_by": "__unmapped__",
+   "notes": "__unmapped__",
+   "ord_stat": "order_status",
+   "txn_id": "order_id",
+   "client_ref": "customer_ref",
+   "order_date": "order_date",
+   "land": "shipping_country"
+  },
+  "tier": {
+   "item_count": "easy",
+   "betrag": "hard",
+   "currency": "easy",
+   "updated_by": "distractor",
+   "notes": "distractor",
+   "ord_stat": "medium",
+   "txn_id": "medium",
+   "client_ref": "medium",
+   "order_date": "easy",
+   "land": "hard"
+  },
+  "labels": {
+   "currency": {
+    "pound sterling": "GBP",
+    "usd": "USD",
+    "EUR": "EUR",
+    "Rs.": "INR",
+    "INR": "INR",
+    "dollars": "USD",
+    "€": "EUR"
+   },
+   "ord_stat": {
+    "received by customer": "delivered",
+    "voided": "cancelled",
+    "out for delivery": "shipped",
+    "delivered": "delivered",
+    "Refunded": "refunded",
+    "on hold": "pending"
+   }
+  },
+  "label_tier": {
+   "currency": {
+    "pound sterling": "hard",
+    "usd": "easy",
+    "EUR": "easy",
+    "Rs.": "hard",
+    "INR": "easy",
+    "dollars": "hard",
+    "€": "easy"
+   },
+   "ord_stat": {
+    "received by customer": "hard",
+    "voided": "hard",
+    "out for delivery": "hard",
+    "delivered": "easy",
+    "Refunded": "easy",
+    "on hold": "hard"
+   }
+  }
+ },
+ "order-14": {
+  "schema": "order",
+  "truth": {
+   "quantity": "item_count",
+   "status": "order_status",
+   "batch_id": "__unmapped__",
+   "currency": "currency",
+   "score_v2": "__unmapped__",
+   "ship_ctry": "shipping_country",
+   "bill_to": "customer_ref",
+   "amt_incl_tax": "total_amount",
+   "Order Number": "order_id",
+   "is_gift": "is_gift",
+   "row_hash": "__unmapped__"
+  },
+  "tier": {
+   "quantity": "easy",
+   "status": "easy",
+   "batch_id": "distractor",
+   "currency": "easy",
+   "score_v2": "distractor",
+   "ship_ctry": "medium",
+   "bill_to": "hard",
+   "amt_incl_tax": "medium",
+   "Order Number": "easy",
+   "is_gift": "easy",
+   "row_hash": "distractor"
+  },
+  "labels": {
+   "currency": {
+    "Euro": "EUR",
+    "pound sterling": "GBP",
+    "INR": "INR",
+    "USD": "USD",
+    "EUR": "EUR"
+   },
+   "status": {
+    "money back": "refunded",
+    "reembolsado": "refunded",
+    "awaiting payment": "pending",
+    "pending": "pending",
+    "dispatched": "shipped"
+   }
+  },
+  "label_tier": {
+   "currency": {
+    "Euro": "hard",
+    "pound sterling": "hard",
+    "INR": "easy",
+    "USD": "easy",
+    "EUR": "easy"
+   },
+   "status": {
+    "money back": "hard",
+    "reembolsado": "hard",
+    "awaiting payment": "hard",
+    "pending": "easy",
+    "dispatched": "hard"
+   }
+  }
+ },
+ "order-15": {
+  "schema": "order",
+  "truth": {
+   "geschenk": "is_gift",
+   "currency": "currency",
+   "num_items": "item_count",
+   "OrderDate": "order_date",
+   "ord_id": "order_id",
+   "buyerId": "customer_ref",
+   "source_system": "__unmapped__",
+   "land": "shipping_country",
+   "order total": "total_amount",
+   "batch_id": "__unmapped__"
+  },
+  "tier": {
+   "geschenk": "hard",
+   "currency": "easy",
+   "num_items": "medium",
+   "OrderDate": "medium",
+   "ord_id": "medium",
+   "buyerId": "medium",
+   "source_system": "distractor",
+   "land": "hard",
+   "order total": "easy",
+   "batch_id": "distractor"
+  },
+  "labels": {
+   "currency": {
+    "pound sterling": "GBP",
+    "XXX": null,
+    "USD": "USD",
+    "INR": "INR",
+    "Rs.": "INR",
+    "₹": "INR",
+    "rupees": "INR"
+   }
+  },
+  "label_tier": {
+   "currency": {
+    "pound sterling": "hard",
+    "XXX": "hard",
+    "USD": "easy",
+    "INR": "easy",
+    "Rs.": "hard",
+    "₹": "hard",
+    "rupees": "hard"
+   }
+  }
+ },
+ "order-16": {
+  "schema": "order",
+  "truth": {
+   "GiftWrap": "is_gift",
+   "is_deleted": "__unmapped__",
+   "stage": "order_status",
+   "amt_incl_tax": "total_amount",
+   "n": "item_count",
+   "customer_ref": "customer_ref",
+   "bestellnummer": "order_id",
+   "dest_country": "shipping_country",
+   "moneda": "currency"
+  },
+  "tier": {
+   "GiftWrap": "medium",
+   "is_deleted": "distractor",
+   "stage": "hard",
+   "amt_incl_tax": "medium",
+   "n": "hard",
+   "customer_ref": "easy",
+   "bestellnummer": "hard",
+   "dest_country": "medium",
+   "moneda": "hard"
+  },
+  "labels": {
+   "moneda": {
+    "USD": "USD",
+    "EUR": "EUR",
+    "usd": "USD",
+    "XXX": null,
+    "€": "EUR",
+    "dollars": "USD"
+   },
+   "stage": {
+    "reembolsado": "refunded",
+    "dispatched": "shipped",
+    "awaiting payment": "pending",
+    "money back": "refunded"
+   }
+  },
+  "label_tier": {
+   "moneda": {
+    "USD": "easy",
+    "EUR": "easy",
+    "usd": "easy",
+    "XXX": "hard",
+    "€": "easy",
+    "dollars": "hard"
+   },
+   "stage": {
+    "reembolsado": "hard",
+    "dispatched": "hard",
+    "awaiting payment": "hard",
+    "money back": "hard"
+   }
+  }
+ },
+ "order-17": {
+  "schema": "order",
+  "truth": {
+   "party": "customer_ref",
+   "row_hash": "__unmapped__",
+   "order_date": "order_date",
+   "order total": "total_amount",
+   "country": "shipping_country",
+   "OrderNo": "order_id",
+   "num_items": "item_count",
+   "batch_id": "__unmapped__",
+   "ccy": "currency"
+  },
+  "tier": {
+   "party": "hard",
+   "row_hash": "distractor",
+   "order_date": "easy",
+   "order total": "easy",
+   "country": "easy",
+   "OrderNo": "medium",
+   "num_items": "medium",
+   "batch_id": "distractor",
+   "ccy": "medium"
+  },
+  "labels": {
+   "ccy": {
+    "USD": "USD",
+    "EUR": "EUR",
+    "$": "USD",
+    "GBP": "GBP"
+   }
+  },
+  "label_tier": {
+   "ccy": {
+    "USD": "easy",
+    "EUR": "easy",
+    "$": "easy",
+    "GBP": "easy"
+   }
+  }
+ },
+ "order-18": {
+  "schema": "order",
+  "truth": {
+   "GiftWrap": "is_gift",
+   "grand_total": "total_amount",
+   "buyerId": "customer_ref",
+   "ord_dt": "order_date",
+   "row_hash": "__unmapped__",
+   "ItemCnt": "item_count",
+   "status": "order_status",
+   "ccy": "currency",
+   "txn_id": "order_id",
+   "ship to country": "shipping_country"
+  },
+  "tier": {
+   "GiftWrap": "medium",
+   "grand_total": "medium",
+   "buyerId": "medium",
+   "ord_dt": "medium",
+   "row_hash": "distractor",
+   "ItemCnt": "medium",
+   "status": "easy",
+   "ccy": "medium",
+   "txn_id": "medium",
+   "ship to country": "easy"
+  },
+  "labels": {
+   "ccy": {
+    "US Dollar": "USD",
+    "Rs.": "INR",
+    "₹": "INR",
+    "rupees": "INR",
+    "pound sterling": "GBP"
+   },
+   "status": {
+    "awaiting payment": "pending",
+    "dispatched": "shipped",
+    "SHIPPED": "shipped",
+    "payment received": "paid",
+    "entregado": "delivered",
+    "out for delivery": "shipped",
+    "Refunded": "refunded"
+   }
+  },
+  "label_tier": {
+   "ccy": {
+    "US Dollar": "hard",
+    "Rs.": "hard",
+    "₹": "hard",
+    "rupees": "hard",
+    "pound sterling": "hard"
+   },
+   "status": {
+    "awaiting payment": "hard",
+    "dispatched": "hard",
+    "SHIPPED": "easy",
+    "payment received": "hard",
+    "entregado": "hard",
+    "out for delivery": "hard",
+    "Refunded": "easy"
+   }
+  }
+ },
+ "order-19": {
+  "schema": "order",
+  "truth": {
+   "ord_id": "order_id",
+   "is_present": "is_gift",
+   "cust_no": "customer_ref",
+   "currency": "currency",
+   "row_hash": "__unmapped__",
+   "_rev": "__unmapped__",
+   "placed_on": "order_date",
+   "dest_country": "shipping_country",
+   "status": "order_status",
+   "units": "item_count"
+  },
+  "tier": {
+   "ord_id": "medium",
+   "is_present": "medium",
+   "cust_no": "medium",
+   "currency": "easy",
+   "row_hash": "distractor",
+   "_rev": "distractor",
+   "placed_on": "medium",
+   "dest_country": "medium",
+   "status": "easy",
+   "units": "medium"
+  },
+  "labels": {
+   "currency": {
+    "₹": "INR",
+    "XXX": null,
+    "USD": "USD",
+    "rupees": "INR",
+    "INR": "INR",
+    "GBP": "GBP"
+   },
+   "status": {
+    "storniert": "cancelled",
+    "payment received": "paid",
+    "out for delivery": "shipped",
+    "entregado": "delivered"
+   }
+  },
+  "label_tier": {
+   "currency": {
+    "₹": "hard",
+    "XXX": "hard",
+    "USD": "easy",
+    "rupees": "hard",
+    "INR": "easy",
+    "GBP": "easy"
+   },
+   "status": {
+    "storniert": "hard",
+    "payment received": "hard",
+    "out for delivery": "hard",
+    "entregado": "hard"
+   }
+  }
+ },
+ "product-00": {
+  "schema": "product",
+  "truth": {
+   "category": "category",
+   "gewicht": "weight_kg",
+   "title": "product_name",
+   "soh": "stock_qty",
+   "row_hash": "__unmapped__",
+   "marca": "brand",
+   "precio": "unit_price",
+   "go_live_dt": "launch_date",
+   "tmp_col": "__unmapped__",
+   "sellable": "is_active",
+   "_rev": "__unmapped__",
+   "item code": "sku"
+  },
+  "tier": {
+   "category": "easy",
+   "gewicht": "hard",
+   "title": "easy",
+   "soh": "medium",
+   "row_hash": "distractor",
+   "marca": "hard",
+   "precio": "hard",
+   "go_live_dt": "medium",
+   "tmp_col": "distractor",
+   "sellable": "medium",
+   "_rev": "distractor",
+   "item code": "easy"
+  },
+  "labels": {
+   "category": {
+    "Consumer Electronics": "electronics",
+    "Clothing": "apparel",
+    "grocery": "grocery",
+    "Electronics": "electronics",
+    "snacks": "grocery",
+    "Kitchen & Dining": "home"
+   }
+  },
+  "label_tier": {
+   "category": {
+    "Consumer Electronics": "hard",
+    "Clothing": "hard",
+    "grocery": "easy",
+    "Electronics": "easy",
+    "snacks": "hard",
+    "Kitchen & Dining": "hard"
+   }
+  }
+ },
+ "product-01": {
+  "schema": "product",
+  "truth": {
+   "weight": "weight_kg",
+   "price": "unit_price",
+   "updated_by": "__unmapped__",
+   "source_system": "__unmapped__",
+   "bestand": "stock_qty",
+   "is_active": "is_active",
+   "BrandName": "brand",
+   "ProductTitle": "product_name",
+   "part #": "sku",
+   "launch_date": "launch_date",
+   "familia": "category"
+  },
+  "tier": {
+   "weight": "easy",
+   "price": "easy",
+   "updated_by": "distractor",
+   "source_system": "distractor",
+   "bestand": "hard",
+   "is_active": "easy",
+   "BrandName": "medium",
+   "ProductTitle": "medium",
+   "part #": "medium",
+   "launch_date": "easy",
+   "familia": "hard"
+  },
+  "labels": {
+   "familia": {
+    "Consumer Electronics": "electronics",
+    "Clothing": "apparel",
+    "skincare": "beauty",
+    "misc": null,
+    "juguetes": "toys",
+    "gadgets": "electronics"
+   }
+  },
+  "label_tier": {
+   "familia": {
+    "Consumer Electronics": "hard",
+    "Clothing": "hard",
+    "skincare": "hard",
+    "misc": "hard",
+    "juguetes": "hard",
+    "gadgets": "hard"
+   }
+  }
+ },
+ "product-02": {
+  "schema": "product",
+  "truth": {
+   "nombre_producto": "product_name",
+   "updated_by": "__unmapped__",
+   "BrandName": "brand",
+   "sku": "sku",
+   "stock_qty": "stock_qty",
+   "category": "category",
+   "weight": "weight_kg",
+   "go_live_dt": "launch_date",
+   "amount": "unit_price"
+  },
+  "tier": {
+   "nombre_producto": "hard",
+   "updated_by": "distractor",
+   "BrandName": "medium",
+   "sku": "easy",
+   "stock_qty": "easy",
+   "category": "easy",
+   "weight": "easy",
+   "go_live_dt": "medium",
+   "amount": "hard"
+  },
+  "labels": {
+   "category": {
+    "apparel": "apparel",
+    "gadgets": "electronics",
+    "toys": "toys",
+    "Beauty": "beauty",
+    "Electronics": "electronics"
+   }
+  },
+  "label_tier": {
+   "category": {
+    "apparel": "easy",
+    "gadgets": "hard",
+    "toys": "easy",
+    "Beauty": "easy",
+    "Electronics": "easy"
+   }
+  }
+ },
+ "product-03": {
+  "schema": "product",
+  "truth": {
+   "UnitPrice": "unit_price",
+   "row_hash": "__unmapped__",
+   "category": "category",
+   "maker_x": "brand",
+   "item code": "sku",
+   "go_live_dt": "launch_date",
+   "peso": "weight_kg",
+   "text_1": "product_name"
+  },
+  "tier": {
+   "UnitPrice": "medium",
+   "row_hash": "distractor",
+   "category": "easy",
+   "maker_x": "hard",
+   "item code": "easy",
+   "go_live_dt": "medium",
+   "peso": "hard",
+   "text_1": "hard"
+  },
+  "labels": {
+   "category": {
+    "fashion": "apparel",
+    "gadgets": "electronics",
+    "Consumer Electronics": "electronics",
+    "cosmetics": "beauty",
+    "Electronics": "electronics",
+    "Kitchen & Dining": "home",
+    "HOME": "home"
+   }
+  },
+  "label_tier": {
+   "category": {
+    "fashion": "hard",
+    "gadgets": "hard",
+    "Consumer Electronics": "hard",
+    "cosmetics": "hard",
+    "Electronics": "easy",
+    "Kitchen & Dining": "hard",
+    "HOME": "easy"
+   }
+  }
+ },
+ "product-04": {
+  "schema": "product",
+  "truth": {
+   "existencias": "stock_qty",
+   "internal_comment": "__unmapped__",
+   "bezeichnung": "product_name",
+   "list_px": "unit_price",
+   "enabled": "is_active",
+   "mfr": "brand",
+   "item code": "sku",
+   "category": "category",
+   "etl_loaded_at": "__unmapped__",
+   "source_system": "__unmapped__",
+   "intro_date": "launch_date"
+  },
+  "tier": {
+   "existencias": "hard",
+   "internal_comment": "distractor",
+   "bezeichnung": "hard",
+   "list_px": "medium",
+   "enabled": "easy",
+   "mfr": "medium",
+   "item code": "easy",
+   "category": "easy",
+   "etl_loaded_at": "distractor",
+   "source_system": "distractor",
+   "intro_date": "medium"
+  },
+  "labels": {
+   "category": {
+    "Kitchen & Dining": "home",
+    "gadgets": "electronics",
+    "Electronics": "electronics",
+    "juguetes": "toys"
+   }
+  },
+  "label_tier": {
+   "category": {
+    "Kitchen & Dining": "hard",
+    "gadgets": "hard",
+    "Electronics": "easy",
+    "juguetes": "hard"
+   }
+  }
+ },
+ "product-05": {
+  "schema": "product",
+  "truth": {
+   "notes": "__unmapped__",
+   "what": "product_name",
+   "sku": "sku",
+   "manufacturer": "brand",
+   "available_from": "launch_date",
+   "is_active": "is_active",
+   "tmp_col": "__unmapped__",
+   "dept": "category",
+   "source_system": "__unmapped__",
+   "v1": "unit_price"
+  },
+  "tier": {
+   "notes": "distractor",
+   "what": "hard",
+   "sku": "easy",
+   "manufacturer": "easy",
+   "available_from": "medium",
+   "is_active": "easy",
+   "tmp_col": "distractor",
+   "dept": "medium",
+   "source_system": "distractor",
+   "v1": "hard"
+  },
+  "labels": {
+   "dept": {
+    "misc": null,
+    "Electronics": "electronics",
+    "apparel": "apparel",
+    "Spielzeug": "toys",
+    "Kitchen & Dining": "home",
+    "cosmetics": "beauty"
+   }
+  },
+  "label_tier": {
+   "dept": {
+    "misc": "hard",
+    "Electronics": "easy",
+    "apparel": "easy",
+    "Spielzeug": "hard",
+    "Kitchen & Dining": "hard",
+    "cosmetics": "hard"
+   }
+  }
+ },
+ "product-06": {
+  "schema": "product",
+  "truth": {
+   "mass": "weight_kg",
+   "key": "sku",
+   "etl_loaded_at": "__unmapped__",
+   "make": "brand",
+   "fecha_lanzamiento": "launch_date",
+   "list_px": "unit_price",
+   "bestand": "stock_qty",
+   "internal_comment": "__unmapped__"
+  },
+  "tier": {
+   "mass": "medium",
+   "key": "hard",
+   "etl_loaded_at": "distractor",
+   "make": "medium",
+   "fecha_lanzamiento": "hard",
+   "list_px": "medium",
+   "bestand": "hard",
+   "internal_comment": "distractor"
+  },
+  "labels": {},
+  "label_tier": {}
+ },
+ "product-07": {
+  "schema": "product",
+  "truth": {
+   "name": "product_name",
+   "tmp_col": "__unmapped__",
+   "item code": "sku",
+   "v1": "unit_price",
+   "make": "brand",
+   "is_active": "is_active",
+   "erscheinungsdatum": "launch_date",
+   "dim_1": "weight_kg",
+   "bestand": "stock_qty",
+   "familia": "category"
+  },
+  "tier": {
+   "name": "easy",
+   "tmp_col": "distractor",
+   "item code": "easy",
+   "v1": "hard",
+   "make": "medium",
+   "is_active": "easy",
+   "erscheinungsdatum": "hard",
+   "dim_1": "hard",
+   "bestand": "hard",
+   "familia": "hard"
+  },
+  "labels": {
+   "familia": {
+    "gadgets": "electronics",
+    "Clothing": "apparel",
+    "misc": null,
+    "grocery": "grocery",
+    "HOME": "home",
+    "cosmetics": "beauty"
+   }
+  },
+  "label_tier": {
+   "familia": {
+    "gadgets": "hard",
+    "Clothing": "hard",
+    "misc": "hard",
+    "grocery": "easy",
+    "HOME": "easy",
+    "cosmetics": "hard"
+   }
+  }
+ },
+ "product-08": {
+  "schema": "product",
+  "truth": {
+   "maker_x": "brand",
+   "row_hash": "__unmapped__",
+   "aktiv": "is_active",
+   "key": "sku",
+   "is_deleted": "__unmapped__",
+   "amount": "unit_price",
+   "_rev": "__unmapped__",
+   "soh": "stock_qty"
+  },
+  "tier": {
+   "maker_x": "hard",
+   "row_hash": "distractor",
+   "aktiv": "hard",
+   "key": "hard",
+   "is_deleted": "distractor",
+   "amount": "hard",
+   "_rev": "distractor",
+   "soh": "medium"
+  },
+  "labels": {},
+  "label_tier": {}
+ },
+ "product-09": {
+  "schema": "product",
+  "truth": {
+   "key": "sku",
+   "manufacturer": "brand",
+   "category": "category",
+   "WeightKG": "weight_kg",
+   "what": "product_name",
+   "precio": "unit_price",
+   "soh": "stock_qty",
+   "released": "launch_date",
+   "tmp_col": "__unmapped__",
+   "sellable": "is_active"
+  },
+  "tier": {
+   "key": "hard",
+   "manufacturer": "easy",
+   "category": "easy",
+   "WeightKG": "medium",
+   "what": "hard",
+   "precio": "hard",
+   "soh": "medium",
+   "released": "easy",
+   "tmp_col": "distractor",
+   "sellable": "medium"
+  },
+  "labels": {
+   "category": {
+    "apparel": "apparel",
+    "Kitchen & Dining": "home",
+    "toys": "toys",
+    "Food": "grocery",
+    "juguetes": "toys",
+    "Consumer Electronics": "electronics"
+   }
+  },
+  "label_tier": {
+   "category": {
+    "apparel": "easy",
+    "Kitchen & Dining": "hard",
+    "toys": "easy",
+    "Food": "hard",
+    "juguetes": "hard",
+    "Consumer Electronics": "hard"
+   }
+  }
+ },
+ "product-10": {
+  "schema": "product",
+  "truth": {
+   "updated_by": "__unmapped__",
+   "prod_code": "sku",
+   "v1": "unit_price",
+   "hersteller": "brand",
+   "mass": "weight_kg",
+   "legacy_code": "__unmapped__",
+   "existencias": "stock_qty",
+   "enabled": "is_active",
+   "source_system": "__unmapped__",
+   "release date": "launch_date",
+   "name": "product_name"
+  },
+  "tier": {
+   "updated_by": "distractor",
+   "prod_code": "medium",
+   "v1": "hard",
+   "hersteller": "hard",
+   "mass": "medium",
+   "legacy_code": "distractor",
+   "existencias": "hard",
+   "enabled": "easy",
+   "source_system": "distractor",
+   "release date": "easy",
+   "name": "easy"
+  },
+  "labels": {},
+  "label_tier": {}
+ },
+ "product-11": {
+  "schema": "product",
+  "truth": {
+   "mass": "weight_kg",
+   "legacy_code": "__unmapped__",
+   "LaunchDate": "launch_date",
+   "etl_loaded_at": "__unmapped__",
+   "category": "category",
+   "internal_comment": "__unmapped__",
+   "item_desc": "product_name",
+   "v1": "unit_price",
+   "stock_qty": "stock_qty",
+   "enabled": "is_active",
+   "prod_code": "sku"
+  },
+  "tier": {
+   "mass": "medium",
+   "legacy_code": "distractor",
+   "LaunchDate": "medium",
+   "etl_loaded_at": "distractor",
+   "category": "easy",
+   "internal_comment": "distractor",
+   "item_desc": "medium",
+   "v1": "hard",
+   "stock_qty": "easy",
+   "enabled": "easy",
+   "prod_code": "medium"
+  },
+  "labels": {
+   "category": {
+    "grocery": "grocery",
+    "juguetes": "toys",
+    "HOME": "home",
+    "apparel": "apparel",
+    "misc": null,
+    "Electronics": "electronics"
+   }
+  },
+  "label_tier": {
+   "category": {
+    "grocery": "easy",
+    "juguetes": "hard",
+    "HOME": "easy",
+    "apparel": "easy",
+    "misc": "hard",
+    "Electronics": "easy"
+   }
+  }
+ },
+ "product-12": {
+  "schema": "product",
+  "truth": {
+   "category": "category",
+   "updated_by": "__unmapped__",
+   "dim_1": "weight_kg",
+   "UnitPrice": "unit_price",
+   "ProductTitle": "product_name",
+   "sku": "sku",
+   "_rev": "__unmapped__",
+   "marca": "brand",
+   "tmp_col": "__unmapped__"
+  },
+  "tier": {
+   "category": "easy",
+   "updated_by": "distractor",
+   "dim_1": "hard",
+   "UnitPrice": "medium",
+   "ProductTitle": "medium",
+   "sku": "easy",
+   "_rev": "distractor",
+   "marca": "hard",
+   "tmp_col": "distractor"
+  },
+  "labels": {
+   "category": {
+    "furniture": "home",
+    "fashion": "apparel",
+    "grocery": "grocery",
+    "gadgets": "electronics",
+    "Food": "grocery",
+    "HOME": "home",
+    "apparel": "apparel"
+   }
+  },
+  "label_tier": {
+   "category": {
+    "furniture": "hard",
+    "fashion": "hard",
+    "grocery": "easy",
+    "gadgets": "hard",
+    "Food": "hard",
+    "HOME": "easy",
+    "apparel": "easy"
+   }
+  }
+ },
+ "product-13": {
+  "schema": "product",
+  "truth": {
+   "preis": "unit_price",
+   "text_1": "product_name",
+   "inventory": "stock_qty",
+   "live_flag": "is_active",
+   "released": "launch_date",
+   "notes": "__unmapped__",
+   "article_id": "sku",
+   "gewicht": "weight_kg",
+   "manufacturer": "brand",
+   "dept": "category"
+  },
+  "tier": {
+   "preis": "hard",
+   "text_1": "hard",
+   "inventory": "easy",
+   "live_flag": "medium",
+   "released": "easy",
+   "notes": "distractor",
+   "article_id": "medium",
+   "gewicht": "hard",
+   "manufacturer": "easy",
+   "dept": "medium"
+  },
+  "labels": {
+   "dept": {
+    "fashion": "apparel",
+    "grocery": "grocery",
+    "apparel": "apparel",
+    "Consumer Electronics": "electronics",
+    "Kitchen & Dining": "home",
+    "toys": "toys"
+   }
+  },
+  "label_tier": {
+   "dept": {
+    "fashion": "hard",
+    "grocery": "easy",
+    "apparel": "easy",
+    "Consumer Electronics": "hard",
+    "Kitchen & Dining": "hard",
+    "toys": "easy"
+   }
+  }
+ },
+ "product-14": {
+  "schema": "product",
+  "truth": {
+   "artikelnummer": "sku",
+   "active": "is_active",
+   "kategorie": "category",
+   "level": "stock_qty",
+   "notes": "__unmapped__",
+   "erscheinungsdatum": "launch_date",
+   "sell_price": "unit_price"
+  },
+  "tier": {
+   "artikelnummer": "hard",
+   "active": "easy",
+   "kategorie": "hard",
+   "level": "hard",
+   "notes": "distractor",
+   "erscheinungsdatum": "hard",
+   "sell_price": "medium"
+  },
+  "labels": {
+   "kategorie": {
+    "fashion": "apparel",
+    "Consumer Electronics": "electronics",
+    "misc": null,
+    "grocery": "grocery",
+    "Spielzeug": "toys",
+    "apparel": "apparel"
+   }
+  },
+  "label_tier": {
+   "kategorie": {
+    "fashion": "hard",
+    "Consumer Electronics": "hard",
+    "misc": "hard",
+    "grocery": "easy",
+    "Spielzeug": "hard",
+    "apparel": "easy"
+   }
+  }
+ },
+ "product-15": {
+  "schema": "product",
+  "truth": {
+   "legacy_code": "__unmapped__",
+   "IsListed": "is_active",
+   "precio": "unit_price",
+   "manufacturer": "brand",
+   "intro_date": "launch_date",
+   "level": "stock_qty",
+   "title": "product_name",
+   "mass": "weight_kg",
+   "tmp_col": "__unmapped__",
+   "_rev": "__unmapped__",
+   "article_id": "sku"
+  },
+  "tier": {
+   "legacy_code": "distractor",
+   "IsListed": "medium",
+   "precio": "hard",
+   "manufacturer": "easy",
+   "intro_date": "medium",
+   "level": "hard",
+   "title": "easy",
+   "mass": "medium",
+   "tmp_col": "distractor",
+   "_rev": "distractor",
+   "article_id": "medium"
+  },
+  "labels": {},
+  "label_tier": {}
+ },
+ "product-16": {
+  "schema": "product",
+  "truth": {
+   "SKU Code": "sku",
+   "go_live_dt": "launch_date",
+   "enabled": "is_active",
+   "weight": "weight_kg",
+   "stock_qty": "stock_qty",
+   "ProductCategory": "category",
+   "score_v2": "__unmapped__",
+   "precio": "unit_price"
+  },
+  "tier": {
+   "SKU Code": "easy",
+   "go_live_dt": "medium",
+   "enabled": "easy",
+   "weight": "easy",
+   "stock_qty": "easy",
+   "ProductCategory": "medium",
+   "score_v2": "distractor",
+   "precio": "hard"
+  },
+  "labels": {
+   "ProductCategory": {
+    "juguetes": "toys",
+    "Food": "grocery",
+    "Electronics": "electronics",
+    "misc": null,
+    "toys": "toys",
+    "Kitchen & Dining": "home"
+   }
+  },
+  "label_tier": {
+   "ProductCategory": {
+    "juguetes": "hard",
+    "Food": "hard",
+    "Electronics": "easy",
+    "misc": "hard",
+    "toys": "easy",
+    "Kitchen & Dining": "hard"
+   }
+  }
+ },
+ "product-17": {
+  "schema": "product",
+  "truth": {
+   "item_desc": "product_name",
+   "price": "unit_price",
+   "category": "category",
+   "released": "launch_date",
+   "mass": "weight_kg",
+   "notes": "__unmapped__",
+   "vendor": "brand",
+   "active": "is_active",
+   "ref_1": "sku",
+   "inventory": "stock_qty"
+  },
+  "tier": {
+   "item_desc": "medium",
+   "price": "easy",
+   "category": "easy",
+   "released": "easy",
+   "mass": "medium",
+   "notes": "distractor",
+   "vendor": "medium",
+   "active": "easy",
+   "ref_1": "hard",
+   "inventory": "easy"
+  },
+  "labels": {
+   "category": {
+    "apparel": "apparel",
+    "Kitchen & Dining": "home",
+    "toys": "toys",
+    "Clothing": "apparel",
+    "Spielzeug": "toys",
+    "grocery": "grocery"
+   }
+  },
+  "label_tier": {
+   "category": {
+    "apparel": "easy",
+    "Kitchen & Dining": "hard",
+    "toys": "easy",
+    "Clothing": "hard",
+    "Spielzeug": "hard",
+    "grocery": "easy"
+   }
+  }
+ },
+ "product-18": {
+  "schema": "product",
+  "truth": {
+   "QtyAvailable": "stock_qty",
+   "BrandName": "brand",
+   "prod_nm": "product_name",
+   "category": "category",
+   "erscheinungsdatum": "launch_date",
+   "weight": "weight_kg",
+   "tmp_col": "__unmapped__",
+   "batch_id": "__unmapped__",
+   "enabled": "is_active",
+   "codigo": "sku"
+  },
+  "tier": {
+   "QtyAvailable": "medium",
+   "BrandName": "medium",
+   "prod_nm": "medium",
+   "category": "easy",
+   "erscheinungsdatum": "hard",
+   "weight": "easy",
+   "tmp_col": "distractor",
+   "batch_id": "distractor",
+   "enabled": "easy",
+   "codigo": "hard"
+  },
+  "labels": {
+   "category": {
+    "toys": "toys",
+    "gadgets": "electronics",
+    "skincare": "beauty",
+    "Consumer Electronics": "electronics",
+    "misc": null
+   }
+  },
+  "label_tier": {
+   "category": {
+    "toys": "easy",
+    "gadgets": "hard",
+    "skincare": "hard",
+    "Consumer Electronics": "hard",
+    "misc": "hard"
+   }
+  }
+ },
+ "product-19": {
+  "schema": "product",
+  "truth": {
+   "peso": "weight_kg",
+   "QtyAvailable": "stock_qty",
+   "is_active": "is_active",
+   "brand": "brand",
+   "updated_by": "__unmapped__",
+   "batch_id": "__unmapped__",
+   "UnitPrice": "unit_price",
+   "title": "product_name",
+   "segment": "category",
+   "LaunchDate": "launch_date",
+   "prod_code": "sku",
+   "tmp_col": "__unmapped__"
+  },
+  "tier": {
+   "peso": "hard",
+   "QtyAvailable": "medium",
+   "is_active": "easy",
+   "brand": "easy",
+   "updated_by": "distractor",
+   "batch_id": "distractor",
+   "UnitPrice": "medium",
+   "title": "easy",
+   "segment": "medium",
+   "LaunchDate": "medium",
+   "prod_code": "medium",
+   "tmp_col": "distractor"
+  },
+  "labels": {
+   "segment": {
+    "snacks": "grocery",
+    "apparel": "apparel",
+    "gadgets": "electronics",
+    "juguetes": "toys",
+    "Electronics": "electronics",
+    "furniture": "home"
+   }
+  },
+  "label_tier": {
+   "segment": {
+    "snacks": "hard",
+    "apparel": "easy",
+    "gadgets": "hard",
+    "juguetes": "hard",
+    "Electronics": "easy",
+    "furniture": "hard"
+   }
+  }
+ }
+}

@@ -1,0 +1,31 @@
+order_id,client_ref,total_amount,is_gift,ItemCnt,fecha,ship to country,internal_comment,notes
+597552,C-56464,"$1,812.71",false,12,04/06/2021,India,check address,migrated
+713324,C-93040,null,false,5,26/04/2021,United States,migrated,migrated
+641965,C-97917,N/A,true,5,24/12/2019,United States,check address,VIP
+458333,C-68490,"$1,281.48",N/A,1,18/06/2020,Canada,,check address
+990490,C-94931,"$1,670.34",false,1,29/12/2019,India,check address,see ticket 88
+121795,C-19933,"$1,096.05",false,10,N/A,United States,migrated,
+397241,C-58644,,false,9,20/09/2020,India,dup?,migrated
+481716,C-69741,"$1,874.45",true,11,28/05/2022,Germany,VIP,
+409270,C-71436,"$1,879.89",false,7,31/01/2021,India,VIP,check address
+741546,C-23708,"$1,087.54",true,1,25/11/2021,Japan,see ticket 88,
+138700,C-24478,$369.74,true,8,16/12/2023,UK,VIP,check address
+788947,C-10981,$438.53,false,2,04/01/2023,United States,dup?,migrated
+393325,null,$744.49,true,7,N/A,Japan,call back,VIP
+537965,C-71576,"$1,407.43",false,12,01/06/2020,Canada,check address,dup?
+485123,C-98989,$153.11,true,9,02/10/2021,United States,check address,VIP
+863983,C-14598,$779.91,true,12,null,United States,migrated,dup?
+726133,C-43405,$372.90,false,4,06/07/2022,India,dup?,
+315081,C-89911,"$1,340.72",true,10,02/12/2022,Spain,migrated,VIP
+169804,C-36136,$506.41,false,9,N/A,Canada,dup?,migrated
+360052,C-28532,"$2,057.58",true,9,04/11/2022,Japan,see ticket 88,migrated
+890415,C-85159,$162.45,false,3,28/01/2021,N/A,call back,VIP
+915460,C-12789,$895.25,true,2,04/01/2020,Germany,check address,
+922719,C-23211,"$1,868.81",false,8,20/06/2021,Japan,check address,see ticket 88
+881908,C-33875,"$2,085.40",true,7,30/07/2022,Mexico,dup?,migrated
+313538,C-19704,$982.07,false,8,15/05/2019,Mexico,dup?,call back
+288261,N/A,"$2,357.43",false,4,12/04/2019,Canada,,see ticket 88
+154922,C-48977,"$2,197.06",true,1,18/09/2020,UK,migrated,check address
+570625,C-67848,"$1,408.58",false,1,01/01/2023,Germany,see ticket 88,see ticket 88
+819590,C-35676,$828.98,false,11,16/03/2022,UK,migrated,
+432633,C-51976,$486.15,false,10,25/06/2023,Brazil,VIP,

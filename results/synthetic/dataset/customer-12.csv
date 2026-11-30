@@ -1,0 +1,31 @@
+TotalSpend,mkt,cust_id,email,joined,nom_complet,source_system,score_v2,account status,notes
+8376.84,false,13305,hana.garcia59@corp.example,2022-01-31,Yusuf Larsen,shopify,0.7275,trialing,see ticket 88
+2229.73,false,34582,sven.garcia66@mail.example,2021-10-19,Quinn Rossi,shopify,0.7604,trialing,dup?
+1481.46,false,74128,quinn.nguyen18@example.com,2020-10-31,Yusuf Garcia,sap,0.5739,trialing,VIP
+5665.02,true,33278,carla.rossi30@corp.example,2022-05-10,Kai Dubois,csv_import,0.6311,TBD,VIP
+5913.47,true,20378,hana.garcia7@shop.example,2020-05-24,Tara Smith,shopify,0.1699,ACTIVE,see ticket 88
+4595.83,false,36771,farah.smith12@shop.example,2020-08-19,Dev Müller,sap,0.4543,activo,call back
+1616.62,false,55123,priya.dubois85@mail.example,2023-08-17,Nia Kowalski,shopify,0.8569,activo,
+7867.56,false,98775,zoe.kim39@mail.example,2020-07-27,Tara Okafor,csv_import,0.4012,null,see ticket 88
+997.57,true,86232,erin.silva88@shop.example,2023-06-01,Uma Silva,sap,0.0975,Free Trial,see ticket 88
+1566.89,false,65715,zoe.patel22@example.com,2020-12-10,Kai Dubois,shopify,0.9473,trialing,see ticket 88
+2175.89,false,34669,lena.silva27@corp.example,2022-10-18,Bob Patel,shopify,0.3227,trialing,call back
+4624.26,true,18325,dev.larsen27@shop.example,2023-06-08,Dev Rossi,sap,0.6363,trialing,check address
+4287.21,false,97725,dev.garcia93@corp.example,2022-11-28,Rosa Nguyen,shopify,0.5069,TBD,
+4982.52,true,20806,uma.silva67@mail.example,2023-06-03,Farah Dubois,sap,0.0276,eval,migrated
+6542.93,false,79274,viktor.haddad7@corp.example,2019-04-22,Jo Silva,sap,0.7224,Free Trial,dup?
+8046.24,true,15745,sven.smith64@shop.example,2022-11-30,Tara Okafor,legacy_crm,0.9330,TBD,VIP
+4214.88,false,89420,sven.smith17@corp.example,2023-03-06,Quinn Müller,csv_import,0.8678,trialing,
+377.51,true,26569,nia.haddad54@example.com,2023-12-18,Ivan Kowalski,sap,0.2310,Free Trial,call back
+7477.73,true,12070,nia.nguyen72@corp.example,2022-03-04,Sven Haddad,shopify,0.3692,trialing,call back
+166.16,false,79040,quinn.kim19@shop.example,2022-09-01,Ivan Patel,sap,0.6112,TBD,dup?
+2861.90,false,73992,ivan.rossi39@example.com,2022-09-09,Yusuf Okafor,shopify,0.6023,,VIP
+1287.81,false,67480,omar.smith42@example.com,2019-08-21,Jo Müller,shopify,0.3287,,check address
+5420.10,false,87989,mateo.patel58@mail.example,2022-03-18,Wen Patel,sap,0.5820,activo,
+7037.19,true,96593,sven.garcia47@example.com,2019-04-02,Gus Kowalski,legacy_crm,0.9150,TBD,dup?
+1159.42,false,43177,hana.novak2@mail.example,2019-02-16,Tara Okafor,sap,0.3874,trialing,dup?
+2649.19,true,46072,bob.larsen37@shop.example,2019-12-03,null,csv_import,0.7516,eval,dup?
+7659.77,N/A,13830,viktor.rossi8@mail.example,2022-03-05,Omar Okafor,csv_import,0.9458,eval,
+6201.98,false,63804,viktor.nguyen58@corp.example,2020-06-12,Gus Larsen,legacy_crm,0.8840,eval,call back
+976.12,N/A,84133,wen.dubois61@shop.example,2023-11-09,Kai Okafor,legacy_crm,0.3303,trialing,call back
+6177.79,true,45458,mateo.garcia30@mail.example,2021-12-17,Mateo Dubois,shopify,0.7176,activo,

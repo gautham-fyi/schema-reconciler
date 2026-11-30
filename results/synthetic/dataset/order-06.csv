@@ -1,0 +1,31 @@
+ship to country,order_id,d1,source_system,_rev,quantity,stage,curr,betrag
+Brazil,C-500750,04.03.2021,shopify,21,8,received by customer,£ (GBP),N/A
+Mexico,C-603111,14.10.2021,sap,34,4,received by customer,£ (GBP),$831.68
+Germany,C-569482,08.08.2023,csv_import,14,4,voided,Rs.,$700.86
+Spain,C-738400,26.11.2022,sap,22,7,reembolsado,£ (GBP),"$1,042.28"
+United States,C-426025,09.07.2019,shopify,27,11,payment received,£ (GBP),"$2,390.42"
+India,C-212553,18.02.2020,legacy_crm,39,9,Refunded,£ (GBP),"$1,173.06"
+Brazil,C-339753,25.05.2019,sap,40,9,reembolsado,USD,$907.95
+Spain,C-235026,30.04.2022,shopify,40,8,Refunded,€,$64.52
+Germany,C-967868,28.02.2024,sap,3,1,received by customer,USD,$964.85
+India,C-608165,,shopify,33,6,payment received,usd,"$2,313.41"
+France,C-931893,17.04.2021,shopify,35,10,N/A,dollars,"$1,050.58"
+Spain,C-130128,02.09.2020,legacy_crm,22,9,voided,€,"$1,988.30"
+France,C-179608,15.01.2019,legacy_crm,20,4,Refunded,null,"$2,242.64"
+India,C-498868,15.10.2021,csv_import,28,6,Refunded,,N/A
+Brazil,C-845431,24.04.2020,shopify,4,6,payment received,€,"$1,833.39"
+,C-276998,31.12.2019,shopify,2,6,voided,USD,"$1,244.59"
+France,C-540914,09.08.2022,legacy_crm,6,2,received by customer,£ (GBP),null
+Spain,C-363477,22.05.2020,shopify,8,5,voided,usd,"$2,351.20"
+Germany,C-287954,23.08.2019,sap,31,5,money back,USD,"$2,013.50"
+Mexico,C-360645,03.07.2021,legacy_crm,26,10,Refunded,€,"$1,859.28"
+UK,C-174605,13.01.2022,csv_import,39,12,Refunded,USD,$144.48
+India,C-808027,24.04.2019,sap,25,10,payment received,dollars,"$1,622.60"
+Canada,C-897919,04.09.2020,sap,6,3,reembolsado,,"$1,726.39"
+Japan,C-620926,10.01.2022,legacy_crm,4,11,voided,€,$341.52
+France,C-634987,22.01.2021,csv_import,8,3,payment received,usd,$819.75
+,C-664313,18.07.2019,shopify,1,3,N/A,Rs.,"$1,139.30"
+null,C-306355,25.07.2021,legacy_crm,28,4,voided,€,$637.57
+Mexico,C-816529,N/A,shopify,11,11,received by customer,€,$272.55
+United States,C-917036,06.12.2020,legacy_crm,9,6,N/A,usd,$384.40
+Japan,C-899789,07.02.2019,sap,32,2,payment received,dollars,"$1,146.03"

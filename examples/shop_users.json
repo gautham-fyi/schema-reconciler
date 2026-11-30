@@ -1,0 +1,6 @@
+{"data": [
+  {"id": 501, "profile": {"displayName": "Gina Lopez", "mail": "gina@shop.example"}, "mobile": "0044 7700 900123", "first_seen": "03.11.2023", "total_spent": "1.234,50 €", "state": "Live", "optin": true},
+  {"id": 502, "profile": {"displayName": "Hiro Tanaka", "mail": "HIRO@shop.example"}, "mobile": "+81 3-1234-5678", "first_seen": "15.01.2024", "total_spent": "99,90 €", "state": "Trialing", "optin": false},
+  {"id": 503, "profile": {"displayName": "Ivan Petrov", "mail": "ivan@shop.example"}, "mobile": null, "first_seen": "01.02.2024", "total_spent": "0,00 €", "state": "Closed", "optin": "yes"},
+  {"id": 504, "profile": {"displayName": "Jo Kim", "mail": "jo@shop.example"}, "mobile": "+1 (415) 555-0199", "first_seen": "28.02.2024", "total_spent": "12.000,00 €", "state": "Suspended", "optin": "no"}
+]}

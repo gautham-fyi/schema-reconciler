@@ -1,0 +1,31 @@
+PO #,is_present,updated_by,legacy_code,unit,client_ref,sum,internal_comment
+358121,1,jsmith,Z9,EUR,C-59565,139.65,call back
+544467,1,svc_sync,A1,£ (GBP),null,648.25,call back
+145101,N/A,jsmith,K2,pound sterling,C-15491,55.21,VIP
+681332,1,admin,A1,INR,C-95694,607.69,check address
+418632,1,svc_sync,A1,pound sterling,C-32535,662.17,call back
+501191,1,etl_bot,Q3,€,C-51927,2150.44,migrated
+307878,N/A,jsmith,K2,pound sterling,C-44683,124.25,check address
+913958,0,admin,B7,N/A,C-99810,2170.97,migrated
+846665,0,admin,B7,pound sterling,C-90808,831.63,migrated
+529122,0,svc_sync,Q3,INR,C-93965,1385.56,
+224099,1,jsmith,Q3,EUR,C-82937,525.83,see ticket 88
+325019,1,admin,Q3,EUR,C-94297,417.84,call back
+428785,1,admin,A1,€,N/A,75.45,migrated
+299191,0,jsmith,B7,EUR,C-59320,203.06,dup?
+285079,0,etl_bot,A1,pound sterling,N/A,1291.63,VIP
+609816,0,admin,Q3,€,C-38817,1178.43,migrated
+926391,1,jsmith,K2,£ (GBP),C-48146,1450.69,VIP
+288064,0,etl_bot,Q3,pound sterling,C-76515,850.99,call back
+274312,0,admin,B7,pound sterling,C-11524,274.04,VIP
+622040,0,admin,K2,pound sterling,C-41246,,VIP
+690206,1,svc_sync,Z9,€,C-40913,1033.90,VIP
+862783,0,svc_sync,K2,pound sterling,C-10632,1887.93,migrated
+629721,0,jsmith,Z9,INR,C-32218,1973.34,see ticket 88
+203294,0,etl_bot,B7,€,C-18942,1705.67,migrated
+869792,null,jsmith,B7,£ (GBP),C-45328,2240.96,
+161277,0,admin,Q3,EUR,C-98449,1678.84,check address
+651236,0,svc_sync,Z9,pound sterling,N/A,1198.78,see ticket 88
+574462,1,etl_bot,K2,EUR,C-68180,2269.50,migrated
+402226,1,jsmith,K2,pound sterling,C-12174,989.30,dup?
+948015,1,svc_sync,K2,pound sterling,C-41769,20.69,check address

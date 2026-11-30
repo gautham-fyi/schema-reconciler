@@ -1,0 +1,31 @@
+geschenk,currency,num_items,OrderDate,ord_id,buyerId,source_system,land,order total,batch_id
+TRUE,₹,9,N/A,ID805484,C-30878,legacy_crm,N/A,"1.655,85 €",38
+FALSE,pound sterling,5,25 Dec 2019,ID943057,C-25254,sap,Canada,"233,98 €",7
+TRUE,pound sterling,3,29 Jun 2023,ID969260,C-57750,legacy_crm,United States,"1.488,38 €",22
+,Rs.,8,17 Mar 2019,ID505682,C-95562,sap,India,"264,65 €",2
+FALSE,USD,1,04 Dec 2021,ID760160,C-59945,legacy_crm,Japan,"1.179,32 €",5
+null,pound sterling,8,27 Mar 2020,ID364443,C-72547,shopify,Mexico,"1.944,92 €",23
+TRUE,USD,11,19 Jan 2019,ID978929,C-14038,shopify,UK,"1.387,15 €",40
+TRUE,XXX,9,05 Mar 2021,ID911492,N/A,sap,Brazil,,21
+TRUE,₹,7,15 Aug 2020,ID126335,C-22298,csv_import,Brazil,"1.964,34 €",15
+FALSE,pound sterling,6,01 Nov 2022,ID913163,C-47160,csv_import,United States,"153,54 €",19
+TRUE,₹,12,16 Apr 2022,ID597582,C-55010,legacy_crm,Spain,"2.416,32 €",38
+FALSE,XXX,null,28 Jan 2024,ID977309,C-92545,sap,null,"261,05 €",16
+TRUE,rupees,11,29 Apr 2022,ID204119,C-47592,shopify,UK,"2.039,68 €",34
+FALSE,Rs.,11,14 Nov 2022,ID520264,C-72765,legacy_crm,Japan,"1.662,13 €",13
+FALSE,rupees,11,04 Aug 2021,ID185396,C-89084,shopify,N/A,"1.788,75 €",24
+FALSE,pound sterling,4,26 May 2024,ID994247,C-61378,sap,Mexico,"2.350,85 €",35
+TRUE,Rs.,9,19 Sep 2021,ID222679,C-41498,legacy_crm,,"1.733,00 €",33
+FALSE,USD,7,19 Apr 2024,ID510287,C-33693,shopify,France,"1.150,44 €",35
+FALSE,USD,12,18 Jul 2020,ID120739,C-25921,sap,United States,"1.092,16 €",11
+TRUE,Rs.,10,13 Nov 2023,ID268289,C-92000,sap,India,"1.545,32 €",35
+FALSE,USD,9,28 Jun 2019,ID277310,C-84252,csv_import,Germany,,36
+FALSE,₹,9,15 Aug 2020,ID139457,C-16794,csv_import,Mexico,"783,90 €",14
+FALSE,XXX,3,29 Jan 2020,ID986475,C-95347,shopify,France,"815,46 €",35
+FALSE,XXX,2,31 Mar 2019,ID838981,C-88420,csv_import,Japan,"2.271,86 €",8
+FALSE,pound sterling,1,17 Oct 2022,ID929608,C-12987,shopify,Germany,"1.910,24 €",10
+TRUE,USD,8,26 Apr 2022,ID131494,C-36891,csv_import,null,"1.415,58 €",4
+FALSE,rupees,8,02 May 2020,ID389073,C-69550,shopify,UK,"984,97 €",17
+TRUE,USD,9,22 Jan 2021,ID462364,C-73923,shopify,India,"1.243,20 €",8
+TRUE,XXX,7,15 Sep 2019,ID191074,C-35948,legacy_crm,Spain,"2.372,92 €",32
+FALSE,₹,null,10 Mar 2021,ID581418,C-57039,csv_import,UK,"1.723,06 €",12

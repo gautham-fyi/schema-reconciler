@@ -1,0 +1,31 @@
+weight,price,updated_by,source_system,bestand,is_active,BrandName,ProductTitle,part #,launch_date,familia
+9.16,41.09,jsmith,legacy_crm,397,no,Acme,Wool Scarf,FZ-2093,2024/03/01,Clothing
+8.37,285.91,svc_sync,legacy_crm,373,,Northwind,Organic Oats,EX-9184,2021/01/10,Consumer Electronics
+5.83,349.60,svc_sync,legacy_crm,324,no,Umbrella,Face Serum,EY-9156,2021/04/21,Clothing
+1.00,364.43,admin,csv_import,854,no,Wayne,Wool Scarf,FX-8741,2024/02/26,Clothing
+N/A,387.15,etl_bot,sap,869,no,Globex,,GY-4687,2019/06/24,gadgets
+0.09,85.44,etl_bot,legacy_crm,600,no,Globex,Denim Jacket,CY-1581,2021/09/03,Consumer Electronics
+N/A,318.20,jsmith,shopify,782,yes,Globex,Face Serum,BX-3484,2021/07/26,juguetes
+2.51,264.96,jsmith,legacy_crm,504,,Soylent,Wool Scarf,HX-7461,2020/09/14,Consumer Electronics
+,271.61,etl_bot,csv_import,651,yes,Northwind,Face Serum,EY-1276,2020/12/06,Consumer Electronics
+7.02,133.93,admin,shopify,842,yes,Soylent,Board Game,BX-7163,,Clothing
+4.75,185.95,svc_sync,csv_import,172,no,null,Throw Pillow,BX-1228,2020/02/25,Consumer Electronics
+4.43,17.08,etl_bot,legacy_crm,814,no,Vandelay,Face Serum,FY-5204,2023/03/27,skincare
+11.86,8.54,etl_bot,shopify,703,yes,Wayne,Board Game,FY-2844,2022/12/06,juguetes
+,66.83,jsmith,sap,293,yes,Umbrella,Denim Jacket,AY-2911,2021/02/26,
+3.71,359.92,etl_bot,legacy_crm,446,yes,Vandelay,Lip Balm,FX-9525,2022/06/10,Consumer Electronics
+4.78,269.16,jsmith,shopify,380,yes,Stark,Olive Oil,BX-8404,2024/01/19,juguetes
+7.97,365.45,admin,legacy_crm,740,no,Wayne,Shampoo,EY-5874,2022/06/01,Clothing
+9.96,358.03,svc_sync,csv_import,797,no,Globex,Toy Robot,GX-2236,2023/07/22,skincare
+3.87,216.52,etl_bot,sap,735,no,Wayne,Headphones,GZ-8157,2024/06/06,Consumer Electronics
+6.43,226.21,jsmith,legacy_crm,858,no,Initech,Cotton T-Shirt,CX-4478,2021/10/17,Consumer Electronics
+7.17,282.05,admin,sap,715,yes,Umbrella,Green Tea,DY-5200,N/A,gadgets
+6.92,113.52,svc_sync,sap,297,yes,Stark,Puzzle Cube,FX-9539,2021/09/20,juguetes
+9.98,220.48,admin,shopify,102,no,Initech,Olive Oil,GY-7987,2023/12/28,Consumer Electronics
+4.13,278.78,svc_sync,shopify,735,yes,Umbrella,Desk Lamp,GY-1107,2022/01/22,juguetes
+8.35,126.58,svc_sync,shopify,681,no,Vandelay,Puzzle Cube,CY-5899,2022/08/17,skincare
+0.35,88.82,etl_bot,sap,81,yes,Soylent,Desk Lamp,FY-1088,2020/07/16,N/A
+4.89,73.84,svc_sync,csv_import,750,no,Acme,Shampoo,DY-3667,2020/06/18,misc
+3.65,281.82,etl_bot,sap,11,no,Vandelay,Green Tea,EY-4735,2021/05/17,gadgets
+6.91,54.05,etl_bot,csv_import,558,yes,Umbrella,Denim Jacket,GZ-8302,2023/06/02,skincare
+3.72,369.79,jsmith,sap,405,yes,,Face Serum,DY-3922,2022/04/26,juguetes

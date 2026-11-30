@@ -1,0 +1,31 @@
+GiftWrap,is_deleted,stage,amt_incl_tax,n,customer_ref,bestellnummer,dest_country,moneda
+0,0,reembolsado,"$1,592.74",2,C-88559,X192122,Canada,XXX
+1,0,awaiting payment,$158.62,8,C-97656,X509631,India,USD
+1,0,money back,"$1,861.68",4,N/A,X721408,France,€
+1,0,dispatched,"$1,437.64",9,C-10400,X731402,Brazil,USD
+0,0,awaiting payment,$539.54,4,C-54843,X138863,Canada,usd
+0,0,reembolsado,"$1,037.39",8,C-65703,X167889,India,USD
+1,0,N/A,"$1,178.51",5,C-39150,X205199,India,EUR
+1,0,money back,"$2,134.20",6,null,X354373,Mexico,dollars
+1,0,awaiting payment,$252.87,6,C-14030,X648247,France,EUR
+0,0,reembolsado,$474.93,12,C-96035,X519837,Spain,EUR
+,1,awaiting payment,"$2,204.80",6,C-39050,X255668,Germany,XXX
+0,0,money back,$720.53,3,C-81832,X436379,Japan,€
+1,0,reembolsado,"$1,202.00",9,C-97743,X565411,Mexico,USD
+0,0,money back,$187.61,7,C-12547,X152840,Japan,EUR
+1,1,reembolsado,"$1,776.11",6,C-40148,X813362,United States,usd
+0,0,dispatched,$598.28,4,C-71147,X866017,India,dollars
+1,0,money back,$757.49,8,C-66420,X340380,France,EUR
+0,0,reembolsado,$111.46,2,C-25966,X681202,Japan,dollars
+0,0,dispatched,$996.74,1,,X631003,UK,USD
+1,0,money back,$408.15,8,C-74792,X849148,Canada,XXX
+1,1,dispatched,"$2,069.98",4,C-30240,X651623,Mexico,null
+0,1,reembolsado,"$1,200.42",2,C-43204,X201615,UK,usd
+0,1,money back,"$1,414.83",2,C-48765,X187377,France,EUR
+1,0,null,"$2,194.28",8,C-33688,X501637,Spain,usd
+N/A,0,dispatched,"$1,952.22",8,C-38937,X821916,Germany,€
+1,1,dispatched,$65.60,3,C-36593,X434618,United States,XXX
+1,1,money back,"$1,251.48",10,C-87114,X912846,United States,XXX
+1,0,dispatched,"$2,190.80",8,C-66811,X108811,United States,XXX
+1,0,money back,"$1,346.81",6,C-87287,X768478,Japan,EUR
+1,0,dispatched,"$1,135.75",3,C-65382,X554782,India,EUR

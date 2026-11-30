@@ -1,0 +1,59 @@
+entity: product
+description: An item in the product catalogue.
+fields:
+- name: sku
+  type: string
+  required: true
+  description: Stock keeping unit code.
+  aliases:
+  - sku code
+  - item code
+- name: product_name
+  type: string
+  description: Customer-facing product title.
+  aliases:
+  - title
+  - name
+- name: category
+  type: enum
+  description: Merchandising category.
+  values:
+  - electronics
+  - apparel
+  - home
+  - grocery
+  - beauty
+  - toys
+- name: unit_price
+  type: number
+  description: Selling price of one unit.
+  aliases:
+  - price
+- name: stock_qty
+  type: integer
+  description: Units currently in stock.
+  aliases:
+  - stock
+  - inventory
+- name: weight_kg
+  type: number
+  description: Shipping weight of one unit in kilograms.
+  aliases:
+  - weight
+- name: is_active
+  type: boolean
+  description: Whether the product is currently sold.
+  aliases:
+  - active
+  - enabled
+- name: launch_date
+  type: date
+  description: Date the product went on sale.
+  aliases:
+  - released
+  - release date
+- name: brand
+  type: string
+  description: Manufacturer or brand name.
+  aliases:
+  - manufacturer

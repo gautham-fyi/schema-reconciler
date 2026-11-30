@@ -1,0 +1,31 @@
+purchase date,CurrencyCode,order total,source_system,_rev,order_id,n,order_status,etl_loaded_at,party,DeliveryCountry,flag_g
+12 Feb 2022,₹,null,sap,12,819506,2,???,2024-04-18T00:00:00,C-11335,France,Y
+20 Nov 2019,€,2094.25,sap,15,796807,1,payment received,2023-01-02T00:00:00,C-58557,Japan,N
+08 Dec 2020,,717.36,shopify,17,795799,11,payment received,2024-02-22T00:00:00,C-73942,Brazil,Y
+14 Jul 2020,₹,684.64,csv_import,20,764479,7,payment received,2024-08-18T00:00:00,C-74284,India,N
+02 Jun 2019,null,1256.41,legacy_crm,16,817704,11,reembolsado,2024-07-16T00:00:00,C-75385,France,Y
+21 Oct 2023,USD,1017.37,shopify,18,180753,8,payment received,2023-01-03T00:00:00,C-68916,France,N
+04 Jan 2020,€,1987.82,legacy_crm,26,810487,9,???,2024-06-15T00:00:00,C-22383,Mexico,N
+03 Dec 2021,US Dollar,485.03,sap,11,326919,4,reembolsado,2023-01-30T00:00:00,C-12873,Japan,N
+13 Nov 2021,€,2167.84,shopify,14,963491,,payment received,2023-10-14T00:00:00,C-66494,Brazil,Y
+14 Aug 2021,€,1474.03,sap,17,734027,12,???,2023-01-30T00:00:00,C-55986,United States,N
+20 Mar 2020,USD,986.98,csv_import,3,508404,9,Paid,2024-07-03T00:00:00,C-44412,Japan,N
+02 Nov 2020,$,2418.37,csv_import,9,804981,5,reembolsado,2023-12-11T00:00:00,C-92001,Brazil,Y
+N/A,₹,874.45,sap,3,416102,10,???,2024-02-03T00:00:00,C-70232,N/A,Y
+24 Nov 2021,€,1928.92,shopify,34,109368,3,payment received,2023-03-03T00:00:00,C-69256,UK,N
+03 Aug 2022,US Dollar,2408.93,sap,26,619744,12,???,2023-09-24T00:00:00,C-83493,Spain,N
+10 May 2023,₹,2231.15,legacy_crm,24,234691,8,payment received,2023-06-03T00:00:00,C-51766,Japan,N
+17 Dec 2020,€,2458.13,sap,36,136496,6,Paid,2024-07-05T00:00:00,C-31827,Japan,Y
+08 Jan 2021,USD,1109.92,sap,15,845377,null,???,2024-06-22T00:00:00,C-73412,Spain,N
+19 Sep 2019,£ (GBP),1937.33,csv_import,35,672087,11,reembolsado,2024-05-10T00:00:00,C-81253,Canada,Y
+10 Oct 2019,₹,2086.28,sap,1,910524,9,Paid,2023-05-05T00:00:00,C-29652,Brazil,Y
+11 Aug 2022,₹,748.19,legacy_crm,15,553101,2,,2024-03-31T00:00:00,C-15338,Mexico,
+12 Jan 2020,US Dollar,1135.34,csv_import,8,884610,1,???,2023-04-05T00:00:00,C-51939,France,N
+,US Dollar,2301.05,csv_import,15,431181,3,???,2023-07-23T00:00:00,N/A,Brazil,Y
+06 Dec 2022,₹,1955.19,shopify,31,521703,12,payment received,2024-08-21T00:00:00,C-50236,UK,N
+03 Jun 2023,$,766.78,sap,40,823680,1,Paid,2023-08-30T00:00:00,C-46347,Japan,N
+06 Sep 2021,US Dollar,null,shopify,30,228710,9,Paid,2023-07-28T00:00:00,C-56794,Brazil,Y
+19 Oct 2020,dollars,N/A,sap,30,584186,1,null,2023-12-01T00:00:00,C-38270,Brazil,N
+19 Mar 2024,dollars,986.72,csv_import,8,376900,1,payment received,2023-02-20T00:00:00,C-46147,India,Y
+17 Nov 2022,dollars,1435.53,sap,35,669159,7,???,2023-04-25T00:00:00,C-35451,India,Y
+27 Mar 2020,US Dollar,770.70,shopify,27,941887,1,reembolsado,2023-11-02T00:00:00,C-58082,India,N

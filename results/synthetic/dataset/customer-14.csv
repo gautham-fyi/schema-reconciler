@@ -1,0 +1,31 @@
+lifetime_value,phone,cust_nm,batch_id,date_1,is_deleted,acct_state,cust_id,email
+8333.05,3596989568,Wen Novak,19,06 Jun 2023,FALSE,live,ID50062,priya.haddad34@mail.example
+813.41,9768674328,Uma Kim,17,06 May 2022,TRUE,Paying,ID23926,viktor.smith44@example.com
+null,5853899396,Nia Garcia,30,22 Feb 2019,TRUE,gekündigt,ID21247,tara.kowalski90@corp.example
+5990.66,5123981795,Jo Garcia,10,06 Feb 2022,FALSE,live,ID22446,ivan.novak66@mail.example
+8259.69,4374223266,Priya Okafor,3,07 Jan 2021,TRUE,live,ID73731,dev.garcia46@corp.example
+2916.00,2327232345,Lena Okafor,20,26 Apr 2024,TRUE,Paying,ID29524,carla.silva65@example.com
+5977.03,9257559141,Tara Okafor,39,11 Feb 2023,TRUE,TBD,ID52037,omar.tanaka32@corp.example
+1692.98,5673159426,Viktor Tanaka,27,05 Nov 2021,FALSE,gekündigt,ID16300,ivan.dubois7@mail.example
+8985.51,6845277408,Kai Nguyen,9,15 Aug 2019,FALSE,Paying,ID91381,carla.haddad89@mail.example
+5028.38,9207701611,,17,10 Jan 2022,FALSE,gekündigt,ID66156,mateo.kim40@corp.example
+7516.22,6309089280,Hana Dubois,33,03 May 2021,TRUE,Paying,ID73219,quinn.tanaka47@corp.example
+995.28,7642447329,Farah Patel,28,04 Aug 2021,FALSE,TBD,ID97127,gus.smith72@example.com
+5948.36,9267936687,Erin Larsen,24,18 Jan 2020,FALSE,Paying,ID37262,priya.garcia25@corp.example
+91.92,2454914064,Viktor Larsen,34,23 Apr 2021,TRUE,gekündigt,ID78394,quinn.patel2@mail.example
+5389.91,8739807200,Sven Tanaka,29,12 Jan 2020,FALSE,Paying,ID86535,sven.haddad27@example.com
+7238.21,8172554280,Ivan Garcia,35,14 Nov 2022,FALSE,Paying,ID33987,kai.silva66@mail.example
+4008.17,7532343198,Carla Haddad,23,28 Dec 2022,TRUE,TBD,ID19623,erin.tanaka48@mail.example
+,9533669277,Priya Kim,1,N/A,FALSE,Paying,ID71726,lena.larsen25@shop.example
+8023.73,2175981357,Tara Tanaka,8,16 May 2023,FALSE,null,ID26894,uma.tanaka86@mail.example
+,3684272845,Viktor Silva,6,18 Nov 2022,TRUE,Cancelled,ID96904,kai.garcia42@shop.example
+6996.98,7748758142,Omar Larsen,1,25 Jun 2021,TRUE,TBD,ID50616,yusuf.tanaka26@corp.example
+4755.32,,Carla Dubois,17,16 Mar 2024,TRUE,TBD,ID48367,priya.silva8@example.com
+,6197001688,Lena Patel,27,08 Jul 2022,FALSE,Paying,ID25047,bob.patel42@example.com
+766.79,4196872356,Lena Garcia,7,08 Apr 2023,FALSE,live,ID84475,sven.okafor46@shop.example
+6692.74,4213247653,Uma Garcia,5,N/A,FALSE,live,ID76995,lena.dubois9@mail.example
+1356.13,2768008599,Carla Kim,16,17 Jan 2022,TRUE,Paying,ID70970,uma.kowalski57@shop.example
+4767.56,null,,36,18 Sep 2021,FALSE,gekündigt,ID74549,rosa.muller84@shop.example
+341.11,3775998890,Lena Müller,13,24 Dec 2020,FALSE,live,ID26848,erin.nguyen19@example.com
+8808.96,8322847992,Lena Silva,21,01 Feb 2021,TRUE,TBD,ID60334,mateo.kim6@example.com
+6879.95,7885028679,Ivan Smith,34,19 Jul 2019,TRUE,Paying,ID82378,nia.kowalski18@example.com

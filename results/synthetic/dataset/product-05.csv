@@ -1,0 +1,31 @@
+notes,what,sku,manufacturer,available_from,is_active,tmp_col,dept,source_system,v1
+,USB-C Cable,EZ-1678,null,18.11.2023,false,VIP,cosmetics,csv_import,$5.87
+call back,Board Game,FY-2675,Hooli,21.03.2020,false,see ticket 88,Kitchen & Dining,sap,$98.75
+,Wireless Mouse,EY-3154,Acme,N/A,false,VIP,misc,legacy_crm,$63.63
+check address,Puzzle Cube,DX-1435,Stark,27.10.2019,false,migrated,Electronics,sap,$107.00
+check address,Face Serum,AZ-2517,Wayne,02.07.2021,false,check address,Electronics,sap,$43.47
+see ticket 88,Throw Pillow,EX-6995,Soylent,02.08.2019,true,migrated,apparel,sap,$139.57
+VIP,Desk Lamp,CX-6201,Umbrella,14.06.2022,false,check address,Kitchen & Dining,sap,$309.70
+dup?,Throw Pillow,HY-3182,Initech,20.04.2022,true,,cosmetics,shopify,$3.83
+call back,Desk Lamp,HY-7699,null,19.06.2023,true,dup?,apparel,legacy_crm,N/A
+see ticket 88,Headphones,DZ-2594,Globex,06.04.2022,N/A,migrated,Kitchen & Dining,csv_import,$206.94
+,Ceramic Mug,EX-1032,Soylent,13.05.2019,true,migrated,misc,csv_import,$78.54
+check address,Puzzle Cube,HY-3968,Umbrella,14.12.2021,N/A,dup?,Kitchen & Dining,shopify,
+,Olive Oil,HX-2541,Globex,20.10.2021,false,dup?,misc,csv_import,$199.45
+,Olive Oil,HX-4442,Acme,27.06.2023,true,VIP,cosmetics,sap,$97.13
+check address,Green Tea,GX-8729,Hooli,20.02.2022,true,VIP,Kitchen & Dining,shopify,$150.87
+,null,EX-9156,Vandelay,N/A,false,call back,Electronics,csv_import,$273.82
+,Board Game,DX-8426,Stark,17.04.2020,false,see ticket 88,Electronics,csv_import,
+see ticket 88,Toy Robot,HX-8203,null,22.09.2021,true,dup?,Kitchen & Dining,csv_import,$84.67
+call back,Face Serum,GY-6620,Initech,20.08.2022,true,dup?,Spielzeug,sap,$221.66
+migrated,Toy Robot,BX-5201,Initech,30.08.2020,false,dup?,cosmetics,shopify,$38.16
+VIP,Wool Scarf,FZ-1007,Hooli,23.01.2020,false,migrated,cosmetics,legacy_crm,$181.45
+,Puzzle Cube,GZ-7989,Globex,11.09.2021,false,migrated,misc,csv_import,$388.27
+VIP,null,CY-1565,Hooli,30.03.2020,false,check address,Electronics,legacy_crm,$44.43
+VIP,Lip Balm,BZ-7179,Acme,07.02.2019,false,VIP,apparel,csv_import,$117.33
+VIP,Ceramic Mug,FZ-8834,Northwind,,true,VIP,Electronics,legacy_crm,$230.06
+call back,Board Game,DZ-9664,Umbrella,02.01.2024,false,,Spielzeug,legacy_crm,$126.33
+see ticket 88,Shampoo,FZ-5504,Hooli,29.12.2019,N/A,check address,misc,csv_import,$212.63
+call back,Throw Pillow,CX-4455,Northwind,27.06.2023,false,see ticket 88,apparel,legacy_crm,$44.33
+migrated,,BX-4930,null,06.11.2023,true,dup?,cosmetics,legacy_crm,N/A
+call back,Green Tea,BZ-3286,Umbrella,08.03.2022,true,dup?,apparel,legacy_crm,$181.66

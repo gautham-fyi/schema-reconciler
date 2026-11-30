@@ -1,0 +1,31 @@
+cust_no,shipping_country,internal_comment,ordered at,anzahl,order_id,OrderState,betrag
+C-68951,United States,migrated,26.07.2023,11,X645835,pending,1040.55
+C-51795,Mexico,check address,26.06.2019,3,X104059,received by customer,N/A
+C-12292,UK,,11.03.2024,8,X869281,received by customer,2175.41
+C-11504,Mexico,VIP,08.11.2019,,X669075,in transit,106.50
+C-70587,Canada,call back,22.10.2019,,X157862,in transit,518.35
+C-30328,India,check address,06.12.2021,12,X754952,storniert,480.41
+C-56200,Mexico,,01.01.2024,11,X357043,storniert,1487.74
+C-62720,France,,22.03.2022,10,X400244,pending,1556.15
+C-78483,UK,check address,06.09.2019,7,X534164,storniert,254.06
+C-78567,France,migrated,13.03.2020,2,X183643,received by customer,1288.46
+C-62825,France,dup?,24.08.2019,3,X528528,pending,1439.17
+C-31309,Japan,migrated,04.01.2020,10,X480957,in transit,1718.14
+C-60224,Mexico,VIP,23.08.2020,2,X134118,voided,N/A
+C-89333,Mexico,VIP,04.12.2021,7,X298620,pending,1819.14
+C-11870,Brazil,see ticket 88,14.01.2024,4,X832868,in transit,679.14
+null,Canada,migrated,30.06.2021,2,X670995,in transit,965.05
+C-16735,France,migrated,01.08.2023,2,X778545,received by customer,315.41
+C-20448,France,migrated,13.09.2021,11,X798699,in transit,2106.14
+C-52289,Germany,check address,21.04.2021,8,X562348,voided,1547.09
+,India,,05.10.2022,6,X128423,in transit,null
+C-55181,Japan,VIP,16.12.2022,null,X740736,storniert,1289.40
+C-39123,Canada,migrated,16.10.2019,3,X724369,in transit,
+C-61620,Spain,see ticket 88,14.03.2021,4,X372008,voided,1006.13
+C-66931,United States,VIP,25.01.2019,8,X730714,received by customer,201.17
+N/A,France,dup?,18.03.2022,9,X598321,pending,251.33
+C-40943,United States,check address,13.05.2019,9,X321251,in transit,null
+C-10579,United States,VIP,23.09.2023,11,X328309,storniert,5.02
+C-28276,Brazil,check address,17.06.2023,N/A,X518649,voided,975.99
+C-58155,United States,check address,25.01.2024,6,X806004,received by customer,109.16
+null,Brazil,check address,09.12.2022,4,X426357,N/A,1911.97

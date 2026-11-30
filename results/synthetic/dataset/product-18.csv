@@ -1,0 +1,31 @@
+QtyAvailable,BrandName,prod_nm,category,erscheinungsdatum,weight,tmp_col,batch_id,enabled,codigo
+798,Wayne,Organic Oats,gadgets,13.02.2024,10.75,VIP,24,FALSE,BZ-4585
+3,Wayne,Green Tea,toys,12.04.2019,2.34,dup?,33,FALSE,CX-3177
+344,Soylent,Green Tea,gadgets,23.04.2023,0.27,dup?,32,FALSE,AX-7642
+4,Vandelay,Desk Lamp,toys,24.07.2020,7.94,migrated,29,FALSE,AZ-7168
+723,Vandelay,,Consumer Electronics,22.05.2022,5.03,,31,N/A,GX-2143
+55,Vandelay,Ceramic Mug,Consumer Electronics,18.06.2023,0.94,,29,FALSE,HX-6323
+438,Soylent,Cotton T-Shirt,Consumer Electronics,09.09.2021,1.20,call back,30,TRUE,AY-3484
+525,,Shampoo,N/A,10.10.2022,7.18,check address,26,TRUE,GZ-6355
+896,Initech,Denim Jacket,gadgets,15.05.2020,6.11,VIP,17,TRUE,CX-3824
+886,Stark,Face Serum,toys,14.10.2022,1.61,,17,FALSE,EX-2991
+720,N/A,Board Game,skincare,04.03.2022,10.90,,18,FALSE,CX-7489
+862,Hooli,Board Game,gadgets,31.07.2021,9.57,VIP,38,TRUE,HZ-8902
+490,Initech,USB-C Cable,gadgets,11.09.2020,11.45,check address,19,TRUE,AY-7649
+N/A,Initech,Face Serum,toys,14.12.2020,2.47,dup?,25,FALSE,DX-3917
+518,Umbrella,Headphones,gadgets,13.08.2020,1.11,,30,FALSE,FX-3780
+523,Hooli,Face Serum,gadgets,19.05.2021,11.70,migrated,28,TRUE,FZ-8655
+251,,Green Tea,Consumer Electronics,17.09.2021,4.88,check address,40,FALSE,EX-7479
+548,Soylent,Shampoo,toys,19.02.2020,2.72,migrated,11,FALSE,CX-4919
+832,Northwind,Organic Oats,misc,09.08.2019,null,VIP,28,TRUE,HZ-1291
+762,Globex,Headphones,Consumer Electronics,01.03.2019,3.34,,11,FALSE,BX-8020
+764,Initech,Throw Pillow,skincare,27.07.2022,2.60,call back,5,TRUE,CZ-6344
+599,Initech,USB-C Cable,skincare,10.09.2020,7.27,dup?,34,TRUE,FY-6166
+840,Wayne,Board Game,toys,29.01.2024,0.90,migrated,37,TRUE,GX-8164
+241,Acme,,gadgets,29.01.2023,2.21,migrated,22,FALSE,EZ-1195
+435,,Puzzle Cube,gadgets,20.10.2023,8.51,dup?,9,FALSE,EY-7871
+889,Hooli,Organic Oats,gadgets,02.03.2020,9.53,,34,TRUE,BZ-4445
+316,Stark,Denim Jacket,skincare,01.11.2020,3.34,dup?,4,TRUE,GY-4330
+598,Globex,Olive Oil,,23.12.2022,9.73,call back,19,TRUE,HX-6295
+86,Acme,Cotton T-Shirt,gadgets,29.03.2024,2.80,see ticket 88,37,TRUE,BY-9847
+687,Hooli,Wireless Mouse,misc,13.07.2022,7.04,dup?,20,FALSE,BY-4294

@@ -1,0 +1,31 @@
+preis,text_1,inventory,live_flag,released,notes,article_id,gewicht,manufacturer,dept
+272.06,Green Tea,714,1,2023/07/26,migrated,CX-5217,3.11,Wayne,Consumer Electronics
+261.53,Green Tea,578,0,2019/08/14,dup?,GZ-1563,3.02,Soylent,Kitchen & Dining
+280.42,Wool Scarf,318,0,2019/08/27,VIP,EY-1546,6.69,Stark,Kitchen & Dining
+216.66,Face Serum,701,1,2023/08/15,check address,EX-7094,0.41,Northwind,null
+15.37,Wireless Mouse,737,1,2020/04/26,VIP,GY-5431,9.87,Acme,Consumer Electronics
+320.68,Wireless Mouse,,0,2020/10/21,see ticket 88,FZ-6365,2.95,Umbrella,Kitchen & Dining
+298.69,Headphones,127,1,2021/04/21,dup?,DX-2809,9.35,Northwind,Kitchen & Dining
+99.18,Denim Jacket,836,0,2020/05/02,call back,GX-6080,null,Acme,Consumer Electronics
+69.65,Board Game,158,1,2019/05/13,call back,BZ-1455,3.81,Northwind,apparel
+341.18,Headphones,411,1,2020/11/17,VIP,CX-8658,7.35,Soylent,grocery
+147.63,Shampoo,352,0,2022/07/22,migrated,HX-5613,2.86,Initech,grocery
+209.20,Puzzle Cube,756,1,2020/06/05,migrated,AZ-1317,11.21,Wayne,grocery
+115.16,Lip Balm,811,0,2020/02/17,see ticket 88,BY-9959,1.07,Wayne,grocery
+108.64,null,831,1,null,VIP,CY-8378,5.23,N/A,Consumer Electronics
+52.30,Wool Scarf,597,1,2023/12/16,check address,CY-3475,6.53,Hooli,toys
+219.29,Headphones,465,1,2019/02/12,,HY-7190,1.13,Northwind,apparel
+321.27,Headphones,null,1,N/A,dup?,CY-1784,8.94,Globex,apparel
+106.12,Puzzle Cube,620,1,2020/08/13,,FY-3155,4.35,Globex,toys
+16.24,Wool Scarf,426,0,2020/07/10,check address,CY-7482,5.75,Initech,apparel
+325.78,Throw Pillow,N/A,0,2023/10/07,VIP,BZ-8399,7.27,Stark,apparel
+351.24,Puzzle Cube,509,1,2024/05/30,migrated,DX-1123,0.68,Umbrella,apparel
+274.21,Puzzle Cube,789,1,2019/03/28,,FZ-6343,10.15,Northwind,toys
+75.36,Organic Oats,38,0,2020/08/08,VIP,GX-4160,3.51,Northwind,fashion
+274.34,Puzzle Cube,30,0,2021/11/30,migrated,AX-2369,11.02,Northwind,apparel
+160.45,Olive Oil,769,1,2024/02/09,see ticket 88,DX-5526,3.06,Stark,apparel
+118.96,USB-C Cable,858,1,2019/11/25,migrated,FY-6357,10.45,Acme,Kitchen & Dining
+80.04,Lip Balm,648,0,2020/06/18,call back,HY-9900,4.46,Vandelay,grocery
+45.94,Desk Lamp,554,0,2022/05/25,,EX-4726,3.98,Hooli,grocery
+14.88,Throw Pillow,169,0,null,migrated,AY-9638,1.62,null,grocery
+116.67,Organic Oats,896,0,2019/12/13,dup?,EX-2632,9.21,Soylent,Consumer Electronics
